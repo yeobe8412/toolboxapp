@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Team-Deadline-Rechner | Toolbox</title>
+  <meta name="description" content="Schätze, ob dein Team eine Deadline mit der verfügbaren Kapazität erreichen kann. Der Rechner vergleicht Restaufwand, Teamgröße, produktive Stunden und ver.">
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/team_deadline_planner/">
+  <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/team_deadline_planner/">
+  <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/team_deadline_planner/">
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/team_deadline_planner/">
+  <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/team_deadline_planner/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:site_name" content="Toolbox">
+  <meta property="og:title" content="Team-Deadline-Rechner | Toolbox">
+  <meta property="og:description" content="Schätze, ob dein Team eine Deadline mit der verfügbaren Kapazität erreichen kann. Der Rechner vergleicht Restaufwand, Teamgröße, produktive Stunden und ver.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/team_deadline_planner/">
+  <meta property="og:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Team-Deadline-Rechner | Toolbox">
+  <meta name="twitter:description" content="Schätze, ob dein Team eine Deadline mit der verfügbaren Kapazität erreichen kann. Der Rechner vergleicht Restaufwand, Teamgröße, produktive Stunden und ver.">
+  <meta name="twitter:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <!-- FIXED ADSENSE LOADER: KEEP EXACTLY ONCE PER PAGE -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3030226322885854" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Zeit & Produktivität","item":"https://www.toolboxapp.cc/de/calculator/categories/time-productivity/"},{"@type":"ListItem","position":3,"name":"Team-Deadline-Rechner","item":"https://www.toolboxapp.cc/de/calculator/team_deadline_planner/"}]},{"@type":"WebApplication","name":"Team-Deadline-Rechner","url":"https://www.toolboxapp.cc/de/calculator/team_deadline_planner/","applicationCategory":"ProductivityApplication","operatingSystem":"Web","description":"Schätze, ob dein Team eine Deadline mit der verfügbaren Kapazität erreichen kann. Der Rechner vergleicht Restaufwand, Teamgröße, produktive Stunden und ver.","inLanguage":"de"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie kann ich prüfen, ob mein Team eine Deadline noch schafft?","acceptedAnswer":{"@type":"Answer","text":"Vergleiche den verbleibenden Arbeitsaufwand mit der Kapazität aus Teamgröße, produktiven Stunden und verbleibenden Arbeitstagen."}},{"@type":"Question","name":"Was bedeutet eine Deadline-Auslastung über 100 Prozent?","acceptedAnswer":{"@type":"Answer","text":"Der geschätzte Restaufwand ist größer als die bis zum Termin verfügbare Kapazität."}},{"@type":"Question","name":"Soll ich Überstunden in die produktiven Stunden einrechnen?","acceptedAnswer":{"@type":"Answer","text":"Nur wenn sie tatsächlich geplant und vertretbar sind; als dauerhafte Annahme können sie das Risiko unterschätzen."}},{"@type":"Question","name":"Wie berücksichtige ich Feiertage und Urlaub vor der Deadline?","acceptedAnswer":{"@type":"Answer","text":"Reduziere die verbleibenden Arbeitstage oder die effektive Teamgröße entsprechend."}},{"@type":"Question","name":"Warum zeigt der Rechner trotz positiver Kapazität ein Risiko?","acceptedAnswer":{"@type":"Answer","text":"Ein sehr kleiner Puffer kann schon durch Nacharbeit, Ausfälle oder Abhängigkeiten aufgebraucht werden."}}]}</script>
+<style>
+    :root{--bg:#f7f4ee;--card:rgba(255,255,255,.86);--ink:#1e293b;--muted:#64748b;--line:rgba(30,41,59,.11);--accent:#13b981;--accent-dark:#0f8d67;--accent2:#2563eb;--danger:#b91c1c;--shadow:0 18px 50px rgba(15,23,42,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(circle at 10% 0%,rgba(19,185,129,.14),transparent 34%),radial-gradient(circle at 90% 10%,rgba(37,99,235,.13),transparent 32%),var(--bg);color:var(--ink);line-height:1.55}a{color:inherit;text-decoration:none}.page{width:min(1120px,92vw);margin:auto;padding:24px 0 54px}.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:20px}.logo{font-weight:950;font-size:25px;letter-spacing:-.04em}.logo span{color:var(--accent)}.nav-pill,.eyebrow{border:1px solid var(--line);background:rgba(255,255,255,.64);border-radius:999px;padding:8px 12px;font-size:13px;font-weight:850;color:var(--muted);display:inline-flex;width:max-content}.breadcrumb{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);margin:10px 0 24px;flex-wrap:wrap}.breadcrumb a{font-weight:800}.hero{display:grid;gap:10px;margin-bottom:22px}.hero h1{font-size:clamp(34px,6vw,62px);line-height:.98;margin:0;letter-spacing:-.055em}.hero p{font-size:18px;color:var(--muted);max-width:790px;margin:0;line-height:1.6}.layout{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.card{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);backdrop-filter:blur(12px)}.card-pad{padding:18px}.section-title{display:flex;justify-content:space-between;gap:12px;align-items:start;margin-bottom:16px}.section-title h2{margin:0;font-size:22px;letter-spacing:-.03em}.section-title small{color:var(--muted);font-weight:800}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field.full{grid-column:1/-1}label{display:block;font-size:13px;font-weight:850;color:var(--muted);margin-bottom:7px}.help{display:block;margin-top:5px;color:var(--muted);font-size:12px}.input-wrap{display:flex;align-items:center;border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden}.input-wrap:focus-within{border-color:rgba(19,185,129,.65);box-shadow:0 0 0 4px rgba(19,185,129,.12)}.input-wrap span{padding:0 12px;color:var(--muted);font-weight:900;white-space:nowrap}input,select{width:100%;border:0;outline:0;padding:14px 12px;font:inherit;font-size:16px;background:transparent;color:var(--ink);font-weight:800}input[aria-invalid="true"],select[aria-invalid="true"]{background:#fef2f2}.btn-row{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}button{border:0;border-radius:999px;padding:13px 18px;font:inherit;font-weight:950;cursor:pointer}.primary{background:var(--accent);color:#fff}.primary:hover{background:var(--accent-dark)}.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid rgba(37,99,235,.45);outline-offset:3px}.error-box{display:none;margin-top:14px;border:1px solid #fecaca;background:#fff1f2;color:var(--danger);border-radius:16px;padding:11px 13px;font-weight:800}.error-box.is-visible{display:block}.ad-slot{margin:14px 0;border:1px dashed rgba(100,116,139,.35);border-radius:22px;min-height:92px;display:grid;place-items:center;color:var(--muted);background:rgba(255,255,255,.45);font-weight:800}.result-card{position:sticky;top:18px;background:linear-gradient(145deg,#111827,#1e293b)!important;color:#f8fafc;border-color:rgba(255,255,255,.12)!important;box-shadow:0 24px 70px rgba(15,23,42,.28)!important}.result-card .section-title h2,.result-card .stat strong{color:#f8fafc}.result-card .section-title small,.result-card .result-sub,.result-card .stat small{color:#cbd5e1}.big-number{font-size:clamp(34px,5vw,54px);font-weight:950;letter-spacing:-.05em;color:#34d399;margin:8px 0;overflow-wrap:anywhere}.result-sub{line-height:1.55;margin:0 0 10px}.interpretation{margin:0 0 16px;padding:13px 14px;border-radius:18px;background:rgba(52,211,153,.10);border:1px solid rgba(52,211,153,.28);color:#d1fae5;font-weight:850;line-height:1.45}.stats{display:grid;gap:10px}.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:12px}.stat small{display:block;font-weight:850;margin-bottom:5px}.stat strong{font-size:18px}.content-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.article{line-height:1.72;color:#334155}.article h2,.article h3{color:var(--ink);letter-spacing:-.03em}.formula,.note{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;margin:12px 0}.formula{font-weight:850;color:var(--accent2);overflow-wrap:anywhere}.note{color:#334155;font-weight:750}.link-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.link-grid a{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;font-weight:850}.table-wrap{overflow-x:auto}.table{width:100%;border-collapse:separate;border-spacing:0 8px}.table td,.table th{background:#fff;padding:10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:left}.table th{font-size:13px;color:var(--muted)}details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;margin:10px 0}summary{font-weight:900;cursor:pointer}.faq-section{margin-top:18px}.category-section{margin-top:18px}.category-nav{display:flex;gap:8px;flex-wrap:wrap}.category-nav a{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 11px;color:#334155;font-size:12px;font-weight:900}.category-nav a[aria-current="page"]{background:var(--ink);color:#fff;border-color:var(--ink)}footer{margin-top:28px;color:var(--muted);font-weight:750;text-align:center}footer a{text-decoration:underline;text-underline-offset:3px}
+    @media(max-width:860px){.layout,.content-grid{grid-template-columns:1fr}.result-card{position:static}.form-grid,.link-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero h1{font-size:42px}.hero p{font-size:16px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body data-slug="team_deadline_calculator">
+<main class="page">
+  <nav class="nav" aria-label="Hauptnavigation"><a class="logo" href="/de/"><span>Tool</span>box</a><a class="nav-pill" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a></nav>
+  <nav class="breadcrumb" aria-label="Breadcrumb-Navigation"><a href="/de/">Startseite</a><span aria-hidden="true">›</span><a href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a><span aria-hidden="true">›</span><span aria-current="page">Team-Deadline-Rechner</span></nav>
+
+  <section class="hero"><div class="eyebrow">#1575 · Rechner für Produktivität</div><h1>Team-Deadline-Rechner</h1><p>Schätze, ob dein Team eine Deadline mit der verfügbaren Kapazität erreichen kann. Der Rechner vergleicht Restaufwand, Teamgröße, produktive Stunden und verbleibende Arbeitstage und zeigt Puffer oder fehlende Stunden.</p></section>
+
+  <section class="layout">
+    <div>
+      <section class="card card-pad">
+        <div class="section-title"><h2>Rechner</h2><small>Teamdaten</small></div>
+        <form id="calculatorForm" novalidate>
+          <div class="form-grid"><div class="field"><label for="remaining">Verbleibender Arbeitsaufwand</label><div class="input-wrap"><input id="remaining" name="remaining" type="number" value="420" min="0" max="100000" step="0.5" required><span>Std.</span></div><small class="help">Noch zu erledigender Gesamtaufwand bis zur Deadline.</small></div><div class="field"><label for="teamSize">Teamgröße</label><div class="input-wrap"><input id="teamSize" name="teamSize" type="number" value="7" min="1" max="500" step="1" required><span>Personen</span></div><small class="help">Tatsächlich verfügbare Personen.</small></div><div class="field"><label for="dailyHours">Produktive Stunden je Person und Tag</label><div class="input-wrap"><input id="dailyHours" name="dailyHours" type="number" value="5.5" min="0.1" max="12" step="0.1" required><span>Std.</span></div><small class="help">Realistische Arbeitszeit am Projekt pro Tag.</small></div><div class="field"><label for="days">Verbleibende Arbeitstage</label><div class="input-wrap"><input id="days" name="days" type="number" value="12" min="1" max="365" step="1" required><span>Tage</span></div><small class="help">Arbeitstage bis einschließlich des geplanten Abschlusses.</small></div></div>
+          <div class="error-box" id="formError" role="alert" aria-live="assertive"></div>
+          <div class="btn-row"><button class="primary" type="submit">Berechnen</button><button class="ghost" type="reset">Zurücksetzen</button></div>
+        </form>
+      </section>
+      <div class="ad-slot" aria-label="Werbung"><!-- Auto Ads aktiv --></div>
+    </div>
+
+    <aside class="card card-pad result-card" aria-labelledby="resultHeading">
+      <div class="section-title"><h2 id="resultHeading">Ergebnis</h2><small>Live-Schätzung</small></div>
+      <div id="resultLive" aria-live="polite" aria-atomic="true">
+        <div class="big-number" id="mainResult">—</div>
+        <p class="result-sub" id="summary">Gib die Werte ein und starte die Berechnung.</p>
+        <p class="interpretation" id="interpretation">Hier erscheint eine praktische Einordnung des Ergebnisses.</p>
+      </div>
+
+      <div class="stats" id="resultStats"><div class="stat"><small>Verfügbare Kapazität</small><strong id="capacity">—</strong></div><div class="stat"><small>Puffer / Fehlmenge</small><strong id="gap">—</strong></div><div class="stat"><small>Erforderliche Stunden je Person/Tag</small><strong id="requiredDaily">—</strong></div></div>
+    </aside>
+  </section>
+
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>So verwendest du diesen Rechner</h2><ol><li>Trage realistische Werte für deinen aktuellen Teamkontext ein.</li><li>Prüfe Einheiten und Zeitraum, damit alle Angaben vergleichbar sind.</li><li>Wähle <strong>Berechnen</strong>, um Hauptwert und Nebenkennzahlen zu aktualisieren.</li><li>Nutze Interpretation und Tipps als Grundlage für die nächste Planungsentscheidung.</li></ol></article>
+    <article class="card card-pad article"><h2>Formel</h2><div class="formula">Kapazität bis Deadline = Teamgröße × produktive Stunden pro Tag × verbleibende Arbeitstage; Auslastung = Restaufwand ÷ Kapazität × 100.</div><h3>Was das Ergebnis bedeutet</h3><p>Unter 100 % ist die Deadline rechnerisch erreichbar. Je näher die Auslastung an 100 % liegt, desto kleiner ist der Puffer für Risiken.</p><p class="note">Abhängigkeiten, Wartezeiten und ungeplanter Mehraufwand sind nicht automatisch enthalten. Ergänze sie im Restaufwand oder reduziere die produktiven Stunden.</p></article>
+  </section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Beispielrechnung</h2><p>420 Reststunden, 7 Personen, 5,5 produktive Stunden und 12 Tage ergeben 462 Stunden Kapazität. Die Auslastung liegt bei rund 90,9 %.</p></article>
+    <article class="card card-pad article"><h2>Tipps für bessere Ergebnisse</h2><ul><li>Restaufwand regelmäßig neu schätzen.</li><li>Abhängigkeiten mit eigenem Zeitpuffer berücksichtigen.</li><li>Kritische Aufgaben zuerst absichern.</li><li>Bei Überlast Scope, Ressourcen oder Termin aktiv ändern.</li></ul></article>
+  </section>
+
+  <section class="card card-pad article faq-section"><h2>Häufig gestellte Fragen</h2><details><summary>Wie kann ich prüfen, ob mein Team eine Deadline noch schafft?</summary><p>Vergleiche den verbleibenden Arbeitsaufwand mit der Kapazität aus Teamgröße, produktiven Stunden und verbleibenden Arbeitstagen.</p></details><details><summary>Was bedeutet eine Deadline-Auslastung über 100 Prozent?</summary><p>Der geschätzte Restaufwand ist größer als die bis zum Termin verfügbare Kapazität.</p></details><details><summary>Soll ich Überstunden in die produktiven Stunden einrechnen?</summary><p>Nur wenn sie tatsächlich geplant und vertretbar sind; als dauerhafte Annahme können sie das Risiko unterschätzen.</p></details><details><summary>Wie berücksichtige ich Feiertage und Urlaub vor der Deadline?</summary><p>Reduziere die verbleibenden Arbeitstage oder die effektive Teamgröße entsprechend.</p></details><details><summary>Warum zeigt der Rechner trotz positiver Kapazität ein Risiko?</summary><p>Ein sehr kleiner Puffer kann schon durch Nacharbeit, Ausfälle oder Abhängigkeiten aufgebraucht werden.</p></details></section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Ähnliche Rechner</h2><div class="link-grid"><a href="/de/calculator/team_task_calculator/">Team-Aufgaben-Rechner</a><a href="/de/calculator/team_project_calculator/">Team-Projekt-Rechner</a><a href="/de/calculator/team_capacity_estimator/">Team-Kapazitäts-Rechner</a><a href="/de/calculator/team_workload_calculator/">Team-Arbeitslast-Rechner</a></div></article>
+    <article class="card card-pad"><h2>Kennzahlen im Überblick</h2><div class="table-wrap"><table class="table"><tr><th>Kennzahl</th><th>Bedeutung</th></tr><tr><td>Verfügbare Kapazität</td><td>Wird aus deinen Eingaben automatisch aktualisiert.</td></tr><tr><td>Puffer / Fehlmenge</td><td>Wird aus deinen Eingaben automatisch aktualisiert.</td></tr><tr><td>Erforderliche Stunden je Person/Tag</td><td>Wird aus deinen Eingaben automatisch aktualisiert.</td></tr></table></div></article>
+  </section>
+
+  <section class="card card-pad category-section">
+    <div class="section-title"><h2>Rechner-Kategorien entdecken</h2><small>22 Kategorien</small></div>
+    <nav class="category-nav" aria-label="Rechner-Kategorien">
+      <a href="/de/calculator/categories/ai-data-technology/">KI & Technologie</a><a href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft & Haustiere</a><a href="/de/calculator/categories/business-operations/">Unternehmen</a><a href="/de/calculator/categories/sales-marketing-audience/">Creator & Social Media</a><a href="/de/calculator/categories/online-selling-retail/">E-Commerce</a><a href="/de/calculator/categories/learning-grades/">Bildung</a><a href="/de/calculator/categories/energy-sustainability/">Energie & Umwelt</a><a href="/de/calculator/categories/money-investing/">Finanzen</a><a href="/de/calculator/categories/food-cooking-hospitality/">Gastronomie & Hotellerie</a><a href="/de/calculator/categories/health-body-fitness/">Gesundheit & Fitness</a><a href="/de/calculator/categories/legal-safety-compliance/">Recht & Compliance</a><a href="/de/calculator/categories/home-everyday-life/">Lifestyle & Haushalt</a><a href="/de/calculator/categories/shipping-supply-chain/">Logistik & Fertigung</a><a href="/de/calculator/categories/sales-marketing-audience/">Marketing</a><a href="/de/calculator/categories/time-productivity/">Produktivität</a><a href="/de/calculator/categories/property-construction/">Immobilien & Bau</a><a href="/de/calculator/categories/jobs-pay-workforce/">Gehalt & Personalwesen</a><a href="/de/calculator/categories/science-math-engineering/">Wissenschaft & Ingenieurwesen</a><a href="/de/calculator/categories/travel-events-recreation/">Sport & Gaming</a><a href="/de/calculator/categories/startups-digital-business/">Startups & SaaS</a><a href="/de/calculator/categories/taxes-insurance-benefits/">Steuern & Versicherungen</a><a href="/de/calculator/categories/travel-events-recreation/">Reisen & Veranstaltungen</a>
+    </nav>
+  </section>
+
+  <footer>© Toolbox · <a href="/about/">Über uns</a> · <a href="/contact/">Kontakt</a> · <a href="/privacy-policy/">Datenschutz</a> · <a href="/terms-of-use/">Nutzungsbedingungen</a> · <a href="/de/sitemap.xml">Sitemap</a></footer>
+</main>
+<noscript><p class="page">Dieser Rechner benötigt JavaScript, um Berechnungen durchzuführen.</p></noscript>
+<script>
+(() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const finite = value => value !== '' && value !== null && value !== undefined && Number.isFinite(Number(value));
+  const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
+  const formatNumber = (value, digits = 2) => Number(value).toLocaleString('de-DE', { maximumFractionDigits: digits });
+  const formatMoney = (value, currency = 'USD', digits = 2) => new Intl.NumberFormat('de-DE', { style: 'currency', currency, maximumFractionDigits: digits }).format(value);
+  const formatPercent = (value, digits = 2) => `${Number(value).toLocaleString('de-DE', { minimumFractionDigits: digits, maximumFractionDigits: digits })} %`;
+  const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
+  const showError = message => { const box = byId('formError'); box.textContent = message; box.classList.add('is-visible'); };
+  const clearError = () => { const box = byId('formError'); box.textContent = ''; box.classList.remove('is-visible'); document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute('aria-invalid', 'false')); };
+  const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute('aria-invalid', 'true'); showError(message); if (node) node.focus(); return false; };
+
+  function calculate(){const ids=['remaining','teamSize','dailyHours','days'];for(const id of ids){if(!finite(byId(id).value))return invalidate(id,'Bitte gib für alle Felder gültige Zahlen ein.');}const r=+byId('remaining').value,n=+byId('teamSize').value,h=+byId('dailyHours').value,d=+byId('days').value;if(r<0||n<1||h<=0||d<1)return invalidate('remaining','Aufwand darf nicht negativ sein; Teamgröße, Stunden und Tage müssen positiv sein.');const cap=n*h*d,gap=cap-r,load=cap? r/cap*100:0,req=n*d? r/n/d:0;setText('mainResult',formatNumber(load,1)+' %');setText('summary','Benötigter Anteil der bis zur Deadline verfügbaren Projektkapazität.');setText('interpretation',load<=85?'Guter rechnerischer Puffer: Es bleibt Raum für Nacharbeit und Störungen.':load<=100?'Deadline ist rechnerisch erreichbar, aber der Puffer ist knapp.':'Deadline-Risiko: Der Restaufwand übersteigt die verfügbare Kapazität.');setText('capacity',formatNumber(cap,1)+' Std.');setText('gap',(gap>=0?'+':'')+formatNumber(gap,1)+' Std.');setText('requiredDaily',formatNumber(req,2)+' Std.');}
+
+  const form = byId('calculatorForm');
+  form.addEventListener('submit', event => { event.preventDefault(); clearError(); calculate(); });
+  form.addEventListener('reset', () => { clearError(); window.setTimeout(calculate, 0); });
+  form.addEventListener('input', event => { if (event.target.matches('input,select')) event.target.setAttribute('aria-invalid', 'false'); });
+  clearError();
+  calculate();
+})();
+</script>
+</body>
+</html>

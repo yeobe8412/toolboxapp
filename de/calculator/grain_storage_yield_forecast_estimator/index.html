@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Getreidelager-Ertragsprognose-Rechner | Toolbox</title>
+  <meta name="description" content="Der Rechner schätzt die vermarktbare Getreidemenge nach Feuchteanpassung und zusätzlichen Lagerverlusten. Er trennt dabei den reinen Feuchteschwund von sonsti.">
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/grain_storage_yield_forecast_estimator/">
+  <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/grain_storage_yield_forecast_estimator/">
+  <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/grain_storage_yield_forecast_estimator/">
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/grain_storage_yield_forecast_estimator/">
+  <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/grain_storage_yield_forecast_estimator/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:site_name" content="Toolbox">
+  <meta property="og:title" content="Getreidelager-Ertragsprognose-Rechner | Toolbox">
+  <meta property="og:description" content="Der Rechner schätzt die vermarktbare Getreidemenge nach Feuchteanpassung und zusätzlichen Lagerverlusten. Er trennt dabei den reinen Feuchteschwund von sonsti.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/grain_storage_yield_forecast_estimator/">
+  <meta property="og:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Getreidelager-Ertragsprognose-Rechner | Toolbox">
+  <meta name="twitter:description" content="Der Rechner schätzt die vermarktbare Getreidemenge nach Feuchteanpassung und zusätzlichen Lagerverlusten. Er trennt dabei den reinen Feuchteschwund von sonsti.">
+  <meta name="twitter:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <!-- FIXED ADSENSE LOADER: KEEP EXACTLY ONCE PER PAGE -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3030226322885854" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Landwirtschaft, Tiere & Haustiere","item":"https://www.toolboxapp.cc/de/calculator/categories/farming-animals-pets/"},{"@type":"ListItem","position":3,"name":"Getreidelager-Ertragsprognose-Rechner","item":"https://www.toolboxapp.cc/de/calculator/grain_storage_yield_forecast_estimator/"}]},{"@type":"WebApplication","name":"Getreidelager-Ertragsprognose-Rechner","url":"https://www.toolboxapp.cc/de/calculator/grain_storage_yield_forecast_estimator/","applicationCategory":"CalculatorApplication","operatingSystem":"Web","description":"Der Rechner schätzt die vermarktbare Getreidemenge nach Feuchteanpassung und zusätzlichen Lagerverlusten. Er trennt dabei den reinen Feuchteschwund von sonsti.","inLanguage":"de"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie unterscheidet sich Feuchteschwund von Lagerverlust?","acceptedAnswer":{"@type":"Answer","text":"Feuchteschwund verändert den Wasseranteil bei gleicher Trockenmasse; weitere Lagerverluste reduzieren die gesamte feuchteangepasste Menge."}},{"@type":"Question","name":"Kann die Menge nach Feuchteanpassung größer als die Eingangsmenge sein?","acceptedAnswer":{"@type":"Answer","text":"Ja, wenn die Zielfeuchte höher als die Eingangsfeuchte ist und rechnerisch Wasser hinzukommt."}},{"@type":"Question","name":"Sind Qualitätsabzüge im Ergebnis enthalten?","acceptedAnswer":{"@type":"Answer","text":"Nur wenn du sie als weitere Lagerverluste in Prozent abbildest."}},{"@type":"Question","name":"Warum wird zuerst die Feuchte angepasst?","acceptedAnswer":{"@type":"Answer","text":"So bleiben Wasserbilanz und sonstige Verluste getrennt nachvollziehbar."}},{"@type":"Question","name":"Ist die prognostizierte Endmenge eine Garantie?","acceptedAnswer":{"@type":"Answer","text":"Nein. Sie hängt vollständig von den eingegebenen Feuchte- und Verlustannahmen ab."}}]}</script>
+<style>
+    :root{--bg:#f7f4ee;--card:rgba(255,255,255,.86);--ink:#1e293b;--muted:#64748b;--line:rgba(30,41,59,.11);--accent:#13b981;--accent-dark:#0f8d67;--accent2:#2563eb;--danger:#b91c1c;--shadow:0 18px 50px rgba(15,23,42,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(circle at 10% 0%,rgba(19,185,129,.14),transparent 34%),radial-gradient(circle at 90% 10%,rgba(37,99,235,.13),transparent 32%),var(--bg);color:var(--ink);line-height:1.55}a{color:inherit;text-decoration:none}.page{width:min(1120px,92vw);margin:auto;padding:24px 0 54px}.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:20px}.logo{font-weight:950;font-size:25px;letter-spacing:-.04em}.logo span{color:var(--accent)}.nav-pill,.eyebrow{border:1px solid var(--line);background:rgba(255,255,255,.64);border-radius:999px;padding:8px 12px;font-size:13px;font-weight:850;color:var(--muted);display:inline-flex;width:max-content}.breadcrumb{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);margin:10px 0 24px;flex-wrap:wrap}.breadcrumb a{font-weight:800}.hero{display:grid;gap:10px;margin-bottom:22px}.hero h1{font-size:clamp(34px,6vw,62px);line-height:.98;margin:0;letter-spacing:-.055em}.hero p{font-size:18px;color:var(--muted);max-width:790px;margin:0;line-height:1.6}.layout{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.card{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);backdrop-filter:blur(12px)}.card-pad{padding:18px}.section-title{display:flex;justify-content:space-between;gap:12px;align-items:start;margin-bottom:16px}.section-title h2{margin:0;font-size:22px;letter-spacing:-.03em}.section-title small{color:var(--muted);font-weight:800}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field.full{grid-column:1/-1}label{display:block;font-size:13px;font-weight:850;color:var(--muted);margin-bottom:7px}.help{display:block;margin-top:5px;color:var(--muted);font-size:12px}.input-wrap{display:flex;align-items:center;border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden}.input-wrap:focus-within{border-color:rgba(19,185,129,.65);box-shadow:0 0 0 4px rgba(19,185,129,.12)}.input-wrap span{padding:0 12px;color:var(--muted);font-weight:900;white-space:nowrap}input,select{width:100%;border:0;outline:0;padding:14px 12px;font:inherit;font-size:16px;background:transparent;color:var(--ink);font-weight:800}input[aria-invalid="true"],select[aria-invalid="true"]{background:#fef2f2}.btn-row{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}button{border:0;border-radius:999px;padding:13px 18px;font:inherit;font-weight:950;cursor:pointer}.primary{background:var(--accent);color:#fff}.primary:hover{background:var(--accent-dark)}.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid rgba(37,99,235,.45);outline-offset:3px}.error-box{display:none;margin-top:14px;border:1px solid #fecaca;background:#fff1f2;color:var(--danger);border-radius:16px;padding:11px 13px;font-weight:800}.error-box.is-visible{display:block}.ad-slot{margin:14px 0;border:1px dashed rgba(100,116,139,.35);border-radius:22px;min-height:92px;display:grid;place-items:center;color:var(--muted);background:rgba(255,255,255,.45);font-weight:800}.result-card{position:sticky;top:18px;background:linear-gradient(145deg,#111827,#1e293b)!important;color:#f8fafc;border-color:rgba(255,255,255,.12)!important;box-shadow:0 24px 70px rgba(15,23,42,.28)!important}.result-card .section-title h2,.result-card .stat strong{color:#f8fafc}.result-card .section-title small,.result-card .result-sub,.result-card .stat small{color:#cbd5e1}.big-number{font-size:clamp(34px,5vw,54px);font-weight:950;letter-spacing:-.05em;color:#34d399;margin:8px 0;overflow-wrap:anywhere}.result-sub{line-height:1.55;margin:0 0 10px}.interpretation{margin:0 0 16px;padding:13px 14px;border-radius:18px;background:rgba(52,211,153,.10);border:1px solid rgba(52,211,153,.28);color:#d1fae5;font-weight:850;line-height:1.45}.stats{display:grid;gap:10px}.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:12px}.stat small{display:block;font-weight:850;margin-bottom:5px}.stat strong{font-size:18px}.content-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.article{line-height:1.72;color:#334155}.article h2,.article h3{color:var(--ink);letter-spacing:-.03em}.formula,.note{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;margin:12px 0}.formula{font-weight:850;color:var(--accent2);overflow-wrap:anywhere}.note{color:#334155;font-weight:750}.link-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.link-grid a{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;font-weight:850}.table-wrap{overflow-x:auto}.table{width:100%;border-collapse:separate;border-spacing:0 8px}.table td,.table th{background:#fff;padding:10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:left}.table th{font-size:13px;color:var(--muted)}details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;margin:10px 0}summary{font-weight:900;cursor:pointer}.faq-section{margin-top:18px}.category-section{margin-top:18px}.category-nav{display:flex;gap:8px;flex-wrap:wrap}.category-nav a{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 11px;color:#334155;font-size:12px;font-weight:900}.category-nav a[aria-current="page"]{background:var(--ink);color:#fff;border-color:var(--ink)}footer{margin-top:28px;color:var(--muted);font-weight:750;text-align:center}footer a{text-decoration:underline;text-underline-offset:3px}
+    @media(max-width:860px){.layout,.content-grid{grid-template-columns:1fr}.result-card{position:static}.form-grid,.link-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero h1{font-size:42px}.hero p{font-size:16px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body data-slug="grain_storage_yield_forecast_calculator">
+<main class="page">
+  <nav class="nav" aria-label="Hauptnavigation"><a class="logo" href="/de/"><span>Tool</span>box</a><a class="nav-pill" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a></nav>
+  <nav class="breadcrumb" aria-label="Breadcrumb-Navigation"><a href="/de/">Startseite</a><span aria-hidden="true">›</span><a href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a><span aria-hidden="true">›</span><span aria-current="page">Getreidelager-Ertragsprognose-Rechner</span></nav>
+
+  <section class="hero"><div class="eyebrow">#2336 · Rechner für Landwirtschaft & Haustiere</div><h1>Getreidelager-Ertragsprognose-Rechner</h1><p>Der Rechner schätzt die vermarktbare Getreidemenge nach Feuchteanpassung und zusätzlichen Lagerverlusten. Er trennt dabei den reinen Feuchteschwund von sonstigen Verlusten und zeigt die erwartete Endmenge sowie die Gesamtminderung. Das hilft bei Lager-, Verkaufs- und Transportplanung, ohne eine tatsächliche Qualitätsprüfung zu ersetzen.</p></section>
+
+  <section class="layout">
+    <div>
+      <section class="card card-pad">
+        <div class="section-title"><h2>Rechner</h2><small>Mengenprognose im Lager</small></div>
+        <form id="calculatorForm" novalidate>
+          <div class="form-grid"><div class="field"><label for="incoming">Eingangsmengen</label><div class="input-wrap"><input id="incoming" type="number" value="100" min="0.001" max="10000000" step="0.001" required><span>t</span></div></div><div class="field"><label for="current">Eingangsfeuchte</label><div class="input-wrap"><input id="current" type="number" value="18" min="0" max="99" step="0.1" required><span>%</span></div></div><div class="field"><label for="target">Zielfeuchte</label><div class="input-wrap"><input id="target" type="number" value="14" min="0" max="99" step="0.1" required><span>%</span></div></div><div class="field"><label for="otherLoss">Weitere Lagerverluste</label><div class="input-wrap"><input id="otherLoss" type="number" value="2" min="0" max="100" step="0.1" required><span>%</span></div></div></div>
+          <div class="error-box" id="formError" role="alert" aria-live="assertive"></div>
+          <div class="btn-row"><button class="primary" type="submit">Berechnen</button><button class="ghost" type="reset">Zurücksetzen</button></div>
+        </form>
+      </section>
+      <div class="ad-slot" aria-label="Werbung"><!-- Auto Ads --></div>
+    </div>
+
+    <aside class="card card-pad result-card" aria-labelledby="resultHeading">
+      <div class="section-title"><h2 id="resultHeading">Ergebnis</h2><small>Live-Schätzung</small></div>
+      <div id="resultLive" aria-live="polite" aria-atomic="true">
+        <div class="big-number" id="mainResult">—</div>
+        <p class="result-sub" id="summary">Gib die Werte ein und starte die Berechnung.</p>
+        <p class="interpretation" id="interpretation">Hier erscheint eine praktische Einordnung des Ergebnisses.</p>
+      </div>
+
+      <div class="stats" id="resultStats"><div class="stat"><small>Menge nach Feuchteanpassung</small><strong id="moistureAdjusted">—</strong></div><div class="stat"><small>Weitere Verlustmenge</small><strong id="otherLossAmount">—</strong></div><div class="stat"><small>Gesamtminderung</small><strong id="totalShrink">—</strong></div></div>
+    </aside>
+  </section>
+
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>So verwendest du diesen Rechner</h2><ol><li>Eingangsmenge und Eingangsfeuchte eintragen.</li><li>Zielfeuchte festlegen.</li><li>Zusätzliche Lagerverluste als Prozentwert ansetzen.</li><li>Endmenge, Feuchteeffekt und weitere Verluste vergleichen.</li></ol></article>
+    <article class="card card-pad article"><h2>Formel</h2><div class="formula">Trockenmasse = Eingang × (1 − Eingangsfeuchte)</div><div class="formula">Menge nach Feuchteanpassung = Trockenmasse ÷ (1 − Zielfeuchte)</div><div class="formula">Endmenge = feuchteangepasste Menge × (1 − weitere Lagerverluste)</div><h3>Was das Ergebnis bedeutet</h3><p>Die Endmenge ist eine Mengenprognose nach zwei getrennten Effekten: Änderung des Wasseranteils und sonstigen Lagerverlusten.</p><p class="note">Bei höherer Zielfeuchte kann die feuchteangepasste Masse rechnerisch steigen. Ob eine solche Konditionierung technisch oder rechtlich zulässig ist, wird hier nicht bewertet.</p></article>
+  </section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Beispielrechnung</h2><p>Beispiel mit 100 t bei 18 % Eingangsfeuchte, 14 % Zielfeuchte und 2 % weiteren Verlusten:</p><ul><li>Trockenmasse: 82,000 t</li><li>Menge nach Feuchteanpassung: 95,349 t</li><li>Prognostizierte Endmenge: 93,442 t; Gesamtminderung: 6,558 t</li></ul></article>
+    <article class="card card-pad article"><h2>Tipps für bessere Ergebnisse</h2><ul><li>Feuchtewerte mit repräsentativen Proben bestimmen.</li><li>Mechanische Verluste und Qualitätsaussortierung realistisch einschätzen.</li><li>Für Vertragsmengen einen Sicherheitsabschlag einplanen.</li><li>Ein Szenario mit höheren Verlusten als Risikofall rechnen.</li></ul></article>
+  </section>
+
+  <section class="card card-pad article faq-section"><h2>Häufig gestellte Fragen</h2><details><summary>Wie unterscheidet sich Feuchteschwund von Lagerverlust?</summary><p>Feuchteschwund verändert den Wasseranteil bei gleicher Trockenmasse; weitere Lagerverluste reduzieren die gesamte feuchteangepasste Menge.</p></details><details><summary>Kann die Menge nach Feuchteanpassung größer als die Eingangsmenge sein?</summary><p>Ja, wenn die Zielfeuchte höher als die Eingangsfeuchte ist und rechnerisch Wasser hinzukommt.</p></details><details><summary>Sind Qualitätsabzüge im Ergebnis enthalten?</summary><p>Nur wenn du sie als weitere Lagerverluste in Prozent abbildest.</p></details><details><summary>Warum wird zuerst die Feuchte angepasst?</summary><p>So bleiben Wasserbilanz und sonstige Verluste getrennt nachvollziehbar.</p></details><details><summary>Ist die prognostizierte Endmenge eine Garantie?</summary><p>Nein. Sie hängt vollständig von den eingegebenen Feuchte- und Verlustannahmen ab.</p></details></section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Ähnliche Rechner</h2><div class="link-grid"><a href="/de/calculator/grain_storage_water_needs_estimator/">Wasserbilanz für Lagergetreide</a><a href="/de/calculator/grain_storage_feed_conversion_calculator/">Futterverwertung bei Lagergetreide</a><a href="/de/calculator/grain_storage_nutrient_rate_estimator/">Nährstoffzugabe für Lagergetreide</a><a href="/de/calculator/grain_storage_energy_cost_estimator/">Energiekosten der Getreidelagerung</a></div></article>
+    <article class="card card-pad"><h2>Wichtige Kennzahlen</h2><div class="table-wrap"><table class="table"><tr><th>Kenngröße</th><th>Bedeutung</th></tr><tr><td>Feuchteeffekt</td><td>Massenänderung durch geänderten Wasseranteil</td></tr><tr><td>Weitere Verluste</td><td>Zusätzlicher prozentualer Lagerverlust</td></tr><tr><td>Endmenge</td><td>Prognostizierte verfügbare Masse</td></tr></table></div></article>
+  </section>
+
+  <section class="card card-pad category-section">
+    <div class="section-title"><h2>Rechner-Kategorien entdecken</h2><small>22 Kategorien</small></div>
+    <nav class="category-nav" aria-label="Rechner-Kategorien">
+      <a href="/de/calculator/categories/ai-data-technology/">KI & Technologie</a><a href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft & Haustiere</a><a href="/de/calculator/categories/business-operations/">Unternehmen</a><a href="/de/calculator/categories/sales-marketing-audience/">Creator & Social Media</a><a href="/de/calculator/categories/online-selling-retail/">E-Commerce</a><a href="/de/calculator/categories/learning-grades/">Bildung</a><a href="/de/calculator/categories/energy-sustainability/">Energie & Umwelt</a><a href="/de/calculator/categories/money-investing/">Finanzen</a><a href="/de/calculator/categories/food-cooking-hospitality/">Gastronomie & Hotellerie</a><a href="/de/calculator/categories/health-body-fitness/">Gesundheit & Fitness</a><a href="/de/calculator/categories/legal-safety-compliance/">Recht & Compliance</a><a href="/de/calculator/categories/home-everyday-life/">Lifestyle & Haushalt</a><a href="/de/calculator/categories/shipping-supply-chain/">Logistik & Fertigung</a><a href="/de/calculator/categories/sales-marketing-audience/">Marketing</a><a href="/de/calculator/categories/time-productivity/">Produktivität</a><a href="/de/calculator/categories/property-construction/">Immobilien & Bau</a><a href="/de/calculator/categories/jobs-pay-workforce/">Gehalt & Personalwesen</a><a href="/de/calculator/categories/science-math-engineering/">Wissenschaft & Ingenieurwesen</a><a href="/de/calculator/categories/travel-events-recreation/">Sport & Gaming</a><a href="/de/calculator/categories/startups-digital-business/">Startups & SaaS</a><a href="/de/calculator/categories/taxes-insurance-benefits/">Steuern & Versicherungen</a><a href="/de/calculator/categories/travel-events-recreation/">Reisen & Veranstaltungen</a>
+    </nav>
+  </section>
+
+  <footer>© Toolbox · <a href="/about/">Über uns</a> · <a href="/contact/">Kontakt</a> · <a href="/privacy-policy/">Datenschutz</a> · <a href="/terms-of-use/">Nutzungsbedingungen</a> · <a href="/de/sitemap.xml">Sitemap</a></footer>
+</main>
+<noscript><p class="page">Dieser Rechner benötigt JavaScript, um Berechnungen durchzuführen.</p></noscript>
+<script>
+(() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const finite = value => value !== '' && value !== null && value !== undefined && Number.isFinite(Number(value));
+  const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
+  const formatNumber = (value, digits = 2) => Number(value).toLocaleString('de-DE', { maximumFractionDigits: digits });
+  const formatMoney = (value, currency = 'USD', digits = 2) => new Intl.NumberFormat('de-DE', { style: 'currency', currency, maximumFractionDigits: digits }).format(value);
+  const formatPercent = (value, digits = 2) => `${Number(value).toLocaleString('de-DE', { minimumFractionDigits: digits, maximumFractionDigits: digits })} %`;
+  const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
+  const showError = message => { const box = byId('formError'); box.textContent = message; box.classList.add('is-visible'); };
+  const clearError = () => { const box = byId('formError'); box.textContent = ''; box.classList.remove('is-visible'); document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute('aria-invalid', 'false')); };
+  const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute('aria-invalid', 'true'); showError(message); if (node) node.focus(); return false; };
+
+  
+  function calculate(){
+    const ids=['incoming','current','target','otherLoss']; for(const id of ids){if(!finite(byId(id).value)) return invalidate(id,'Bitte gib in allen Feldern gültige Zahlen ein.');}
+    const m=Number(byId('incoming').value),c=Number(byId('current').value)/100,t=Number(byId('target').value)/100,l=Number(byId('otherLoss').value);
+    if(m<=0) return invalidate('incoming','Die Eingangsmenge muss größer als 0 sein.'); if(c<0||c>=0.99) return invalidate('current','Die Eingangsfeuchte muss zwischen 0 und unter 99 % liegen.'); if(t<0||t>=0.99) return invalidate('target','Die Zielfeuchte muss zwischen 0 und unter 99 % liegen.'); if(l<0||l>100) return invalidate('otherLoss','Weitere Verluste müssen zwischen 0 und 100 % liegen.');
+    const dry=m*(1-c), adjusted=dry/(1-t), final=adjusted*(1-l/100), other=adjusted-final, shrink=m-final;
+    setText('mainResult',formatNumber(final,3)+' t'); setText('summary','Prognostizierte Endmenge nach Feuchteanpassung und weiteren Lagerverlusten.');
+    setText('interpretation','Aus '+formatNumber(m,3)+' t Eingang ergeben sich unter den gewählten Annahmen rund '+formatNumber(final,3)+' t Endmenge. Die Gesamtminderung gegenüber dem Eingang beträgt '+formatNumber(shrink,3)+' t.');
+    setText('moistureAdjusted',formatNumber(adjusted,3)+' t'); setText('otherLossAmount',formatNumber(other,3)+' t'); setText('totalShrink',formatNumber(shrink,3)+' t');
+  }
+
+  const form = byId('calculatorForm');
+  form.addEventListener('submit', event => { event.preventDefault(); clearError(); calculate(); });
+  form.addEventListener('reset', () => { clearError(); window.setTimeout(calculate, 0); });
+  form.addEventListener('input', event => { if (event.target.matches('input,select')) event.target.setAttribute('aria-invalid', 'false'); });
+  clearError();
+  calculate();
+})();
+</script>
+</body>
+</html>

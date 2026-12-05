@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Auslastungsrechner für Rückwärtslogistik | Toolbox</title>
+  <meta name="description" content="Mit diesem Rechner lässt sich prüfen, wie stark eine Retourenstation durch das aktuelle Rücksendevolumen beansprucht wird. Aus Rücksendungen pro Tag, ve.">
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/reverse_logistics_utilization_calculator/">
+  <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/reverse_logistics_utilization_calculator/">
+  <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/reverse_logistics_utilization_calculator/">
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/reverse_logistics_utilization_calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/reverse_logistics_utilization_calculator/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:site_name" content="Toolbox">
+  <meta property="og:title" content="Auslastungsrechner für Rückwärtslogistik | Toolbox">
+  <meta property="og:description" content="Mit diesem Rechner lässt sich prüfen, wie stark eine Retourenstation durch das aktuelle Rücksendevolumen beansprucht wird. Aus Rücksendungen pro Tag, ve.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/reverse_logistics_utilization_calculator/">
+  <meta property="og:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Auslastungsrechner für Rückwärtslogistik | Toolbox">
+  <meta name="twitter:description" content="Mit diesem Rechner lässt sich prüfen, wie stark eine Retourenstation durch das aktuelle Rücksendevolumen beansprucht wird. Aus Rücksendungen pro Tag, ve.">
+  <meta name="twitter:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <!-- FIXED ADSENSE LOADER: KEEP EXACTLY ONCE PER PAGE -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3030226322885854" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Versand & Lieferkette","item":"https://www.toolboxapp.cc/de/calculator/categories/shipping-supply-chain/"},{"@type":"ListItem","position":3,"name":"Auslastungsrechner für Rückwärtslogistik","item":"https://www.toolboxapp.cc/de/calculator/reverse_logistics_utilization_calculator/"}]},{"@type":"WebApplication","name":"Auslastungsrechner für Rückwärtslogistik","applicationCategory":"BusinessApplication","operatingSystem":"Beliebiger moderner Webbrowser","url":"https://www.toolboxapp.cc/de/calculator/reverse_logistics_utilization_calculator/","description":"Mit diesem Rechner lässt sich prüfen, wie stark eine Retourenstation durch das aktuelle Rücksendevolumen beansprucht wird. Aus Rücksendungen pro Tag, ve.","inLanguage":"de-DE","isAccessibleForFree":true}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie berechne ich die Auslastung einer Retourenabteilung?","acceptedAnswer":{"@type":"Answer","text":"Teile die für alle Rücksendungen benötigte Arbeitszeit durch die verfügbare produktive Arbeitszeit des Teams und multipliziere mit 100."}},{"@type":"Question","name":"Welche Bearbeitungszeit sollte ich pro Retoure eingeben?","acceptedAnswer":{"@type":"Answer","text":"Verwende möglichst den gemessenen Durchschnitt vom Start der Bearbeitung bis zum Abschluss der internen Retourenaufgabe."}},{"@type":"Question","name":"Warum ist eine Zielauslastung unter 100 Prozent sinnvoll?","acceptedAnswer":{"@type":"Answer","text":"Ein Puffer hilft, schwankende Mengen, Nacharbeit, Störungen und kurzfristige Personalausfälle aufzufangen."}},{"@type":"Question","name":"Was bedeutet eine Auslastung über 100 Prozent?","acceptedAnswer":{"@type":"Answer","text":"Das geplante Tagesvolumen benötigt mehr produktive Arbeitszeit als verfügbar ist. Rückstände oder zusätzliche Kapazität sind dann wahrscheinlich."}},{"@type":"Question","name":"Kann ich mit dem Rechner Personalbedarf abschätzen?","acceptedAnswer":{"@type":"Answer","text":"Ja. Die Kapazitätsreserve und der Vergleich mit der Zielauslastung zeigen, ob zusätzliche produktive Stunden oder Mitarbeitende erforderlich sind."}}]}</script>
+<style>
+    :root{--bg:#f7f4ee;--card:rgba(255,255,255,.86);--ink:#1e293b;--muted:#64748b;--line:rgba(30,41,59,.11);--accent:#13b981;--accent-dark:#0f8d67;--accent2:#2563eb;--danger:#b91c1c;--shadow:0 18px 50px rgba(15,23,42,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(circle at 10% 0%,rgba(19,185,129,.14),transparent 34%),radial-gradient(circle at 90% 10%,rgba(37,99,235,.13),transparent 32%),var(--bg);color:var(--ink);line-height:1.55}a{color:inherit;text-decoration:none}.page{width:min(1120px,92vw);margin:auto;padding:24px 0 54px}.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:20px}.logo{font-weight:950;font-size:25px;letter-spacing:-.04em}.logo span{color:var(--accent)}.nav-pill,.eyebrow{border:1px solid var(--line);background:rgba(255,255,255,.64);border-radius:999px;padding:8px 12px;font-size:13px;font-weight:850;color:var(--muted);display:inline-flex;width:max-content}.breadcrumb{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);margin:10px 0 24px;flex-wrap:wrap}.breadcrumb a{font-weight:800}.hero{display:grid;gap:10px;margin-bottom:22px}.hero h1{font-size:clamp(34px,6vw,62px);line-height:.98;margin:0;letter-spacing:-.055em}.hero p{font-size:18px;color:var(--muted);max-width:790px;margin:0;line-height:1.6}.layout{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.card{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);backdrop-filter:blur(12px)}.card-pad{padding:18px}.section-title{display:flex;justify-content:space-between;gap:12px;align-items:start;margin-bottom:16px}.section-title h2{margin:0;font-size:22px;letter-spacing:-.03em}.section-title small{color:var(--muted);font-weight:800}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field.full{grid-column:1/-1}label{display:block;font-size:13px;font-weight:850;color:var(--muted);margin-bottom:7px}.help{display:block;margin-top:5px;color:var(--muted);font-size:12px}.input-wrap{display:flex;align-items:center;border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden}.input-wrap:focus-within{border-color:rgba(19,185,129,.65);box-shadow:0 0 0 4px rgba(19,185,129,.12)}.input-wrap span{padding:0 12px;color:var(--muted);font-weight:900;white-space:nowrap}input,select{width:100%;border:0;outline:0;padding:14px 12px;font:inherit;font-size:16px;background:transparent;color:var(--ink);font-weight:800}input[aria-invalid="true"],select[aria-invalid="true"]{background:#fef2f2}.btn-row{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}button{border:0;border-radius:999px;padding:13px 18px;font:inherit;font-weight:950;cursor:pointer}.primary{background:var(--accent);color:#fff}.primary:hover{background:var(--accent-dark)}.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid rgba(37,99,235,.45);outline-offset:3px}.error-box{display:none;margin-top:14px;border:1px solid #fecaca;background:#fff1f2;color:var(--danger);border-radius:16px;padding:11px 13px;font-weight:800}.error-box.is-visible{display:block}.ad-slot{margin:14px 0;border:1px dashed rgba(100,116,139,.35);border-radius:22px;min-height:92px;display:grid;place-items:center;color:var(--muted);background:rgba(255,255,255,.45);font-weight:800}.result-card{position:sticky;top:18px;background:linear-gradient(145deg,#111827,#1e293b)!important;color:#f8fafc;border-color:rgba(255,255,255,.12)!important;box-shadow:0 24px 70px rgba(15,23,42,.28)!important}.result-card .section-title h2,.result-card .stat strong{color:#f8fafc}.result-card .section-title small,.result-card .result-sub,.result-card .stat small{color:#cbd5e1}.big-number{font-size:clamp(34px,5vw,54px);font-weight:950;letter-spacing:-.05em;color:#34d399;margin:8px 0;overflow-wrap:anywhere}.result-sub{line-height:1.55;margin:0 0 10px}.interpretation{margin:0 0 16px;padding:13px 14px;border-radius:18px;background:rgba(52,211,153,.10);border:1px solid rgba(52,211,153,.28);color:#d1fae5;font-weight:850;line-height:1.45}.stats{display:grid;gap:10px}.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:12px}.stat small{display:block;font-weight:850;margin-bottom:5px}.stat strong{font-size:18px}.content-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.article{line-height:1.72;color:#334155}.article h2,.article h3{color:var(--ink);letter-spacing:-.03em}.formula,.note{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;margin:12px 0}.formula{font-weight:850;color:var(--accent2);overflow-wrap:anywhere}.note{color:#334155;font-weight:750}.link-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.link-grid a{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;font-weight:850}.table-wrap{overflow-x:auto}.table{width:100%;border-collapse:separate;border-spacing:0 8px}.table td,.table th{background:#fff;padding:10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:left}.table th{font-size:13px;color:var(--muted)}details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;margin:10px 0}summary{font-weight:900;cursor:pointer}.faq-section{margin-top:18px}.category-section{margin-top:18px}.category-nav{display:flex;gap:8px;flex-wrap:wrap}.category-nav a{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 11px;color:#334155;font-size:12px;font-weight:900}.category-nav a[aria-current="page"]{background:var(--ink);color:#fff;border-color:var(--ink)}footer{margin-top:28px;color:var(--muted);font-weight:750;text-align:center}footer a{text-decoration:underline;text-underline-offset:3px}
+    @media(max-width:860px){.layout,.content-grid{grid-template-columns:1fr}.result-card{position:static}.form-grid,.link-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero h1{font-size:42px}.hero p{font-size:16px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body data-slug="reverse_logistics_utilization_calculator">
+<main class="page">
+  <nav class="nav" aria-label="Hauptnavigation"><a class="logo" href="/de/"><span>Tool</span>box</a><a class="nav-pill" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a></nav>
+  <nav class="breadcrumb" aria-label="Breadcrumb-Navigation"><a href="/de/">Startseite</a><span aria-hidden="true">›</span><a href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a><span aria-hidden="true">›</span><span aria-current="page">Auslastungsrechner für Rückwärtslogistik</span></nav>
+
+  <section class="hero"><div class="eyebrow">#2072 · Rechner für Logistik & Fertigung</div><h1>Auslastungsrechner für Rückwärtslogistik</h1><p>Mit diesem Rechner lässt sich prüfen, wie stark eine Retourenstation durch das aktuelle Rücksendevolumen beansprucht wird. Aus Rücksendungen pro Tag, verfügbarer Arbeitszeit, Mitarbeitenden und durchschnittlicher Bearbeitungszeit entsteht eine belastbare Kapazitäts- und Auslastungsschätzung für Personal- und Schichtplanung.</p></section>
+
+  <section class="layout">
+    <div>
+      <section class="card card-pad">
+        <div class="section-title"><h2>Rechner</h2><small>Volumen- und Personaldaten</small></div>
+        <form id="calculatorForm" novalidate>
+          <div class="form-grid"><div class="field"><label for="returnsPerDay">Rücksendungen pro Tag</label><div class="input-wrap"><input id="returnsPerDay" type="number" value="320" min="0" max="100000" step="1" required><span>Stk.</span></div></div><div class="field"><label for="minutesPerReturn">Bearbeitungszeit je Rücksendung</label><div class="input-wrap"><input id="minutesPerReturn" type="number" value="8" min="0.1" max="480" step="0.1" required><span>Min.</span></div></div><div class="field"><label for="staff">Mitarbeitende im Prozess</label><div class="input-wrap"><input id="staff" type="number" value="8" min="1" max="1000" step="1" required><span>Pers.</span></div></div><div class="field"><label for="hoursPerStaff">Produktive Stunden je Person</label><div class="input-wrap"><input id="hoursPerStaff" type="number" value="7" min="0.5" max="24" step="0.1" required><span>Std.</span></div></div><div class="field"><label for="targetUtil">Zielauslastung</label><div class="input-wrap"><input id="targetUtil" type="number" value="85" min="10" max="100" step="0.5" required><span>%</span></div><small class="help">Reserve für Schwankungen und Störungen berücksichtigen</small></div></div>
+          <div class="error-box" id="formError" role="alert" aria-live="assertive"></div>
+          <div class="btn-row"><button class="primary" type="submit">Berechnen</button><button class="ghost" type="reset">Zurücksetzen</button></div>
+        </form>
+      </section>
+      <div class="ad-slot" aria-label="Werbung"><!-- Auto Ads werden über den Loader im Kopfbereich bereitgestellt. --></div>
+    </div>
+
+    <aside class="card card-pad result-card" aria-labelledby="resultHeading">
+      <div class="section-title"><h2 id="resultHeading">Ergebnis</h2><small>Live-Schätzung</small></div>
+      <div id="resultLive" aria-live="polite" aria-atomic="true">
+        <div class="big-number" id="mainResult">—</div>
+        <p class="result-sub" id="summary">Gib die Werte ein und starte die Berechnung.</p>
+        <p class="interpretation" id="interpretation">Hier erscheint eine praktische Einordnung des Ergebnisses.</p>
+      </div>
+
+      <div class="stats" id="resultStats"><div class="stat"><small>Kapazität pro Tag</small><strong id="capacity">—</strong></div><div class="stat"><small>Benötigte Arbeitsstunden</small><strong id="loadHours">—</strong></div><div class="stat"><small>Kapazitätsreserve</small><strong id="gap">—</strong></div></div>
+    </aside>
+  </section>
+
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>So verwendest du diesen Rechner</h2><ol><li>Gib die geforderten Betriebs- und Mengenwerte ein.</li><li>Prüfe Einheiten und Zeitbezug der Daten.</li><li>Klicke auf „Berechnen“ und lies Hauptwert sowie Zusatzkennzahlen.</li><li>Verändere einzelne Annahmen, um operative Szenarien zu vergleichen.</li></ol></article>
+    <article class="card card-pad article"><h2>Formel</h2><div class="formula">Auslastung = benötigte Arbeitsminuten ÷ verfügbare Arbeitsminuten × 100</div><h3>Was das Ergebnis bedeutet</h3><p>Eine Auslastung nahe oder über 100 % bedeutet, dass das geplante Volumen die rechnerische Kapazität vollständig bindet oder überschreitet. Der Vergleich mit der Zielauslastung zeigt, wie viel Puffer für Schwankungen verbleibt.</p><p class="note">Der Rechner betrachtet produktive Nettozeit. Pausen, Meetings, Ausfälle und Nebenaufgaben sollten daher bereits über die produktiven Stunden je Person berücksichtigt werden.</p></article>
+  </section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Beispielrechnung</h2><p>320 Rücksendungen × 8 Minuten = 2.560 Minuten Bedarf. 8 Mitarbeitende × 7 Stunden × 60 = 3.360 Minuten Kapazität. Die Auslastung beträgt <strong>76,19 %</strong>.</p></article>
+    <article class="card card-pad article"><h2>Tipps für bessere Ergebnisse</h2><ul><li>Produktive statt bezahlter Stunden verwenden.</li><li>Bearbeitungszeiten aus mehreren Tagen mitteln.</li><li>Zielauslastung unter 100 % wählen, wenn Volumen stark schwankt.</li><li>Spitzen nach Retourenkanal oder Produktgruppe getrennt simulieren.</li></ul></article>
+  </section>
+
+  <section class="card card-pad article faq-section"><h2>Häufig gestellte Fragen</h2><details><summary>Wie berechne ich die Auslastung einer Retourenabteilung?</summary><p>Teile die für alle Rücksendungen benötigte Arbeitszeit durch die verfügbare produktive Arbeitszeit des Teams und multipliziere mit 100.</p></details><details><summary>Welche Bearbeitungszeit sollte ich pro Retoure eingeben?</summary><p>Verwende möglichst den gemessenen Durchschnitt vom Start der Bearbeitung bis zum Abschluss der internen Retourenaufgabe.</p></details><details><summary>Warum ist eine Zielauslastung unter 100 Prozent sinnvoll?</summary><p>Ein Puffer hilft, schwankende Mengen, Nacharbeit, Störungen und kurzfristige Personalausfälle aufzufangen.</p></details><details><summary>Was bedeutet eine Auslastung über 100 Prozent?</summary><p>Das geplante Tagesvolumen benötigt mehr produktive Arbeitszeit als verfügbar ist. Rückstände oder zusätzliche Kapazität sind dann wahrscheinlich.</p></details><details><summary>Kann ich mit dem Rechner Personalbedarf abschätzen?</summary><p>Ja. Die Kapazitätsreserve und der Vergleich mit der Zielauslastung zeigen, ob zusätzliche produktive Stunden oder Mitarbeitende erforderlich sind.</p></details></section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Ähnliche Rechner</h2><div class="link-grid"><a href="/de/calculator/reverse_logistics_capacity_estimator/">Kapazitätsrechner für Rückwärtslogistik</a><a href="/de/calculator/reverse_logistics_per_shipment_cost_estimator/">Kosten-pro-Sendung-Rechner für Rückwärtslogistik</a><a href="/de/calculator/reverse_logistics_transit_duration_estimator/">Laufzeitrechner für Rückwärtslogistik</a><a href="/de/calculator/reverse_logistics_service_level_estimator/">Servicegrad-Rechner für Rückwärtslogistik</a></div></article>
+    <article class="card card-pad"><h2>Kapazitätslogik</h2><div class="table-wrap"><table class="table"><tr><th>Kennzahl</th><th>Definition</th></tr><tr><td>Bedarf</td><td>Volumen × Minuten je Retoure</td></tr><tr><td>Kapazität</td><td>Personal × produktive Stunden</td></tr><tr><td>Reserve</td><td>Zielkapazität minus Volumen</td></tr></table></div></article>
+  </section>
+
+  <section class="card card-pad category-section">
+    <div class="section-title"><h2>Rechner-Kategorien entdecken</h2><small>22 Kategorien</small></div>
+    <nav class="category-nav" aria-label="Rechner-Kategorien">
+      <a href="/de/calculator/categories/ai-data-technology/">KI & Technologie</a><a href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft & Haustiere</a><a href="/de/calculator/categories/business-operations/">Unternehmen</a><a href="/de/calculator/categories/sales-marketing-audience/">Creator & Social Media</a><a href="/de/calculator/categories/online-selling-retail/">E-Commerce</a><a href="/de/calculator/categories/learning-grades/">Bildung</a><a href="/de/calculator/categories/energy-sustainability/">Energie & Umwelt</a><a href="/de/calculator/categories/money-investing/">Finanzen</a><a href="/de/calculator/categories/food-cooking-hospitality/">Gastronomie & Hotellerie</a><a href="/de/calculator/categories/health-body-fitness/">Gesundheit & Fitness</a><a href="/de/calculator/categories/legal-safety-compliance/">Recht & Compliance</a><a href="/de/calculator/categories/home-everyday-life/">Lifestyle & Haushalt</a><a href="/de/calculator/categories/shipping-supply-chain/">Logistik & Fertigung</a><a href="/de/calculator/categories/sales-marketing-audience/">Marketing</a><a href="/de/calculator/categories/time-productivity/">Produktivität</a><a href="/de/calculator/categories/property-construction/">Immobilien & Bau</a><a href="/de/calculator/categories/jobs-pay-workforce/">Gehalt & Personalwesen</a><a href="/de/calculator/categories/science-math-engineering/">Wissenschaft & Ingenieurwesen</a><a href="/de/calculator/categories/travel-events-recreation/">Sport & Gaming</a><a href="/de/calculator/categories/startups-digital-business/">Startups & SaaS</a><a href="/de/calculator/categories/taxes-insurance-benefits/">Steuern & Versicherungen</a><a href="/de/calculator/categories/travel-events-recreation/">Reisen & Veranstaltungen</a>
+    </nav>
+  </section>
+
+  <footer>© Toolbox · <a href="/about/">Über uns</a> · <a href="/contact/">Kontakt</a> · <a href="/privacy-policy/">Datenschutz</a> · <a href="/terms-of-use/">Nutzungsbedingungen</a> · <a href="/de/sitemap.xml">Sitemap</a></footer>
+</main>
+<noscript><p class="page">Dieser Rechner benötigt JavaScript, um Berechnungen durchzuführen.</p></noscript>
+<script>
+(() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const finite = value => value !== '' && value !== null && value !== undefined && Number.isFinite(Number(value));
+  const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
+  const formatNumber = (value, digits = 2) => Number(value).toLocaleString('de-DE', { maximumFractionDigits: digits });
+  const formatMoney = (value, currency = 'USD', digits = 2) => new Intl.NumberFormat('de-DE', { style: 'currency', currency, maximumFractionDigits: digits }).format(value);
+  const formatPercent = (value, digits = 2) => `${Number(value).toLocaleString('de-DE', { minimumFractionDigits: digits, maximumFractionDigits: digits })} %`;
+  const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
+  const showError = message => { const box = byId('formError'); box.textContent = message; box.classList.add('is-visible'); };
+  const clearError = () => { const box = byId('formError'); box.textContent = ''; box.classList.remove('is-visible'); document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute('aria-invalid', 'false')); };
+  const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute('aria-invalid', 'true'); showError(message); if (node) node.focus(); return false; };
+
+  function calculate(){
+  const ids=['returnsPerDay','minutesPerReturn','staff','hoursPerStaff','targetUtil']; for(const id of ids){if(!finite(byId(id).value)) return invalidate(id,'Bitte gib für alle Felder gültige Zahlen ein.');}
+  const r=Number(byId('returnsPerDay').value), m=Number(byId('minutesPerReturn').value), s=Number(byId('staff').value), h=Number(byId('hoursPerStaff').value), target=Number(byId('targetUtil').value);
+  if(r<0||m<=0||s<=0||h<=0||target<=0||target>100) return invalidate('returnsPerDay','Bitte prüfe Volumen, Zeiten, Personal und Zielauslastung.');
+  const demandMin=r*m, availMin=s*h*60, util=availMin>0?demandMin/availMin*100:0, capacity=availMin/m, targetCapacity=capacity*target/100, reserve=targetCapacity-r;
+  setText('mainResult',formatPercent(util,2)); setText('summary',formatNumber(r,0)+' Rücksendungen bei '+formatNumber(capacity,0)+' theoretischer Tageskapazität');
+  setText('interpretation',util>100?'Die rechnerische Kapazität reicht nicht aus. Reduziere Bearbeitungszeit oder erhöhe produktive Stunden.':util>target?'Die Auslastung liegt über dem Zielwert; der operative Puffer ist knapp.':'Die Auslastung liegt innerhalb des Zielkorridors und lässt rechnerisch Reserve.');
+  setText('capacity',formatNumber(capacity,0)+' Stk./Tag'); setText('loadHours',formatNumber(demandMin/60,1)+' Std.'); setText('gap',(reserve>=0?'+':'')+formatNumber(reserve,0)+' Stk. bis Ziel');
+}
+
+  const form = byId('calculatorForm');
+  form.addEventListener('submit', event => { event.preventDefault(); clearError(); calculate(); });
+  form.addEventListener('reset', () => { clearError(); window.setTimeout(calculate, 0); });
+  form.addEventListener('input', event => { if (event.target.matches('input,select')) event.target.setAttribute('aria-invalid', 'false'); });
+  clearError();
+  calculate();
+})();
+</script>
+</body>
+</html>

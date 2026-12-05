@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Serverkapazität für Gilden | Toolbox</title>
+  <meta name="description" content="Schätze, wie viele gleichzeitig aktive Nutzer eine Gilden- oder Community-Infrastruktur unter einer gegebenen Ressourcenlast tragen kann. Der Rechner…">
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/guild_management_server_capacity_estimator/">
+  <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/guild_management_server_capacity_estimator/">
+  <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/guild_management_server_capacity_estimator/">
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/guild_management_server_capacity_estimator/">
+  <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/guild_management_server_capacity_estimator/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:site_name" content="Toolbox">
+  <meta property="og:title" content="Serverkapazität für Gilden | Toolbox">
+  <meta property="og:description" content="Schätze, wie viele gleichzeitig aktive Nutzer eine Gilden- oder Community-Infrastruktur unter einer gegebenen Ressourcenlast tragen kann. Der Rechner…">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/guild_management_server_capacity_estimator/">
+  <meta property="og:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Serverkapazität für Gilden | Toolbox">
+  <meta name="twitter:description" content="Schätze, wie viele gleichzeitig aktive Nutzer eine Gilden- oder Community-Infrastruktur unter einer gegebenen Ressourcenlast tragen kann. Der Rechner…">
+  <meta name="twitter:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <!-- FIXED ADSENSE LOADER: KEEP EXACTLY ONCE PER PAGE -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3030226322885854" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Reisen, Veranstaltungen & Freizeit","item":"https://www.toolboxapp.cc/de/calculator/categories/travel-events-recreation/"},{"@type":"ListItem","position":3,"name":"Serverkapazität für Gilden","item":"https://www.toolboxapp.cc/de/calculator/guild_management_server_capacity_estimator/"}]},{"@type":"WebApplication","name":"Serverkapazität für Gilden","description":"Schätze, wie viele gleichzeitig aktive Nutzer eine Gilden- oder Community-Infrastruktur unter einer gegebenen Ressourcenlast tragen kann. Der Rechner…","url":"https://www.toolboxapp.cc/de/calculator/guild_management_server_capacity_estimator/","applicationCategory":"CalculatorApplication","operatingSystem":"Webbrowser","inLanguage":"de-DE"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Warum wird eine Sicherheitsreserve abgezogen?","acceptedAnswer":{"@type":"Answer","text":"Damit nicht die gesamte theoretische Serverleistung verplant wird und kurzfristige Lastspitzen oder Hintergrundprozesse Spielraum behalten."}},{"@type":"Question","name":"Kann ich CPU und Speicher in einer einzigen Kapazitätseinheit mischen?","acceptedAnswer":{"@type":"Answer","text":"Nur wenn du dafür bereits eine sinnvolle interne Normalisierung hast. Sonst sollten Engpässe getrennt berechnet werden."}},{"@type":"Question","name":"Warum wird die sichere Nutzerzahl abgerundet?","acceptedAnswer":{"@type":"Answer","text":"Teilnutzer sind nicht möglich; deshalb wird nur die vollständig tragbare Nutzerzahl ausgewiesen."}},{"@type":"Question","name":"Was bedeutet eine negative freie Reserve?","acceptedAnswer":{"@type":"Answer","text":"Die erwartete Spitzenlast liegt über der nach Sicherheitsreserve verfügbaren Kapazität."}},{"@type":"Question","name":"Ersetzt der Rechner einen Lasttest?","acceptedAnswer":{"@type":"Answer","text":"Nein. Er ist ein Sizing-Modell; reale Lasttests und Produktionsmonitoring sind für belastbare Kapazitätsentscheidungen erforderlich."}}]}</script>
+<style>
+    :root{--bg:#f7f4ee;--card:rgba(255,255,255,.86);--ink:#1e293b;--muted:#64748b;--line:rgba(30,41,59,.11);--accent:#13b981;--accent-dark:#0f8d67;--accent2:#2563eb;--danger:#b91c1c;--shadow:0 18px 50px rgba(15,23,42,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(circle at 10% 0%,rgba(19,185,129,.14),transparent 34%),radial-gradient(circle at 90% 10%,rgba(37,99,235,.13),transparent 32%),var(--bg);color:var(--ink);line-height:1.55}a{color:inherit;text-decoration:none}.page{width:min(1120px,92vw);margin:auto;padding:24px 0 54px}.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:20px}.logo{font-weight:950;font-size:25px;letter-spacing:-.04em}.logo span{color:var(--accent)}.nav-pill,.eyebrow{border:1px solid var(--line);background:rgba(255,255,255,.64);border-radius:999px;padding:8px 12px;font-size:13px;font-weight:850;color:var(--muted);display:inline-flex;width:max-content}.breadcrumb{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);margin:10px 0 24px;flex-wrap:wrap}.breadcrumb a{font-weight:800}.hero{display:grid;gap:10px;margin-bottom:22px}.hero h1{font-size:clamp(34px,6vw,62px);line-height:.98;margin:0;letter-spacing:-.055em}.hero p{font-size:18px;color:var(--muted);max-width:790px;margin:0;line-height:1.6}.layout{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.card{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);backdrop-filter:blur(12px)}.card-pad{padding:18px}.section-title{display:flex;justify-content:space-between;gap:12px;align-items:start;margin-bottom:16px}.section-title h2{margin:0;font-size:22px;letter-spacing:-.03em}.section-title small{color:var(--muted);font-weight:800}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field.full{grid-column:1/-1}label{display:block;font-size:13px;font-weight:850;color:var(--muted);margin-bottom:7px}.help{display:block;margin-top:5px;color:var(--muted);font-size:12px}.input-wrap{display:flex;align-items:center;border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden}.input-wrap:focus-within{border-color:rgba(19,185,129,.65);box-shadow:0 0 0 4px rgba(19,185,129,.12)}.input-wrap span{padding:0 12px;color:var(--muted);font-weight:900;white-space:nowrap}input,select{width:100%;border:0;outline:0;padding:14px 12px;font:inherit;font-size:16px;background:transparent;color:var(--ink);font-weight:800}input[aria-invalid="true"],select[aria-invalid="true"]{background:#fef2f2}.btn-row{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}button{border:0;border-radius:999px;padding:13px 18px;font:inherit;font-weight:950;cursor:pointer}.primary{background:var(--accent);color:#fff}.primary:hover{background:var(--accent-dark)}.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid rgba(37,99,235,.45);outline-offset:3px}.error-box{display:none;margin-top:14px;border:1px solid #fecaca;background:#fff1f2;color:var(--danger);border-radius:16px;padding:11px 13px;font-weight:800}.error-box.is-visible{display:block}.ad-slot{margin:14px 0;border:1px dashed rgba(100,116,139,.35);border-radius:22px;min-height:92px;display:grid;place-items:center;color:var(--muted);background:rgba(255,255,255,.45);font-weight:800}.result-card{position:sticky;top:18px;background:linear-gradient(145deg,#111827,#1e293b)!important;color:#f8fafc;border-color:rgba(255,255,255,.12)!important;box-shadow:0 24px 70px rgba(15,23,42,.28)!important}.result-card .section-title h2,.result-card .stat strong{color:#f8fafc}.result-card .section-title small,.result-card .result-sub,.result-card .stat small{color:#cbd5e1}.big-number{font-size:clamp(34px,5vw,54px);font-weight:950;letter-spacing:-.05em;color:#34d399;margin:8px 0;overflow-wrap:anywhere}.result-sub{line-height:1.55;margin:0 0 10px}.interpretation{margin:0 0 16px;padding:13px 14px;border-radius:18px;background:rgba(52,211,153,.10);border:1px solid rgba(52,211,153,.28);color:#d1fae5;font-weight:850;line-height:1.45}.stats{display:grid;gap:10px}.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:12px}.stat small{display:block;font-weight:850;margin-bottom:5px}.stat strong{font-size:18px}.content-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.article{line-height:1.72;color:#334155}.article h2,.article h3{color:var(--ink);letter-spacing:-.03em}.formula,.note{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;margin:12px 0}.formula{font-weight:850;color:var(--accent2);overflow-wrap:anywhere}.note{color:#334155;font-weight:750}.link-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.link-grid a{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;font-weight:850}.table-wrap{overflow-x:auto}.table{width:100%;border-collapse:separate;border-spacing:0 8px}.table td,.table th{background:#fff;padding:10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:left}.table th{font-size:13px;color:var(--muted)}details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;margin:10px 0}summary{font-weight:900;cursor:pointer}.faq-section{margin-top:18px}.category-section{margin-top:18px}.category-nav{display:flex;gap:8px;flex-wrap:wrap}.category-nav a{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 11px;color:#334155;font-size:12px;font-weight:900}.category-nav a[aria-current="page"]{background:var(--ink);color:#fff;border-color:var(--ink)}footer{margin-top:28px;color:var(--muted);font-weight:750;text-align:center}footer a{text-decoration:underline;text-underline-offset:3px}
+    @media(max-width:860px){.layout,.content-grid{grid-template-columns:1fr}.result-card{position:static}.form-grid,.link-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero h1{font-size:42px}.hero p{font-size:16px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body data-slug="callculator2865_guild_management_server_capacity_calculator">
+<main class="page">
+  <nav class="nav" aria-label="Hauptnavigation"><a class="logo" href="/de/"><span>Tool</span>box</a><a class="nav-pill" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a></nav>
+  <nav class="breadcrumb" aria-label="Breadcrumb-Navigation"><a href="/de/">Startseite</a><span aria-hidden="true">›</span><a href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a><span aria-hidden="true">›</span><span aria-current="page">Serverkapazität für Gilden</span></nav>
+
+  <section class="hero"><div class="eyebrow">#2865 · Rechner für Sport & Gaming</div><h1>Serverkapazität für Gilden</h1><p>Schätze, wie viele gleichzeitig aktive Nutzer eine Gilden- oder Community-Infrastruktur unter einer gegebenen Ressourcenlast tragen kann. Der Rechner verwendet verfügbare Serverkapazität, durchschnittlichen Ressourcenbedarf je Nutzer, gewünschte Sicherheitsreserve und erwartete Spitzenlast. Er liefert eine konservative Kapazitätsgrenze sowie den Ressourcenbedarf bei der eingegebenen Spitzenlast.</p></section>
+
+  <section class="layout">
+    <div>
+      <section class="card card-pad">
+        <div class="section-title"><h2>Rechner</h2><small>Eingaben</small></div>
+        <form id="calculatorForm" novalidate>
+          <div class="form-grid"><div class="field"><label for="totalCapacity">Verfügbare Serverkapazität</label><div class="input-wrap"><input id="totalCapacity" type="number" value="1000" min="0.01" max="1000000000" step="0.01" required><span>Einheiten</span></div><small class="help">Zum Beispiel CPU-, Speicher- oder kombinierte interne Kapazitätseinheiten</small></div><div class="field"><label for="perUser">Bedarf pro gleichzeitigem Nutzer</label><div class="input-wrap"><input id="perUser" type="number" value="2" min="0.0001" max="1000000" step="0.0001" required><span>Einheiten</span></div><small class="help">Durchschnittlicher Ressourcenbedarf je aktivem Nutzer</small></div><div class="field"><label for="reserve">Sicherheitsreserve</label><div class="input-wrap"><input id="reserve" type="number" value="20" min="0" max="90" step="0.01" required><span>%</span></div><small class="help">Kapazität, die nicht verplant werden soll</small></div><div class="field"><label for="peakUsers">Erwartete Spitzenlast</label><div class="input-wrap"><input id="peakUsers" type="number" value="350" min="0" max="100000000" step="1" required><span>Nutzer</span></div><small class="help">Gleichzeitig aktive Nutzer</small></div></div>
+          <div class="error-box" id="formError" role="alert" aria-live="assertive"></div>
+          <div class="btn-row"><button class="primary" type="submit">Berechnen</button><button class="ghost" type="reset">Zurücksetzen</button></div>
+        </form>
+      </section>
+      <div class="ad-slot" aria-label="Werbung"><!-- Automatische Anzeigen über den AdSense-Loader --></div>
+    </div>
+
+    <aside class="card card-pad result-card" aria-labelledby="resultHeading">
+      <div class="section-title"><h2 id="resultHeading">Ergebnis</h2><small>Live-Schätzung</small></div>
+      <div id="resultLive" aria-live="polite" aria-atomic="true">
+        <div class="big-number" id="mainResult">—</div>
+        <p class="result-sub" id="summary">Gib die Werte ein und starte die Berechnung.</p>
+        <p class="interpretation" id="interpretation">Hier erscheint eine praktische Einordnung des Ergebnisses.</p>
+      </div>
+
+      <div class="stats" id="resultStats"><div class="stat"><small>Nutzbare Kapazität</small><strong id="usableCapacity">—</strong></div><div class="stat"><small>Ressourcenbedarf bei Peak</small><strong id="peakLoad">—</strong></div><div class="stat"><small>Freie Reserve nach Peak</small><strong id="headroom">—</strong></div></div>
+    </aside>
+  </section>
+
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>So verwendest du diesen Rechner</h2><ol><li>Definiere eine konsistente Ressourcen-Kapazität des Servers.</li><li>Messe oder schätze den durchschnittlichen Bedarf je gleichzeitigem Nutzer.</li><li>Reserviere einen Sicherheitspuffer für Lastspitzen und Hintergrundprozesse.</li><li>Gib die erwartete Spitzenlast ein und prüfe Kapazitätsgrenze sowie verbleibenden Spielraum.</li></ol></article>
+    <article class="card card-pad article"><h2>Formel</h2><div class="formula">Nutzbare Kapazität = Gesamtkapazität × (1 − Reserve)<br>Sichere Nutzerzahl = Abrunden(nutzbare Kapazität ÷ Bedarf je Nutzer)<br>Peak-Bedarf = Peak-Nutzer × Bedarf je Nutzer</div><h3>Was das Ergebnis bedeutet</h3><p>Die sichere Nutzerzahl ist die theoretische gleichzeitige Kapazität unter dem angegebenen Durchschnittsbedarf und Puffer. Engpässe in Netzwerk, Datenbank oder einzelnen Threads können die reale Grenze früher erreichen.</p><p class="note">Nutze Lasttests und Monitoring als maßgebliche Validierung. Ein einzelner kombinierter Ressourcenwert kann reale Bottlenecks nur näherungsweise abbilden.</p></article>
+  </section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Beispielrechnung</h2><p>Bei 1.000 Kapazitätseinheiten, 2 Einheiten pro Nutzer und 20 % Reserve sind 800 Einheiten planbar. Daraus ergeben sich 400 sichere gleichzeitige Nutzer. Eine Spitzenlast von 350 benötigt 700 Einheiten und lässt 100 Einheiten Spielraum.</p></article>
+    <article class="card card-pad article"><h2>Tipps für bessere Ergebnisse</h2><ul><li>Nutze Messwerte aus realistischen Lasttests für den Pro-Nutzer-Bedarf.</li><li>Plane zusätzliche Reserve für Releases, Events und Hintergrundjobs.</li><li>Prüfe CPU, Speicher, Netzwerk und Datenbank getrennt auf Engpässe.</li><li>Verwende Peak- statt Durchschnittsnutzerzahlen für Sizing.</li><li>Aktualisiere das Modell nach Performance-Optimierungen oder Architekturänderungen.</li></ul></article>
+  </section>
+
+  <section class="card card-pad article faq-section"><h2>Häufig gestellte Fragen</h2><details><summary>Warum wird eine Sicherheitsreserve abgezogen?</summary><p>Damit nicht die gesamte theoretische Serverleistung verplant wird und kurzfristige Lastspitzen oder Hintergrundprozesse Spielraum behalten.</p></details><details><summary>Kann ich CPU und Speicher in einer einzigen Kapazitätseinheit mischen?</summary><p>Nur wenn du dafür bereits eine sinnvolle interne Normalisierung hast. Sonst sollten Engpässe getrennt berechnet werden.</p></details><details><summary>Warum wird die sichere Nutzerzahl abgerundet?</summary><p>Teilnutzer sind nicht möglich; deshalb wird nur die vollständig tragbare Nutzerzahl ausgewiesen.</p></details><details><summary>Was bedeutet eine negative freie Reserve?</summary><p>Die erwartete Spitzenlast liegt über der nach Sicherheitsreserve verfügbaren Kapazität.</p></details><details><summary>Ersetzt der Rechner einen Lasttest?</summary><p>Nein. Er ist ein Sizing-Modell; reale Lasttests und Produktionsmonitoring sind für belastbare Kapazitätsentscheidungen erforderlich.</p></details></section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Ähnliche Rechner</h2><div class="link-grid"><a href="/de/calculator/guild_management_prize_pool_split_calculator/">Preisgeld-Aufteilung für Gilden</a><a href="/de/calculator/guild_management_expected_drop_value_estimator/">Erwarteter Drop-Wert für Gilden</a><a href="/de/calculator/guild_management_player_lifetime_value_estimator/">Spieler-Lifetime-Value für Gilden</a><a href="/de/calculator/guild_management_retention_forecast_estimator/">Bindungsprognose für Gilden</a></div></article>
+    <article class="card card-pad"><h2>Kennzahlen im Überblick</h2><div class="table-wrap"><table class="table"><tr><th>Kennzahl</th><th>Bedeutung</th></tr><tr><td>Hauptergebnis</td><td>Direkte Ergebnisgröße des Rechners</td></tr><tr><td>Nebenwerte</td><td>Zusätzliche Größen zur Einordnung und Plausibilitätsprüfung</td></tr></table></div></article>
+  </section>
+
+  <section class="card card-pad category-section">
+    <div class="section-title"><h2>Rechner-Kategorien entdecken</h2><small>22 Kategorien</small></div>
+    <nav class="category-nav" aria-label="Rechner-Kategorien">
+      <a href="/de/calculator/categories/ai-data-technology/">KI & Technologie</a><a href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft & Haustiere</a><a href="/de/calculator/categories/business-operations/">Unternehmen</a><a href="/de/calculator/categories/sales-marketing-audience/">Creator & Social Media</a><a href="/de/calculator/categories/online-selling-retail/">E-Commerce</a><a href="/de/calculator/categories/learning-grades/">Bildung</a><a href="/de/calculator/categories/energy-sustainability/">Energie & Umwelt</a><a href="/de/calculator/categories/money-investing/">Finanzen</a><a href="/de/calculator/categories/food-cooking-hospitality/">Gastronomie & Hotellerie</a><a href="/de/calculator/categories/health-body-fitness/">Gesundheit & Fitness</a><a href="/de/calculator/categories/legal-safety-compliance/">Recht & Compliance</a><a href="/de/calculator/categories/home-everyday-life/">Lifestyle & Haushalt</a><a href="/de/calculator/categories/shipping-supply-chain/">Logistik & Fertigung</a><a href="/de/calculator/categories/sales-marketing-audience/">Marketing</a><a href="/de/calculator/categories/time-productivity/">Produktivität</a><a href="/de/calculator/categories/property-construction/">Immobilien & Bau</a><a href="/de/calculator/categories/jobs-pay-workforce/">Gehalt & Personalwesen</a><a href="/de/calculator/categories/science-math-engineering/">Wissenschaft & Ingenieurwesen</a><a href="/de/calculator/categories/travel-events-recreation/">Sport & Gaming</a><a href="/de/calculator/categories/startups-digital-business/">Startups & SaaS</a><a href="/de/calculator/categories/taxes-insurance-benefits/">Steuern & Versicherungen</a><a href="/de/calculator/categories/travel-events-recreation/">Reisen & Veranstaltungen</a>
+    </nav>
+  </section>
+
+  <footer>© Toolbox · <a href="/about/">Über uns</a> · <a href="/contact/">Kontakt</a> · <a href="/privacy-policy/">Datenschutz</a> · <a href="/terms-of-use/">Nutzungsbedingungen</a> · <a href="/de/sitemap.xml">Sitemap</a></footer>
+</main>
+<noscript><p class="page">Dieser Rechner benötigt JavaScript, um Berechnungen durchzuführen.</p></noscript>
+<script>
+(() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const finite = value => value !== '' && value !== null && value !== undefined && Number.isFinite(Number(value));
+  const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
+  const formatNumber = (value, digits = 2) => Number(value).toLocaleString('de-DE', { maximumFractionDigits: digits });
+  const formatMoney = (value, currency = 'USD', digits = 2) => new Intl.NumberFormat('de-DE', { style: 'currency', currency, maximumFractionDigits: digits }).format(value);
+  const formatPercent = (value, digits = 2) => `${Number(value).toLocaleString('de-DE', { minimumFractionDigits: digits, maximumFractionDigits: digits })} %`;
+  const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
+  const showError = message => { const box = byId('formError'); box.textContent = message; box.classList.add('is-visible'); };
+  const clearError = () => { const box = byId('formError'); box.textContent = ''; box.classList.remove('is-visible'); document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute('aria-invalid', 'false')); };
+  const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute('aria-invalid', 'true'); showError(message); if (node) node.focus(); return false; };
+
+  function calculate(){
+
+  const totalCapacity=Number(byId('totalCapacity').value), perUser=Number(byId('perUser').value), reserve=Number(byId('reserve').value), peakUsers=Number(byId('peakUsers').value);
+  if(!finite(totalCapacity)||totalCapacity<=0) return invalidate('totalCapacity','Bitte eine positive Serverkapazität eingeben.');
+  if(!finite(perUser)||perUser<=0) return invalidate('perUser','Bitte einen positiven Ressourcenbedarf pro Nutzer eingeben.');
+  if(!finite(reserve)||reserve<0||reserve>=100) return invalidate('reserve','Bitte eine Sicherheitsreserve von 0 bis unter 100 % eingeben.');
+  if(!finite(peakUsers)||peakUsers<0) return invalidate('peakUsers','Bitte eine nicht negative Spitzenlast eingeben.');
+  const usable=totalCapacity*(1-reserve/100);
+  const safeUsers=Math.floor(usable/perUser);
+  const peakLoad=peakUsers*perUser;
+  const headroom=usable-peakLoad;
+  setText('mainResult', `${formatNumber(safeUsers,0)} Nutzer`);
+  setText('summary', `Nach ${formatPercent(reserve,2)} Sicherheitsreserve stehen ${formatNumber(usable,2)} Kapazitätseinheiten zur planbaren Nutzung bereit.`);
+  setText('interpretation', headroom>=0 ? `Die eingegebene Spitzenlast liegt innerhalb der sicheren Kapazität; rechnerisch bleiben ${formatNumber(headroom,2)} Einheiten frei.` : `Die Spitzenlast überschreitet die sichere Kapazität um ${formatNumber(Math.abs(headroom),2)} Einheiten.`);
+  setText('usableCapacity', formatNumber(usable,2));
+  setText('peakLoad', formatNumber(peakLoad,2));
+  setText('headroom', formatNumber(headroom,2));
+
+  }
+
+  const form = byId('calculatorForm');
+  form.addEventListener('submit', event => { event.preventDefault(); clearError(); calculate(); });
+  form.addEventListener('reset', () => { clearError(); window.setTimeout(calculate, 0); });
+  form.addEventListener('input', event => { if (event.target.matches('input,select')) event.target.setAttribute('aria-invalid', 'false'); });
+  clearError();
+  calculate();
+})();
+</script>
+</body>
+</html>

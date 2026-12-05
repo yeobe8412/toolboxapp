@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>OEE-Rechner für die vorbeugende Instandhaltung | Toolbox</title>
+  <meta name="description" content="Berechne die OEE für die vorbeugende Instandhaltung aus Verfügbarkeit, Leistung und Qualität und identifiziere den größten Verlustfaktor im betrachteten Zeit">
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/preventive_maintenance_overall_equipment_effectiveness_calculator/">
+  <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/preventive_maintenance_overall_equipment_effectiveness_calculator/">
+  <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/preventive_maintenance_overall_equipment_effectiveness_calculator/">
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/preventive_maintenance_overall_equipment_effectiveness_calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/preventive_maintenance_overall_equipment_effectiveness_calculator/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:site_name" content="Toolbox">
+  <meta property="og:title" content="OEE-Rechner für die vorbeugende Instandhaltung | Toolbox">
+  <meta property="og:description" content="Berechne die OEE für die vorbeugende Instandhaltung aus Verfügbarkeit, Leistung und Qualität und identifiziere den größten Verlustfaktor im betrachteten Zeitraum.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/preventive_maintenance_overall_equipment_effectiveness_calculator/">
+  <meta property="og:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="OEE-Rechner für die vorbeugende Instandhaltung | Toolbox">
+  <meta name="twitter:description" content="Berechne die OEE für die vorbeugende Instandhaltung aus Verfügbarkeit, Leistung und Qualität und identifiziere den größten Verlustfaktor im betrachteten Zeitraum.">
+  <meta name="twitter:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <!-- FIXED ADSENSE LOADER: KEEP EXACTLY ONCE PER PAGE -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3030226322885854" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Fertigung & Produktion","item":"https://www.toolboxapp.cc/de/calculator/categories/manufacturing-production/"},{"@type":"ListItem","position":3,"name":"OEE-Rechner für die vorbeugende Instandhaltung","item":"https://www.toolboxapp.cc/de/calculator/preventive_maintenance_overall_equipment_effectiveness_calculator/"}]},{"@type":"WebApplication","name":"OEE-Rechner für die vorbeugende Instandhaltung","description":"Berechne die OEE für die vorbeugende Instandhaltung aus Verfügbarkeit, Leistung und Qualität und identifiziere den größten Verlustfaktor im betrachteten Zeitraum.","url":"https://www.toolboxapp.cc/de/calculator/preventive_maintenance_overall_equipment_effectiveness_calculator/","applicationCategory":"BusinessApplication","operatingSystem":"Webbrowser","inLanguage":"de-DE"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie wird die OEE in der vorbeugenden Instandhaltung aus Verfügbarkeit, Leistung und Qualität berechnet?","acceptedAnswer":{"@type":"Answer","text":"OEE ist das Produkt aus Verfügbarkeit, Leistung und Qualitätsrate. Alle drei Faktoren werden als Dezimalwerte multipliziert und anschließend als Prozentwert dargestellt."}},{"@type":"Question","name":"Welche Stillstandszeit zählt in der vorbeugenden Instandhaltung für die OEE-Verfügbarkeit?","acceptedAnswer":{"@type":"Answer","text":"Erfasse ungeplante oder prozessbedingte Zeitverluste innerhalb der geplanten Betriebszeit. Zeit außerhalb der geplanten Betriebszeit gehört nicht in den Nenner der Verfügbarkeit."}},{"@type":"Question","name":"Wie berechne ich die Leistungsrate in der vorbeugenden Instandhaltung?","acceptedAnswer":{"@type":"Answer","text":"Die Leistungsrate vergleicht die ideale Bearbeitungszeit für die tatsächlich verarbeiteten Einheiten mit der realen Laufzeit. Werte über 100 Prozent werden für die OEE sinnvollerweise auf 100 Prozent begrenzt."}},{"@type":"Question","name":"Wie wirkt sich Ausschuss in der vorbeugenden Instandhaltung auf die OEE aus?","acceptedAnswer":{"@type":"Answer","text":"Ausschuss senkt die Qualitätsrate, weil nur Gutteile im Zähler stehen. Dadurch fällt die OEE auch dann, wenn Verfügbarkeit und Leistung hoch sind."}},{"@type":"Question","name":"Warum sollte ich die drei OEE-Faktoren in der vorbeugenden Instandhaltung getrennt betrachten?","acceptedAnswer":{"@type":"Answer","text":"Die Gesamt-OEE zeigt nur die kombinierte Wirkung. Die Einzelwerte zeigen dagegen, ob Stillstände, Geschwindigkeit oder Qualitätsverluste die wichtigste Verbesserungsquelle sind."}}]}</script>
+<style>
+    :root{--bg:#f7f4ee;--card:rgba(255,255,255,.86);--ink:#1e293b;--muted:#64748b;--line:rgba(30,41,59,.11);--accent:#13b981;--accent-dark:#0f8d67;--accent2:#2563eb;--danger:#b91c1c;--shadow:0 18px 50px rgba(15,23,42,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(circle at 10% 0%,rgba(19,185,129,.14),transparent 34%),radial-gradient(circle at 90% 10%,rgba(37,99,235,.13),transparent 32%),var(--bg);color:var(--ink);line-height:1.55}a{color:inherit;text-decoration:none}.page{width:min(1120px,92vw);margin:auto;padding:24px 0 54px}.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:20px}.logo{font-weight:950;font-size:25px;letter-spacing:-.04em}.logo span{color:var(--accent)}.nav-pill,.eyebrow{border:1px solid var(--line);background:rgba(255,255,255,.64);border-radius:999px;padding:8px 12px;font-size:13px;font-weight:850;color:var(--muted);display:inline-flex;width:max-content}.breadcrumb{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);margin:10px 0 24px;flex-wrap:wrap}.breadcrumb a{font-weight:800}.hero{display:grid;gap:10px;margin-bottom:22px}.hero h1{font-size:clamp(34px,6vw,62px);line-height:.98;margin:0;letter-spacing:-.055em}.hero p{font-size:18px;color:var(--muted);max-width:790px;margin:0;line-height:1.6}.layout{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.card{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);backdrop-filter:blur(12px)}.card-pad{padding:18px}.section-title{display:flex;justify-content:space-between;gap:12px;align-items:start;margin-bottom:16px}.section-title h2{margin:0;font-size:22px;letter-spacing:-.03em}.section-title small{color:var(--muted);font-weight:800}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field.full{grid-column:1/-1}label{display:block;font-size:13px;font-weight:850;color:var(--muted);margin-bottom:7px}.help{display:block;margin-top:5px;color:var(--muted);font-size:12px}.input-wrap{display:flex;align-items:center;border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden}.input-wrap:focus-within{border-color:rgba(19,185,129,.65);box-shadow:0 0 0 4px rgba(19,185,129,.12)}.input-wrap span{padding:0 12px;color:var(--muted);font-weight:900;white-space:nowrap}input,select{width:100%;border:0;outline:0;padding:14px 12px;font:inherit;font-size:16px;background:transparent;color:var(--ink);font-weight:800}input[aria-invalid="true"],select[aria-invalid="true"]{background:#fef2f2}.btn-row{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}button{border:0;border-radius:999px;padding:13px 18px;font:inherit;font-weight:950;cursor:pointer}.primary{background:var(--accent);color:#fff}.primary:hover{background:var(--accent-dark)}.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid rgba(37,99,235,.45);outline-offset:3px}.error-box{display:none;margin-top:14px;border:1px solid #fecaca;background:#fff1f2;color:var(--danger);border-radius:16px;padding:11px 13px;font-weight:800}.error-box.is-visible{display:block}.ad-slot{margin:14px 0;border:1px dashed rgba(100,116,139,.35);border-radius:22px;min-height:92px;display:grid;place-items:center;color:var(--muted);background:rgba(255,255,255,.45);font-weight:800}.result-card{position:sticky;top:18px;background:linear-gradient(145deg,#111827,#1e293b)!important;color:#f8fafc;border-color:rgba(255,255,255,.12)!important;box-shadow:0 24px 70px rgba(15,23,42,.28)!important}.result-card .section-title h2,.result-card .stat strong{color:#f8fafc}.result-card .section-title small,.result-card .result-sub,.result-card .stat small{color:#cbd5e1}.big-number{font-size:clamp(34px,5vw,54px);font-weight:950;letter-spacing:-.05em;color:#34d399;margin:8px 0;overflow-wrap:anywhere}.result-sub{line-height:1.55;margin:0 0 10px}.interpretation{margin:0 0 16px;padding:13px 14px;border-radius:18px;background:rgba(52,211,153,.10);border:1px solid rgba(52,211,153,.28);color:#d1fae5;font-weight:850;line-height:1.45}.stats{display:grid;gap:10px}.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:12px}.stat small{display:block;font-weight:850;margin-bottom:5px}.stat strong{font-size:18px}.content-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.article{line-height:1.72;color:#334155}.article h2,.article h3{color:var(--ink);letter-spacing:-.03em}.formula,.note{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;margin:12px 0}.formula{font-weight:850;color:var(--accent2);overflow-wrap:anywhere}.note{color:#334155;font-weight:750}.link-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.link-grid a{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;font-weight:850}.table-wrap{overflow-x:auto}.table{width:100%;border-collapse:separate;border-spacing:0 8px}.table td,.table th{background:#fff;padding:10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:left}.table th{font-size:13px;color:var(--muted)}details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;margin:10px 0}summary{font-weight:900;cursor:pointer}.faq-section{margin-top:18px}.category-section{margin-top:18px}.category-nav{display:flex;gap:8px;flex-wrap:wrap}.category-nav a{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 11px;color:#334155;font-size:12px;font-weight:900}.category-nav a[aria-current="page"]{background:var(--ink);color:#fff;border-color:var(--ink)}footer{margin-top:28px;color:var(--muted);font-weight:750;text-align:center}footer a{text-decoration:underline;text-underline-offset:3px}
+    @media(max-width:860px){.layout,.content-grid{grid-template-columns:1fr}.result-card{position:static}.form-grid,.link-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero h1{font-size:42px}.hero p{font-size:16px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body data-slug="preventive_maintenance_oee_calculator">
+<main class="page">
+  <nav class="nav" aria-label="Hauptnavigation"><a class="logo" href="/de/"><span>Tool</span>box</a><a class="nav-pill" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a></nav>
+  <nav class="breadcrumb" aria-label="Breadcrumb-Navigation"><a href="/de/">Startseite</a><span aria-hidden="true">›</span><a href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a><span aria-hidden="true">›</span><span aria-current="page">OEE-Rechner für die vorbeugende Instandhaltung</span></nav>
+
+  <section class="hero"><div class="eyebrow">#2167 · Rechner für Logistik & Fertigung</div><h1>OEE-Rechner für die vorbeugende Instandhaltung</h1><p>Berechne die OEE für die vorbeugende Instandhaltung aus Verfügbarkeit, Leistung und Qualität und identifiziere den größten Verlustfaktor im betrachteten Zeitraum. Der Rechner liefert zusätzlich Kennzahlen, mit denen sich Engpässe und Handlungsbedarf unmittelbar einordnen lassen.</p></section>
+
+  <section class="layout">
+    <div>
+      <section class="card card-pad">
+        <div class="section-title"><h2>Rechner</h2><small>Eingabewerte</small></div>
+        <form id="calculatorForm" novalidate>
+          <div class="form-grid"><div class="field"><label for="plannedMinutes">Geplante Betriebszeit</label><div class="input-wrap"><input id="plannedMinutes" name="plannedMinutes" type="number" value="480" min="1" max="100000" step="1" required><span>min</span></div><small class="help">Zeitfenster, in dem der Prozess verfügbar sein soll.</small></div><div class="field"><label for="downtimeMinutes">Stillstandszeit</label><div class="input-wrap"><input id="downtimeMinutes" name="downtimeMinutes" type="number" value="45" min="0" max="99999" step="1" required><span>min</span></div><small class="help">Stillstand innerhalb der geplanten Betriebszeit.</small></div><div class="field"><label for="idealCycleSeconds">Ideale Zykluszeit</label><div class="input-wrap"><input id="idealCycleSeconds" name="idealCycleSeconds" type="number" value="30" min="0.01" max="100000" step="0.01" required><span>s/Einheit</span></div><small class="help">Theoretisch beste Zeit je bearbeiteter Einheit.</small></div><div class="field"><label for="totalCount">Bearbeitete Einheiten</label><div class="input-wrap"><input id="totalCount" name="totalCount" type="number" value="780" min="1" max="10000000" step="1" required><span>Einheiten</span></div><small class="help">Gesamtmenge im betrachteten Zeitraum.</small></div><div class="field"><label for="goodCount">Gute Einheiten</label><div class="input-wrap"><input id="goodCount" name="goodCount" type="number" value="750" min="0" max="10000000" step="1" required><span>Einheiten</span></div><small class="help">Ohne Ausschuss freigegebene Einheiten.</small></div></div>
+          <div class="error-box" id="formError" role="alert" aria-live="assertive"></div>
+          <div class="btn-row"><button class="primary" type="submit">Berechnen</button><button class="ghost" type="reset">Zurücksetzen</button></div>
+        </form>
+      </section>
+      <div class="ad-slot" aria-label="Werbung"><!-- Auto Ads werden über den Loader im Head bereitgestellt. --></div>
+    </div>
+
+    <aside class="card card-pad result-card" aria-labelledby="resultHeading">
+      <div class="section-title"><h2 id="resultHeading">Ergebnis</h2><small>Live-Schätzung</small></div>
+      <div id="resultLive" aria-live="polite" aria-atomic="true">
+        <div class="big-number" id="mainResult">—</div>
+        <p class="result-sub" id="summary">Gib die Werte ein und starte die Berechnung.</p>
+        <p class="interpretation" id="interpretation">Hier erscheint eine praktische Einordnung des Ergebnisses.</p>
+      </div>
+
+      <div class="stats" id="resultStats"><div class="stat"><small>Verfügbarkeit</small><strong id="availability">—</strong></div><div class="stat"><small>Leistung</small><strong id="performance">—</strong></div><div class="stat"><small>Qualität</small><strong id="quality">—</strong></div><div class="stat"><small>Größter Verlustfaktor</small><strong id="lossFactor">—</strong></div></div>
+    </aside>
+  </section>
+
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>So verwendest du diesen Rechner</h2><ol><li>Geplante Betriebs- und Stillstandszeit erfassen.</li><li>Ideale Zykluszeit und Gesamtmenge eingeben.</li><li>Gutmenge angeben.</li><li>OEE sowie die drei Verlustfaktoren vergleichen.</li></ol></article>
+    <article class="card card-pad article"><h2>Formel</h2><div class="formula">OEE = Verfügbarkeit × Leistung × Qualität</div><p>Verfügbarkeit = Laufzeit ÷ geplante Betriebszeit. Leistung = ideale Zykluszeit × Gesamtmenge ÷ Laufzeit. Qualität = Gutmenge ÷ Gesamtmenge.</p><h3>Was das Ergebnis bedeutet</h3><p>Die OEE bündelt Zeit-, Geschwindigkeits- und Qualitätsverluste in einer Kennzahl. Die Einzelkomponenten sind für Verbesserungen wichtiger als ein isolierter Gesamtwert.</p><p class="note">Die Leistungsrate wird auf 100 % begrenzt, damit fehlerhafte Idealzeitannahmen nicht zu einer OEE über 100 % führen.</p></article>
+  </section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Beispielrechnung</h2><p>Bei 480 Minuten geplanter Zeit, 45 Minuten Stillstand, 30 Sekunden Idealzyklus, 780 Einheiten und 750 Gutteilen ergeben sich 90,6 % Verfügbarkeit, 89,7 % Leistung und 96,2 % Qualität. Die OEE beträgt rund 78,1 %.</p></article>
+    <article class="card card-pad article"><h2>Tipps für bessere Ergebnisse</h2><ul><li>Die ideale Zykluszeit dokumentiert und konsistent verwenden.</li><li>Stillstände nur innerhalb der geplanten Zeit erfassen.</li><li>Gutmenge nach derselben Qualitätsdefinition zählen.</li><li>Verbesserungen am niedrigsten Teilfaktor priorisieren.</li><li>OEE-Trends nach Produkt, Schicht oder Anlagenzustand segmentieren.</li></ul></article>
+  </section>
+
+  <section class="card card-pad article faq-section"><h2>Häufig gestellte Fragen</h2><details><summary>Wie wird die OEE in der vorbeugenden Instandhaltung aus Verfügbarkeit, Leistung und Qualität berechnet?</summary><p>OEE ist das Produkt aus Verfügbarkeit, Leistung und Qualitätsrate. Alle drei Faktoren werden als Dezimalwerte multipliziert und anschließend als Prozentwert dargestellt.</p></details><details><summary>Welche Stillstandszeit zählt in der vorbeugenden Instandhaltung für die OEE-Verfügbarkeit?</summary><p>Erfasse ungeplante oder prozessbedingte Zeitverluste innerhalb der geplanten Betriebszeit. Zeit außerhalb der geplanten Betriebszeit gehört nicht in den Nenner der Verfügbarkeit.</p></details><details><summary>Wie berechne ich die Leistungsrate in der vorbeugenden Instandhaltung?</summary><p>Die Leistungsrate vergleicht die ideale Bearbeitungszeit für die tatsächlich verarbeiteten Einheiten mit der realen Laufzeit. Werte über 100 Prozent werden für die OEE sinnvollerweise auf 100 Prozent begrenzt.</p></details><details><summary>Wie wirkt sich Ausschuss in der vorbeugenden Instandhaltung auf die OEE aus?</summary><p>Ausschuss senkt die Qualitätsrate, weil nur Gutteile im Zähler stehen. Dadurch fällt die OEE auch dann, wenn Verfügbarkeit und Leistung hoch sind.</p></details><details><summary>Warum sollte ich die drei OEE-Faktoren in der vorbeugenden Instandhaltung getrennt betrachten?</summary><p>Die Gesamt-OEE zeigt nur die kombinierte Wirkung. Die Einzelwerte zeigen dagegen, ob Stillstände, Geschwindigkeit oder Qualitätsverluste die wichtigste Verbesserungsquelle sind.</p></details></section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Ähnliche Rechner</h2><div class="link-grid"><a href="/de/calculator/preventive_maintenance_cycle_time_estimator/">Vorbeugende Instandhaltung Zykluszeit Rechner</a><a href="/de/calculator/preventive_maintenance_takt_time_estimator/">Vorbeugende Instandhaltung Taktzeit Rechner</a><a href="/de/calculator/preventive_maintenance_throughput_estimator/">Vorbeugende Instandhaltung Durchsatz Rechner</a><a href="/de/calculator/preventive_maintenance_yield_loss_estimator/">Vorbeugende Instandhaltung Ausbeuteverlust Rechner</a></div></article>
+    <article class="card card-pad"><h2>Kennzahlen im Überblick</h2><div class="table-wrap"><table class="table"><tr><th>Faktor</th><th>Formel</th></tr><tr><td>Verfügbarkeit</td><td>Laufzeit ÷ Planzeit</td></tr><tr><td>Leistung</td><td>Idealzeit × Menge ÷ Laufzeit</td></tr><tr><td>Qualität</td><td>Gutmenge ÷ Gesamtmenge</td></tr></table></div></article>
+  </section>
+
+  <section class="card card-pad category-section">
+    <div class="section-title"><h2>Rechner-Kategorien entdecken</h2><small>22 Kategorien</small></div>
+    <nav class="category-nav" aria-label="Rechner-Kategorien">
+      <a href="/de/calculator/categories/ai-data-technology/">KI & Technologie</a><a href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft & Haustiere</a><a href="/de/calculator/categories/business-operations/">Unternehmen</a><a href="/de/calculator/categories/sales-marketing-audience/">Creator & Social Media</a><a href="/de/calculator/categories/online-selling-retail/">E-Commerce</a><a href="/de/calculator/categories/learning-grades/">Bildung</a><a href="/de/calculator/categories/energy-sustainability/">Energie & Umwelt</a><a href="/de/calculator/categories/money-investing/">Finanzen</a><a href="/de/calculator/categories/food-cooking-hospitality/">Gastronomie & Hotellerie</a><a href="/de/calculator/categories/health-body-fitness/">Gesundheit & Fitness</a><a href="/de/calculator/categories/legal-safety-compliance/">Recht & Compliance</a><a href="/de/calculator/categories/home-everyday-life/">Lifestyle & Haushalt</a><a href="/de/calculator/categories/shipping-supply-chain/">Logistik & Fertigung</a><a href="/de/calculator/categories/sales-marketing-audience/">Marketing</a><a href="/de/calculator/categories/time-productivity/">Produktivität</a><a href="/de/calculator/categories/property-construction/">Immobilien & Bau</a><a href="/de/calculator/categories/jobs-pay-workforce/">Gehalt & Personalwesen</a><a href="/de/calculator/categories/science-math-engineering/">Wissenschaft & Ingenieurwesen</a><a href="/de/calculator/categories/travel-events-recreation/">Sport & Gaming</a><a href="/de/calculator/categories/startups-digital-business/">Startups & SaaS</a><a href="/de/calculator/categories/taxes-insurance-benefits/">Steuern & Versicherungen</a><a href="/de/calculator/categories/travel-events-recreation/">Reisen & Veranstaltungen</a>
+    </nav>
+  </section>
+
+  <footer>© Toolbox · <a href="/about/">Über uns</a> · <a href="/contact/">Kontakt</a> · <a href="/privacy-policy/">Datenschutz</a> · <a href="/terms-of-use/">Nutzungsbedingungen</a> · <a href="/de/sitemap.xml">Sitemap</a></footer>
+</main>
+<noscript><p class="page">Dieser Rechner benötigt JavaScript, um Berechnungen durchzuführen.</p></noscript>
+<script>
+(() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const finite = value => value !== '' && value !== null && value !== undefined && Number.isFinite(Number(value));
+  const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
+  const formatNumber = (value, digits = 2) => Number(value).toLocaleString('de-DE', { maximumFractionDigits: digits });
+  const formatMoney = (value, currency = 'USD', digits = 2) => new Intl.NumberFormat('de-DE', { style: 'currency', currency, maximumFractionDigits: digits }).format(value);
+  const formatPercent = (value, digits = 2) => `${Number(value).toLocaleString('de-DE', { minimumFractionDigits: digits, maximumFractionDigits: digits })} %`;
+  const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
+  const showError = message => { const box = byId('formError'); box.textContent = message; box.classList.add('is-visible'); };
+  const clearError = () => { const box = byId('formError'); box.textContent = ''; box.classList.remove('is-visible'); document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute('aria-invalid', 'false')); };
+  const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute('aria-invalid', 'true'); showError(message); if (node) node.focus(); return false; };
+
+  function calculate(){
+
+  const planned=Number(byId('plannedMinutes').value), down=Number(byId('downtimeMinutes').value), ideal=Number(byId('idealCycleSeconds').value), total=Number(byId('totalCount').value), good=Number(byId('goodCount').value);
+  if(!finite(planned)||planned<=0) return invalidate('plannedMinutes','Bitte eine positive geplante Betriebszeit eingeben.');
+  if(!finite(down)||down<0||down>=planned) return invalidate('downtimeMinutes','Die Stillstandszeit muss zwischen 0 und kleiner als der geplanten Betriebszeit liegen.');
+  if(!finite(ideal)||ideal<=0) return invalidate('idealCycleSeconds','Bitte eine positive ideale Zykluszeit eingeben.');
+  if(!finite(total)||total<=0) return invalidate('totalCount','Bitte eine positive Gesamtmenge eingeben.');
+  if(!finite(good)||good<0||good>total) return invalidate('goodCount','Gute Einheiten müssen zwischen 0 und der Gesamtmenge liegen.');
+  const run=planned-down, avail=run/planned, perf=clamp((ideal*total)/(run*60),0,1), qual=good/total, oee=avail*perf*qual;
+  const factors=[['Verfügbarkeit',avail],['Leistung',perf],['Qualität',qual]].sort((a,b)=>a[1]-b[1]);
+  setText('mainResult',formatPercent(oee*100,1));
+  setText('summary','OEE = Verfügbarkeit × Leistung × Qualität für den gewählten Zeitraum.');
+  setText('interpretation','Der niedrigste Teilfaktor ist '+factors[0][0]+'. Dort liegt im aktuellen Datensatz der größte rechnerische Hebel für eine OEE-Verbesserung.');
+  setText('availability',formatPercent(avail*100,1)); setText('performance',formatPercent(perf*100,1)); setText('quality',formatPercent(qual*100,1)); setText('lossFactor',factors[0][0]);
+
+  }
+
+  const form = byId('calculatorForm');
+  form.addEventListener('submit', event => { event.preventDefault(); clearError(); calculate(); });
+  form.addEventListener('reset', () => { clearError(); window.setTimeout(calculate, 0); });
+  form.addEventListener('input', event => { if (event.target.matches('input,select')) event.target.setAttribute('aria-invalid', 'false'); });
+  clearError();
+  calculate();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Battle-Pass: Serverkapazität | Toolbox</title>
+  <meta name="description" content="Battle-Pass: Serverkapazität: Eingaben prüfen, Ergebnis sofort berechnen und zentrale Kennzahlen für Battle Pass verständlich auswerten. Mit Formel, Beispiel.">
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/battle_pass_server_capacity_estimator/">
+  <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/battle_pass_server_capacity_estimator/">
+  <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/battle_pass_server_capacity_estimator/">
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/battle_pass_server_capacity_estimator/">
+  <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/battle_pass_server_capacity_estimator/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:site_name" content="Toolbox">
+  <meta property="og:title" content="Battle-Pass: Serverkapazität | Toolbox">
+  <meta property="og:description" content="Battle-Pass: Serverkapazität: Eingaben prüfen, Ergebnis sofort berechnen und zentrale Kennzahlen für Battle Pass verständlich auswerten. Mit Formel, Beispiel.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/battle_pass_server_capacity_estimator/">
+  <meta property="og:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Battle-Pass: Serverkapazität | Toolbox">
+  <meta name="twitter:description" content="Battle-Pass: Serverkapazität: Eingaben prüfen, Ergebnis sofort berechnen und zentrale Kennzahlen für Battle Pass verständlich auswerten. Mit Formel, Beispiel.">
+  <meta name="twitter:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <!-- FIXED ADSENSE LOADER: KEEP EXACTLY ONCE PER PAGE -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3030226322885854" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Reisen, Veranstaltungen & Freizeit","item":"https://www.toolboxapp.cc/de/calculator/categories/travel-events-recreation/"},{"@type":"ListItem","position":3,"name":"Battle-Pass: Serverkapazität","item":"https://www.toolboxapp.cc/de/calculator/battle_pass_server_capacity_estimator/"}]},{"@type":"WebApplication","name":"Battle-Pass: Serverkapazität","description":"Battle-Pass: Serverkapazität: Eingaben prüfen, Ergebnis sofort berechnen und zentrale Kennzahlen für Battle Pass verständlich auswerten. Mit Formel, Beispiel.","url":"https://www.toolboxapp.cc/de/calculator/battle_pass_server_capacity_estimator/","applicationCategory":"GameApplication","operatingSystem":"Web Browser","inLanguage":"de"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie berechnet der Serverkapazitäts-Rechner den Bedarf für Battle Pass?","acceptedAnswer":{"@type":"Answer","text":"Die gleichzeitigen Nutzer werden mit den Operationen pro Nutzer und Sekunde multipliziert. Anschließend wird die nutzbare Serverkapazität nach der gewünschten Reserve bestimmt."}},{"@type":"Question","name":"Warum reduziert die Reserve die nutzbare Kapazität je Server?","acceptedAnswer":{"@type":"Answer","text":"Die Reserve hält bewusst einen Anteil der nominellen Kapazität frei, damit Lastspitzen oder Messunsicherheit nicht sofort zur Vollauslastung führen."}},{"@type":"Question","name":"Was zählt als Operation pro Sekunde?","acceptedAnswer":{"@type":"Answer","text":"Das hängt vom System ab, etwa API-Anfragen, Matchmaking-Events, Inventarupdates oder andere messbare Servervorgänge. Wichtig ist eine konsistente Definition."}},{"@type":"Question","name":"Berücksichtigt der Rechner Datenbank- oder Netzwerkengpässe?","acceptedAnswer":{"@type":"Answer","text":"Nein. Er modelliert eine einzelne aggregierte Kapazitätsgröße. Separate Engpässe sollten zusätzlich überwacht und dimensioniert werden."}},{"@type":"Question","name":"Warum kann die tatsächliche Auslastung niedriger als die Zielgrenze sein?","acceptedAnswer":{"@type":"Answer","text":"Die benötigte Serverzahl wird auf ganze Server aufgerundet. Dadurch entsteht oft zusätzliche freie Kapazität über die gewählte Reserve hinaus."}}]}</script>
+<style>
+    :root{--bg:#f7f4ee;--card:rgba(255,255,255,.86);--ink:#1e293b;--muted:#64748b;--line:rgba(30,41,59,.11);--accent:#13b981;--accent-dark:#0f8d67;--accent2:#2563eb;--danger:#b91c1c;--shadow:0 18px 50px rgba(15,23,42,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(circle at 10% 0%,rgba(19,185,129,.14),transparent 34%),radial-gradient(circle at 90% 10%,rgba(37,99,235,.13),transparent 32%),var(--bg);color:var(--ink);line-height:1.55}a{color:inherit;text-decoration:none}.page{width:min(1120px,92vw);margin:auto;padding:24px 0 54px}.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:20px}.logo{font-weight:950;font-size:25px;letter-spacing:-.04em}.logo span{color:var(--accent)}.nav-pill,.eyebrow{border:1px solid var(--line);background:rgba(255,255,255,.64);border-radius:999px;padding:8px 12px;font-size:13px;font-weight:850;color:var(--muted);display:inline-flex;width:max-content}.breadcrumb{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);margin:10px 0 24px;flex-wrap:wrap}.breadcrumb a{font-weight:800}.hero{display:grid;gap:10px;margin-bottom:22px}.hero h1{font-size:clamp(34px,6vw,62px);line-height:.98;margin:0;letter-spacing:-.055em}.hero p{font-size:18px;color:var(--muted);max-width:790px;margin:0;line-height:1.6}.layout{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.card{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);backdrop-filter:blur(12px)}.card-pad{padding:18px}.section-title{display:flex;justify-content:space-between;gap:12px;align-items:start;margin-bottom:16px}.section-title h2{margin:0;font-size:22px;letter-spacing:-.03em}.section-title small{color:var(--muted);font-weight:800}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field.full{grid-column:1/-1}label{display:block;font-size:13px;font-weight:850;color:var(--muted);margin-bottom:7px}.help{display:block;margin-top:5px;color:var(--muted);font-size:12px}.input-wrap{display:flex;align-items:center;border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden}.input-wrap:focus-within{border-color:rgba(19,185,129,.65);box-shadow:0 0 0 4px rgba(19,185,129,.12)}.input-wrap span{padding:0 12px;color:var(--muted);font-weight:900;white-space:nowrap}input,select{width:100%;border:0;outline:0;padding:14px 12px;font:inherit;font-size:16px;background:transparent;color:var(--ink);font-weight:800}input[aria-invalid="true"],select[aria-invalid="true"]{background:#fef2f2}.btn-row{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}button{border:0;border-radius:999px;padding:13px 18px;font:inherit;font-weight:950;cursor:pointer}.primary{background:var(--accent);color:#fff}.primary:hover{background:var(--accent-dark)}.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid rgba(37,99,235,.45);outline-offset:3px}.error-box{display:none;margin-top:14px;border:1px solid #fecaca;background:#fff1f2;color:var(--danger);border-radius:16px;padding:11px 13px;font-weight:800}.error-box.is-visible{display:block}.ad-slot{margin:14px 0;border:1px dashed rgba(100,116,139,.35);border-radius:22px;min-height:92px;display:grid;place-items:center;color:var(--muted);background:rgba(255,255,255,.45);font-weight:800}.result-card{position:sticky;top:18px;background:linear-gradient(145deg,#111827,#1e293b)!important;color:#f8fafc;border-color:rgba(255,255,255,.12)!important;box-shadow:0 24px 70px rgba(15,23,42,.28)!important}.result-card .section-title h2,.result-card .stat strong{color:#f8fafc}.result-card .section-title small,.result-card .result-sub,.result-card .stat small{color:#cbd5e1}.big-number{font-size:clamp(34px,5vw,54px);font-weight:950;letter-spacing:-.05em;color:#34d399;margin:8px 0;overflow-wrap:anywhere}.result-sub{line-height:1.55;margin:0 0 10px}.interpretation{margin:0 0 16px;padding:13px 14px;border-radius:18px;background:rgba(52,211,153,.10);border:1px solid rgba(52,211,153,.28);color:#d1fae5;font-weight:850;line-height:1.45}.stats{display:grid;gap:10px}.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:12px}.stat small{display:block;font-weight:850;margin-bottom:5px}.stat strong{font-size:18px}.content-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.article{line-height:1.72;color:#334155}.article h2,.article h3{color:var(--ink);letter-spacing:-.03em}.formula,.note{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;margin:12px 0}.formula{font-weight:850;color:var(--accent2);overflow-wrap:anywhere}.note{color:#334155;font-weight:750}.link-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.link-grid a{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;font-weight:850}.table-wrap{overflow-x:auto}.table{width:100%;border-collapse:separate;border-spacing:0 8px}.table td,.table th{background:#fff;padding:10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:left}.table th{font-size:13px;color:var(--muted)}details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;margin:10px 0}summary{font-weight:900;cursor:pointer}.faq-section{margin-top:18px}.category-section{margin-top:18px}.category-nav{display:flex;gap:8px;flex-wrap:wrap}.category-nav a{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 11px;color:#334155;font-size:12px;font-weight:900}.category-nav a[aria-current="page"]{background:var(--ink);color:#fff;border-color:var(--ink)}footer{margin-top:28px;color:var(--muted);font-weight:750;text-align:center}footer a{text-decoration:underline;text-underline-offset:3px}
+    @media(max-width:860px){.layout,.content-grid{grid-template-columns:1fr}.result-card{position:static}.form-grid,.link-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero h1{font-size:42px}.hero p{font-size:16px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body data-slug="battle_pass_server_capacity_calculator">
+<main class="page">
+  <nav class="nav" aria-label="Hauptnavigation"><a class="logo" href="/de/"><span>Tool</span>box</a><a class="nav-pill" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a></nav>
+  <nav class="breadcrumb" aria-label="Breadcrumb-Navigation"><a href="/de/">Startseite</a><span aria-hidden="true">›</span><a href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a><span aria-hidden="true">›</span><span aria-current="page">Battle-Pass: Serverkapazität</span></nav>
+
+  <section class="hero"><div class="eyebrow">#2845 · Rechner für Sport & Gaming</div><h1>Battle-Pass: Serverkapazität</h1><p>Dieser Kapazitätsrechner dimensioniert eine einfache Serverflotte für Battle Pass anhand gleichzeitiger Nutzer, Operationen pro Nutzer und Sekunde, nomineller Serverleistung und gewünschter Reserve. Er zeigt die geschätzte Rohlast, die nach Reserve nutzbare Kapazität pro Server, die erforderliche ganzzahlige Serverzahl sowie die resultierende Auslastung. Das Modell eignet sich für erste Last- und Szenarioplanungen, ersetzt aber keinen realen Lasttest.</p></section>
+
+  <section class="layout">
+    <div>
+      <section class="card card-pad">
+        <div class="section-title"><h2>Rechner</h2><small>Eingaben</small></div>
+        <form id="calculatorForm" novalidate>
+          <div class="form-grid"><div class="field"><label for="concurrentUsers">Gleichzeitige Nutzer</label><div class="input-wrap"><input id="concurrentUsers" name="concurrentUsers" type="number" value="50000" min="1" max="1000000000" step="1" required><span>Nutzer</span></div></div><div class="field"><label for="opsPerUser">Operationen je Nutzer und Sekunde</label><div class="input-wrap"><input id="opsPerUser" name="opsPerUser" type="number" value="0.4" min="0" max="100000" step="0.01" required><span>Ops/s</span></div></div><div class="field"><label for="serverCapacity">Kapazität je Server</label><div class="input-wrap"><input id="serverCapacity" name="serverCapacity" type="number" value="12000" min="1" max="1000000000" step="1" required><span>Ops/s</span></div></div><div class="field"><label for="headroom">Gewünschte Reserve</label><div class="input-wrap"><input id="headroom" name="headroom" type="number" value="25" min="0" max="90" step="0.1" required><span>%</span></div></div></div>
+          <div class="error-box" id="formError" role="alert" aria-live="assertive"></div>
+          <div class="btn-row"><button class="primary" type="submit">Berechnen</button><button class="ghost" type="reset">Zurücksetzen</button></div>
+        </form>
+      </section>
+      <div class="ad-slot" aria-label="Werbung"><!-- Auto Ads --></div>
+    </div>
+
+    <aside class="card card-pad result-card" aria-labelledby="resultHeading">
+      <div class="section-title"><h2 id="resultHeading">Ergebnis</h2><small>Live-Schätzung</small></div>
+      <div id="resultLive" aria-live="polite" aria-atomic="true">
+        <div class="big-number" id="mainResult">—</div>
+        <p class="result-sub" id="summary">Gib die Werte ein und starte die Berechnung.</p>
+        <p class="interpretation" id="interpretation">Hier erscheint eine praktische Einordnung des Ergebnisses.</p>
+      </div>
+
+      <div class="stats" id="resultStats"><div class="stat"><small>Rohlast</small><strong id="rawLoad">—</strong></div><div class="stat"><small>Nutzbare Kapazität je Server</small><strong id="effectiveCapacity">—</strong></div><div class="stat"><small>Auslastung nach Dimensionierung</small><strong id="utilization">—</strong></div></div>
+    </aside>
+  </section>
+
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>So verwendest du diesen Rechner</h2><ol><li>Erwartete gleichzeitige Nutzer festlegen.</li><li>Durchschnittliche Operationen je Nutzer und Sekunde messen.</li><li>Nachhaltige Kapazität eines Servers eintragen.</li><li>Reserve für Lastspitzen festlegen und Serverzahl prüfen.</li></ol></article>
+    <article class="card card-pad article"><h2>Formel</h2><div class="formula">Rohlast = gleichzeitige Nutzer × Ops je Nutzer/s<br>Nutzbare Kapazität je Server = Serverkapazität × (1 − Reserve)<br>Serverbedarf = ⌈Rohlast / nutzbare Kapazität⌉</div><h3>Was das Ergebnis bedeutet</h3><p>Die Serverzahl ist eine kapazitätsbasierte Mindestdimensionierung unter der eingegebenen Reserve. Sie zeigt nicht automatisch Hochverfügbarkeit oder Redundanzanforderungen.</p><p class="note">Netzwerk, Datenbank, Cache, Speicher, regionale Verteilung, Failover und heterogene Servertypen sind nicht separat modelliert. Für Produktionsplanung sind Lasttests erforderlich.</p></article>
+  </section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Beispielrechnung</h2><p>Bei 50.000 gleichzeitigen Nutzern, 0,4 Ops/s je Nutzer, 12.000 Ops/s Serverkapazität und 25 % Reserve entsteht eine Last von 20.000 Ops/s. Nutzbar sind 9.000 Ops/s je Server; damit werden drei Server benötigt.</p></article>
+    <article class="card card-pad article"><h2>Tipps für bessere Ergebnisse</h2><ul><li>Serverkapazität aus reproduzierbaren Lasttests ableiten.</li><li>P95/P99-Spitzen zusätzlich zur Durchschnittslast prüfen.</li><li>Reserve für Releases und Events separat testen.</li><li>Redundanzbedarf nicht mit Kapazitätsreserve verwechseln.</li><li>Engpässe in Datenbank und Netzwerk separat messen.</li></ul></article>
+  </section>
+
+  <section class="card card-pad article faq-section"><h2>Häufig gestellte Fragen</h2><details><summary>Wie berechnet der Serverkapazitäts-Rechner den Bedarf für Battle Pass?</summary><p>Die gleichzeitigen Nutzer werden mit den Operationen pro Nutzer und Sekunde multipliziert. Anschließend wird die nutzbare Serverkapazität nach der gewünschten Reserve bestimmt.</p></details><details><summary>Warum reduziert die Reserve die nutzbare Kapazität je Server?</summary><p>Die Reserve hält bewusst einen Anteil der nominellen Kapazität frei, damit Lastspitzen oder Messunsicherheit nicht sofort zur Vollauslastung führen.</p></details><details><summary>Was zählt als Operation pro Sekunde?</summary><p>Das hängt vom System ab, etwa API-Anfragen, Matchmaking-Events, Inventarupdates oder andere messbare Servervorgänge. Wichtig ist eine konsistente Definition.</p></details><details><summary>Berücksichtigt der Rechner Datenbank- oder Netzwerkengpässe?</summary><p>Nein. Er modelliert eine einzelne aggregierte Kapazitätsgröße. Separate Engpässe sollten zusätzlich überwacht und dimensioniert werden.</p></details><details><summary>Warum kann die tatsächliche Auslastung niedriger als die Zielgrenze sein?</summary><p>Die benötigte Serverzahl wird auf ganze Server aufgerundet. Dadurch entsteht oft zusätzliche freie Kapazität über die gewählte Reserve hinaus.</p></details></section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Ähnliche Rechner</h2><div class="link-grid"><a href="/de/calculator/in_game_economy_expected_drop_value_estimator/">In-Game-Ökonomie: Erwartungswert von Drops</a><a href="/de/calculator/in_game_economy_player_lifetime_value_estimator/">In-Game-Ökonomie: Spieler-Lifetime-Value</a><a href="/de/calculator/in_game_economy_retention_forecast_estimator/">In-Game-Ökonomie: Retention-Prognose</a><a href="/de/calculator/battle_pass_prize_pool_split_calculator/">Battle-Pass: Preisgeld-Verteilung</a></div></article>
+    <article class="card card-pad"><h2>Kapazitätsgrößen</h2><div class="table-wrap"><table class="table"><tr><th>Größe</th><th>Bedeutung</th></tr><tr><td>Rohlast</td><td>Gesamte Operationen pro Sekunde</td></tr><tr><td>Reserve</td><td>Bewusst freigehaltener Kapazitätsanteil</td></tr><tr><td>Serverbedarf</td><td>Auf ganze Server aufgerundete Mindestzahl</td></tr></table></div></article>
+  </section>
+
+  <section class="card card-pad category-section">
+    <div class="section-title"><h2>Rechner-Kategorien entdecken</h2><small>22 Kategorien</small></div>
+    <nav class="category-nav" aria-label="Rechner-Kategorien">
+      <a href="/de/calculator/categories/ai-data-technology/">KI & Technologie</a><a href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft & Haustiere</a><a href="/de/calculator/categories/business-operations/">Unternehmen</a><a href="/de/calculator/categories/sales-marketing-audience/">Creator & Social Media</a><a href="/de/calculator/categories/online-selling-retail/">E-Commerce</a><a href="/de/calculator/categories/learning-grades/">Bildung</a><a href="/de/calculator/categories/energy-sustainability/">Energie & Umwelt</a><a href="/de/calculator/categories/money-investing/">Finanzen</a><a href="/de/calculator/categories/food-cooking-hospitality/">Gastronomie & Hotellerie</a><a href="/de/calculator/categories/health-body-fitness/">Gesundheit & Fitness</a><a href="/de/calculator/categories/legal-safety-compliance/">Recht & Compliance</a><a href="/de/calculator/categories/home-everyday-life/">Lifestyle & Haushalt</a><a href="/de/calculator/categories/shipping-supply-chain/">Logistik & Fertigung</a><a href="/de/calculator/categories/sales-marketing-audience/">Marketing</a><a href="/de/calculator/categories/time-productivity/">Produktivität</a><a href="/de/calculator/categories/property-construction/">Immobilien & Bau</a><a href="/de/calculator/categories/jobs-pay-workforce/">Gehalt & Personalwesen</a><a href="/de/calculator/categories/science-math-engineering/">Wissenschaft & Ingenieurwesen</a><a href="/de/calculator/categories/travel-events-recreation/">Sport & Gaming</a><a href="/de/calculator/categories/startups-digital-business/">Startups & SaaS</a><a href="/de/calculator/categories/taxes-insurance-benefits/">Steuern & Versicherungen</a><a href="/de/calculator/categories/travel-events-recreation/">Reisen & Veranstaltungen</a>
+    </nav>
+  </section>
+
+  <footer>© Toolbox · <a href="/about/">Über uns</a> · <a href="/contact/">Kontakt</a> · <a href="/privacy-policy/">Datenschutz</a> · <a href="/terms-of-use/">Nutzungsbedingungen</a> · <a href="/de/sitemap.xml">Sitemap</a></footer>
+</main>
+<noscript><p class="page">Dieser Rechner benötigt JavaScript, um Berechnungen durchzuführen.</p></noscript>
+<script>
+(() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const finite = value => value !== '' && value !== null && value !== undefined && Number.isFinite(Number(value));
+  const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
+  const formatNumber = (value, digits = 2) => Number(value).toLocaleString('de-DE', { maximumFractionDigits: digits });
+  const formatMoney = (value, currency = 'USD', digits = 2) => new Intl.NumberFormat('de-DE', { style: 'currency', currency, maximumFractionDigits: digits }).format(value);
+  const formatPercent = (value, digits = 2) => `${Number(value).toLocaleString('de-DE', { minimumFractionDigits: digits, maximumFractionDigits: digits })} %`;
+  const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
+  const showError = message => { const box = byId('formError'); box.textContent = message; box.classList.add('is-visible'); };
+  const clearError = () => { const box = byId('formError'); box.textContent = ''; box.classList.remove('is-visible'); document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute('aria-invalid', 'false')); };
+  const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute('aria-invalid', 'true'); showError(message); if (node) node.focus(); return false; };
+
+  
+  function calculate() {
+    const users=Number(byId('concurrentUsers').value), ops=Number(byId('opsPerUser').value), capacity=Number(byId('serverCapacity').value), headroom=Number(byId('headroom').value);
+    if (!finite(users) || users < 1) return invalidate('concurrentUsers','Bitte mindestens einen gleichzeitigen Nutzer eingeben.');
+    if (!finite(ops) || ops < 0) return invalidate('opsPerUser','Operationen je Nutzer dürfen nicht negativ sein.');
+    if (!finite(capacity) || capacity <= 0) return invalidate('serverCapacity','Die Serverkapazität muss größer als 0 sein.');
+    if (!finite(headroom) || headroom < 0 || headroom >= 100) return invalidate('headroom','Die Reserve muss mindestens 0 % und kleiner als 100 % sein.');
+    const load=users*ops, effective=capacity*(1-headroom/100), servers=Math.max(1,Math.ceil(load/effective)), total=servers*capacity, utilization=total>0?load/total*100:0, spare=total-load;
+    setText('mainResult', `${formatNumber(servers,0)} Server`); setText('summary', `Für ${formatNumber(load,0)} Operationen pro Sekunde werden bei ${formatPercent(headroom,1)} Reserve rechnerisch ${formatNumber(servers,0)} Server benötigt.`);
+    setText('interpretation', `Die dimensionierte Rohkapazität beträgt ${formatNumber(total,0)} Ops/s; davon bleiben bei der modellierten Last ${formatNumber(spare,0)} Ops/s ungenutzt.`);
+    setText('rawLoad', `${formatNumber(load,0)} Ops/s`); setText('effectiveCapacity', `${formatNumber(effective,0)} Ops/s`); setText('utilization', formatPercent(utilization,2));
+  }
+
+
+  const form = byId('calculatorForm');
+  form.addEventListener('submit', event => { event.preventDefault(); clearError(); calculate(); });
+  form.addEventListener('reset', () => { clearError(); window.setTimeout(calculate, 0); });
+  form.addEventListener('input', event => { if (event.target.matches('input,select')) event.target.setAttribute('aria-invalid', 'false'); });
+  clearError();
+  calculate();
+})();
+</script>
+</body>
+</html>

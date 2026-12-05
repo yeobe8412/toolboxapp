@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Baseball-Pitching-Belastungs-Rechner | Toolbox</title>
+  <meta name="description" content="Berechne die Pitching-Trainingsbelastung aus Pitch-Anzahl, subjektiver Intensität und Warm-up-Würfen – inklusive Belastung pro Inning und Wochenanteil.">
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/baseball_pitching_training_load_calculator/">
+  <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/baseball_pitching_training_load_calculator/">
+  <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/baseball_pitching_training_load_calculator/">
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/baseball_pitching_training_load_calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/baseball_pitching_training_load_calculator/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:site_name" content="Toolbox">
+  <meta property="og:title" content="Baseball-Pitching-Belastungs-Rechner | Toolbox">
+  <meta property="og:description" content="Berechne die Pitching-Trainingsbelastung aus Pitch-Anzahl, subjektiver Intensität und Warm-up-Würfen – inklusive Belastung pro Inning und Wochenanteil.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/baseball_pitching_training_load_calculator/">
+  <meta property="og:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Baseball-Pitching-Belastungs-Rechner | Toolbox">
+  <meta name="twitter:description" content="Berechne die Pitching-Trainingsbelastung aus Pitch-Anzahl, subjektiver Intensität und Warm-up-Würfen – inklusive Belastung pro Inning und Wochenanteil.">
+  <meta name="twitter:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <!-- FIXED ADSENSE LOADER: KEEP EXACTLY ONCE PER PAGE -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3030226322885854" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Reisen, Veranstaltungen & Freizeit","item":"https://www.toolboxapp.cc/de/calculator/categories/travel-events-recreation/"},{"@type":"ListItem","position":3,"name":"Baseball-Pitching-Belastungs-Rechner","item":"https://www.toolboxapp.cc/de/calculator/baseball_pitching_training_load_calculator/"}]},{"@type":"WebApplication","name":"Baseball-Pitching-Belastungs-Rechner","url":"https://www.toolboxapp.cc/de/calculator/baseball_pitching_training_load_calculator/","description":"Berechne die Pitching-Trainingsbelastung aus Pitch-Anzahl, subjektiver Intensität und Warm-up-Würfen – inklusive Belastung pro Inning und Wochenanteil.","applicationCategory":"SportsApplication","operatingSystem":"Webbrowser","inLanguage":"de"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Warum werden Warm-up-Würfe mitgezählt?","acceptedAnswer":{"@type":"Answer","text":"Sie erzeugen ebenfalls Wurfbelastung. In diesem einfachen Modell werden sie mit 50 % des Hauptwurfgewichts berücksichtigt."}},{"@type":"Question","name":"Ist die Session-Belastung eine offizielle Pitch-Count-Grenze?","acceptedAnswer":{"@type":"Answer","text":"Nein. Sie ist eine interne Orientierungskennzahl und keine verbindliche medizinische oder verbandsrechtliche Grenze."}},{"@type":"Question","name":"Was bedeutet die subjektive Intensität?","acceptedAnswer":{"@type":"Answer","text":"Sie beschreibt, wie anstrengend oder maximal die gesamte Wurfeinheit empfunden wurde, auf einer Skala von 1 bis 10."}},{"@type":"Question","name":"Warum wird Belastung pro Inning ausgegeben?","acceptedAnswer":{"@type":"Answer","text":"Sie hilft, Sessions mit unterschiedlicher Länge grob hinsichtlich ihrer Dichte zu vergleichen."}},{"@type":"Question","name":"Kann ich Bullpen-Sessions und Spiele vergleichen?","acceptedAnswer":{"@type":"Answer","text":"Ja, wenn du Würfe und Intensität konsistent erfasst. Der unterschiedliche Kontext sollte trotzdem separat berücksichtigt werden."}}]}</script>
+<style>
+    :root{--bg:#f7f4ee;--card:rgba(255,255,255,.86);--ink:#1e293b;--muted:#64748b;--line:rgba(30,41,59,.11);--accent:#13b981;--accent-dark:#0f8d67;--accent2:#2563eb;--danger:#b91c1c;--shadow:0 18px 50px rgba(15,23,42,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(circle at 10% 0%,rgba(19,185,129,.14),transparent 34%),radial-gradient(circle at 90% 10%,rgba(37,99,235,.13),transparent 32%),var(--bg);color:var(--ink);line-height:1.55}a{color:inherit;text-decoration:none}.page{width:min(1120px,92vw);margin:auto;padding:24px 0 54px}.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:20px}.logo{font-weight:950;font-size:25px;letter-spacing:-.04em}.logo span{color:var(--accent)}.nav-pill,.eyebrow{border:1px solid var(--line);background:rgba(255,255,255,.64);border-radius:999px;padding:8px 12px;font-size:13px;font-weight:850;color:var(--muted);display:inline-flex;width:max-content}.breadcrumb{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);margin:10px 0 24px;flex-wrap:wrap}.breadcrumb a{font-weight:800}.hero{display:grid;gap:10px;margin-bottom:22px}.hero h1{font-size:clamp(34px,6vw,62px);line-height:.98;margin:0;letter-spacing:-.055em}.hero p{font-size:18px;color:var(--muted);max-width:790px;margin:0;line-height:1.6}.layout{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.card{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);backdrop-filter:blur(12px)}.card-pad{padding:18px}.section-title{display:flex;justify-content:space-between;gap:12px;align-items:start;margin-bottom:16px}.section-title h2{margin:0;font-size:22px;letter-spacing:-.03em}.section-title small{color:var(--muted);font-weight:800}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field.full{grid-column:1/-1}label{display:block;font-size:13px;font-weight:850;color:var(--muted);margin-bottom:7px}.help{display:block;margin-top:5px;color:var(--muted);font-size:12px}.input-wrap{display:flex;align-items:center;border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden}.input-wrap:focus-within{border-color:rgba(19,185,129,.65);box-shadow:0 0 0 4px rgba(19,185,129,.12)}.input-wrap span{padding:0 12px;color:var(--muted);font-weight:900;white-space:nowrap}input,select{width:100%;border:0;outline:0;padding:14px 12px;font:inherit;font-size:16px;background:transparent;color:var(--ink);font-weight:800}input[aria-invalid="true"],select[aria-invalid="true"]{background:#fef2f2}.btn-row{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}button{border:0;border-radius:999px;padding:13px 18px;font:inherit;font-weight:950;cursor:pointer}.primary{background:var(--accent);color:#fff}.primary:hover{background:var(--accent-dark)}.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid rgba(37,99,235,.45);outline-offset:3px}.error-box{display:none;margin-top:14px;border:1px solid #fecaca;background:#fff1f2;color:var(--danger);border-radius:16px;padding:11px 13px;font-weight:800}.error-box.is-visible{display:block}.ad-slot{margin:14px 0;border:1px dashed rgba(100,116,139,.35);border-radius:22px;min-height:92px;display:grid;place-items:center;color:var(--muted);background:rgba(255,255,255,.45);font-weight:800}.result-card{position:sticky;top:18px;background:linear-gradient(145deg,#111827,#1e293b)!important;color:#f8fafc;border-color:rgba(255,255,255,.12)!important;box-shadow:0 24px 70px rgba(15,23,42,.28)!important}.result-card .section-title h2,.result-card .stat strong{color:#f8fafc}.result-card .section-title small,.result-card .result-sub,.result-card .stat small{color:#cbd5e1}.big-number{font-size:clamp(34px,5vw,54px);font-weight:950;letter-spacing:-.05em;color:#34d399;margin:8px 0;overflow-wrap:anywhere}.result-sub{line-height:1.55;margin:0 0 10px}.interpretation{margin:0 0 16px;padding:13px 14px;border-radius:18px;background:rgba(52,211,153,.10);border:1px solid rgba(52,211,153,.28);color:#d1fae5;font-weight:850;line-height:1.45}.stats{display:grid;gap:10px}.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:12px}.stat small{display:block;font-weight:850;margin-bottom:5px}.stat strong{font-size:18px}.content-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.article{line-height:1.72;color:#334155}.article h2,.article h3{color:var(--ink);letter-spacing:-.03em}.formula,.note{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;margin:12px 0}.formula{font-weight:850;color:var(--accent2);overflow-wrap:anywhere}.note{color:#334155;font-weight:750}.link-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.link-grid a{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;font-weight:850}.table-wrap{overflow-x:auto}.table{width:100%;border-collapse:separate;border-spacing:0 8px}.table td,.table th{background:#fff;padding:10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:left}.table th{font-size:13px;color:var(--muted)}details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;margin:10px 0}summary{font-weight:900;cursor:pointer}.faq-section{margin-top:18px}.category-section{margin-top:18px}.category-nav{display:flex;gap:8px;flex-wrap:wrap}.category-nav a{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 11px;color:#334155;font-size:12px;font-weight:900}.category-nav a[aria-current="page"]{background:var(--ink);color:#fff;border-color:var(--ink)}footer{margin-top:28px;color:var(--muted);font-weight:750;text-align:center}footer a{text-decoration:underline;text-underline-offset:3px}
+    @media(max-width:860px){.layout,.content-grid{grid-template-columns:1fr}.result-card{position:static}.form-grid,.link-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero h1{font-size:42px}.hero p{font-size:16px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body data-slug="baseball_pitching_training_load_calculator">
+<main class="page">
+  <nav class="nav" aria-label="Hauptnavigation"><a class="logo" href="/de/"><span>Tool</span>box</a><a class="nav-pill" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a></nav>
+  <nav class="breadcrumb" aria-label="Breadcrumb-Navigation"><a href="/de/">Startseite</a><span aria-hidden="true">›</span><a href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a><span aria-hidden="true">›</span><span aria-current="page">Baseball-Pitching-Belastungs-Rechner</span></nav>
+
+  <section class="hero"><div class="eyebrow">#2820 · Rechner für Sport & Gaming</div><h1>Baseball-Pitching-Belastungs-Rechner</h1><p>Pitching-Belastung besteht nicht nur aus den offiziell gezählten Würfen. Dieser Rechner berücksichtigt deshalb zusätzlich Warm-up-Würfe und eine subjektive Intensitätsbewertung. Daraus entsteht eine einfache interne Belastungskennzahl, die sich innerhalb eines konstanten Erfassungsprotokolls über Training und Spiele hinweg vergleichen lässt.</p></section>
+
+  <section class="layout">
+    <div>
+      <section class="card card-pad">
+        <div class="section-title"><h2>Rechner</h2><small>Wurfbelastung</small></div>
+        <form id="calculatorForm" novalidate>
+          <div class="form-grid"><div class="field"><label for="pitches">Würfe im Spiel / Bullpen</label><div class="input-wrap"><input id="pitches" type="number" value="85" min="0" max="250" step="1" required></div></div><div class="field"><label for="effort">Subjektive Intensität</label><div class="input-wrap"><input id="effort" type="number" value="8" min="1" max="10" step="0.5" required><span>/10</span></div></div><div class="field"><label for="warmup">Warm-up-Würfe</label><div class="input-wrap"><input id="warmup" type="number" value="25" min="0" max="200" step="1" required></div></div><div class="field"><label for="innings">Innings</label><div class="input-wrap"><input id="innings" type="number" value="6" min="0.1" max="20" step="0.1" required><span>IP</span></div></div><div class="field full"><label for="weekly">Bisherige Wochenbelastung</label><div class="input-wrap"><input id="weekly" type="number" value="900" min="0" max="10000" step="10" required><span>AU</span></div></div></div>
+          <div class="error-box" id="formError" role="alert" aria-live="assertive"></div>
+          <div class="btn-row"><button class="primary" type="submit">Berechnen</button><button class="ghost" type="reset">Zurücksetzen</button></div>
+        </form>
+      </section>
+      <div class="ad-slot" aria-label="Werbung"><!-- Auto Ads werden über den Loader im head gesteuert. --></div>
+    </div>
+
+    <aside class="card card-pad result-card" aria-labelledby="resultHeading">
+      <div class="section-title"><h2 id="resultHeading">Ergebnis</h2><small>Live-Schätzung</small></div>
+      <div id="resultLive" aria-live="polite" aria-atomic="true">
+        <div class="big-number" id="mainResult">—</div>
+        <p class="result-sub" id="summary">Gib die Werte ein und starte die Berechnung.</p>
+        <p class="interpretation" id="interpretation">Hier erscheint eine praktische Einordnung des Ergebnisses.</p>
+      </div>
+
+      <div class="stats" id="resultStats"><div class="stat"><small>Erfasste Würfe gesamt</small><strong id="totalThrows">—</strong></div><div class="stat"><small>Belastung pro Inning</small><strong id="perInning">—</strong></div><div class="stat"><small>Anteil an neuer Wochenlast</small><strong id="weekShare">—</strong></div></div>
+    </aside>
+  </section>
+
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>So verwendest du diesen Rechner</h2><ol><li>Trage die gezählten Würfe der Hauptbelastung ein.</li><li>Ergänze Warm-up- und vorbereitende Würfe, die du mit erfassen möchtest.</li><li>Bewerte die Session-Intensität von 1 bis 10.</li><li>Nutze Innings und bisherige Wochenlast für Kontextwerte.</li></ol></article>
+    <article class="card card-pad article"><h2>Formel</h2><div class="formula">Erfasste Würfe = Hauptwürfe + Warm-up-Würfe × 0,5<br>Session-Belastung = erfasste Würfe × Intensität<br>Belastung pro Inning = Session-Belastung ÷ Innings</div><h3>Was das Ergebnis bedeutet</h3><p>Die Kennzahl ist für konsistente interne Verlaufskontrolle gedacht. Warm-up-Würfe werden in diesem Modell mit 50 % gewichtet; diese Gewichtung ist eine explizite Annahme und keine medizinische Belastungsgrenze.</p><p class="note">Pitch-Count-Grenzen, Altersregeln und Return-to-Throw-Protokolle können je nach Verband, Alter und medizinischer Situation abweichen. Dieser Rechner ersetzt keine verbindliche Vorgabe.</p></article>
+  </section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Beispielrechnung</h2><p>85 Hauptwürfe, 25 Warm-up-Würfe und Intensität 8 ergeben 97,5 erfasste Würfe und 780 AU Session-Belastung. Bei 6 Innings sind das 130 AU pro Inning.</p></article>
+    <article class="card card-pad article"><h2>Tipps für bessere Ergebnisse</h2><ul><li>Erfasse Warm-up-Würfe jedes Mal nach derselben Regel.</li><li>Notiere zusätzlich Beschwerden und Tagesform.</li><li>Betrachte die Wochenbelastung im Verlauf.</li><li>Ändere die Intensitätsskala nicht zwischen Sessions.</li><li>Verbindliche Pitch-Count- oder medizinische Regeln haben Vorrang.</li></ul></article>
+  </section>
+
+  <section class="card card-pad article faq-section"><h2>Häufig gestellte Fragen</h2><details><summary>Warum werden Warm-up-Würfe mitgezählt?</summary><p>Sie erzeugen ebenfalls Wurfbelastung. In diesem einfachen Modell werden sie mit 50 % des Hauptwurfgewichts berücksichtigt.</p></details><details><summary>Ist die Session-Belastung eine offizielle Pitch-Count-Grenze?</summary><p>Nein. Sie ist eine interne Orientierungskennzahl und keine verbindliche medizinische oder verbandsrechtliche Grenze.</p></details><details><summary>Was bedeutet die subjektive Intensität?</summary><p>Sie beschreibt, wie anstrengend oder maximal die gesamte Wurfeinheit empfunden wurde, auf einer Skala von 1 bis 10.</p></details><details><summary>Warum wird Belastung pro Inning ausgegeben?</summary><p>Sie hilft, Sessions mit unterschiedlicher Länge grob hinsichtlich ihrer Dichte zu vergleichen.</p></details><details><summary>Kann ich Bullpen-Sessions und Spiele vergleichen?</summary><p>Ja, wenn du Würfe und Intensität konsistent erfasst. Der unterschiedliche Kontext sollte trotzdem separat berücksichtigt werden.</p></details></section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Ähnliche Rechner</h2><div class="link-grid"><a href="/de/calculator/baseball_pitching_performance_score_estimator/">Baseball-Pitching-Leistungsscore-Rechner</a><a href="/de/calculator/soccer_training_recovery_needs_estimator/">Fußball-Regenerationsbedarf-Rechner</a><a href="/de/calculator/soccer_training_race_prediction_calculator/">Fußball-Sprintprognose-Rechner</a><a href="/de/calculator/soccer_training_power_to_weight_estimator/">Fußball-Leistungsgewicht-Rechner</a></div></article>
+    <article class="card card-pad"><h2>Belastungsbestandteile</h2><div class="table-wrap"><table class="table"><tr><th>Bestandteil</th><th>Gewichtung</th></tr><tr><td>Hauptwürfe</td><td>100 %</td></tr><tr><td>Warm-up-Würfe</td><td>50 %</td></tr><tr><td>Intensität</td><td>Multiplikator 1–10</td></tr></table></div></article>
+  </section>
+
+  <section class="card card-pad category-section">
+    <div class="section-title"><h2>Rechner-Kategorien entdecken</h2><small>22 Kategorien</small></div>
+    <nav class="category-nav" aria-label="Rechner-Kategorien">
+      <a href="/de/calculator/categories/ai-data-technology/">KI & Technologie</a><a href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft & Haustiere</a><a href="/de/calculator/categories/business-operations/">Unternehmen</a><a href="/de/calculator/categories/sales-marketing-audience/">Creator & Social Media</a><a href="/de/calculator/categories/online-selling-retail/">E-Commerce</a><a href="/de/calculator/categories/learning-grades/">Bildung</a><a href="/de/calculator/categories/energy-sustainability/">Energie & Umwelt</a><a href="/de/calculator/categories/money-investing/">Finanzen</a><a href="/de/calculator/categories/food-cooking-hospitality/">Gastronomie & Hotellerie</a><a href="/de/calculator/categories/health-body-fitness/">Gesundheit & Fitness</a><a href="/de/calculator/categories/legal-safety-compliance/">Recht & Compliance</a><a href="/de/calculator/categories/home-everyday-life/">Lifestyle & Haushalt</a><a href="/de/calculator/categories/shipping-supply-chain/">Logistik & Fertigung</a><a href="/de/calculator/categories/sales-marketing-audience/">Marketing</a><a href="/de/calculator/categories/time-productivity/">Produktivität</a><a href="/de/calculator/categories/property-construction/">Immobilien & Bau</a><a href="/de/calculator/categories/jobs-pay-workforce/">Gehalt & Personalwesen</a><a href="/de/calculator/categories/science-math-engineering/">Wissenschaft & Ingenieurwesen</a><a href="/de/calculator/categories/travel-events-recreation/">Sport & Gaming</a><a href="/de/calculator/categories/startups-digital-business/">Startups & SaaS</a><a href="/de/calculator/categories/taxes-insurance-benefits/">Steuern & Versicherungen</a><a href="/de/calculator/categories/travel-events-recreation/">Reisen & Veranstaltungen</a>
+    </nav>
+  </section>
+
+  <footer>© Toolbox · <a href="/about/">Über uns</a> · <a href="/contact/">Kontakt</a> · <a href="/privacy-policy/">Datenschutz</a> · <a href="/terms-of-use/">Nutzungsbedingungen</a> · <a href="/de/sitemap.xml">Sitemap</a></footer>
+</main>
+<noscript><p class="page">Dieser Rechner benötigt JavaScript, um Berechnungen durchzuführen.</p></noscript>
+<script>
+(() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const finite = value => value !== '' && value !== null && value !== undefined && Number.isFinite(Number(value));
+  const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
+  const formatNumber = (value, digits = 2) => Number(value).toLocaleString('de-DE', { maximumFractionDigits: digits });
+  const formatMoney = (value, currency = 'USD', digits = 2) => new Intl.NumberFormat('de-DE', { style: 'currency', currency, maximumFractionDigits: digits }).format(value);
+  const formatPercent = (value, digits = 2) => `${Number(value).toLocaleString('de-DE', { minimumFractionDigits: digits, maximumFractionDigits: digits })} %`;
+  const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
+  const showError = message => { const box = byId('formError'); box.textContent = message; box.classList.add('is-visible'); };
+  const clearError = () => { const box = byId('formError'); box.textContent = ''; box.classList.remove('is-visible'); document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute('aria-invalid', 'false')); };
+  const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute('aria-invalid', 'true'); showError(message); if (node) node.focus(); return false; };
+
+  function calculate(){
+ const p=Number(byId('pitches').value), e=Number(byId('effort').value), w=Number(byId('warmup').value), ip=Number(byId('innings').value), weekly=Number(byId('weekly').value);
+ if(!finite(p)||p<0||p>250) return invalidate('pitches','Bitte eine Wurfzahl zwischen 0 und 250 eingeben.'); if(!finite(e)||e<1||e>10) return invalidate('effort','Bitte eine Intensität zwischen 1 und 10 eingeben.'); if(!finite(w)||w<0||w>200) return invalidate('warmup','Bitte Warm-up-Würfe zwischen 0 und 200 eingeben.'); if(!finite(ip)||ip<=0||ip>20) return invalidate('innings','Bitte mehr als 0 und höchstens 20 Innings eingeben.'); if(!finite(weekly)||weekly<0||weekly>10000) return invalidate('weekly','Bitte eine gültige bisherige Wochenbelastung eingeben.');
+ const throws=p+w*0.5, load=throws*e, per=load/ip, total=weekly+load, share=total>0?load/total*100:0;
+ setText('mainResult',formatNumber(load,0)+' AU'); setText('summary','Interne Wurfbelastung aus '+formatNumber(throws,1)+' gewichteten Würfen bei Intensität '+formatNumber(e,1)+'.'); setText('interpretation','Die Session entspricht '+formatNumber(per,1)+' AU pro Inning und '+formatPercent(share,1)+' der aktualisierten Wochenbelastung.'); setText('totalThrows',formatNumber(throws,1)); setText('perInning',formatNumber(per,1)+' AU/IP'); setText('weekShare',formatPercent(share,1));
+}
+
+  const form = byId('calculatorForm');
+  form.addEventListener('submit', event => { event.preventDefault(); clearError(); calculate(); });
+  form.addEventListener('reset', () => { clearError(); window.setTimeout(calculate, 0); });
+  form.addEventListener('input', event => { if (event.target.matches('input,select')) event.target.setAttribute('aria-invalid', 'false'); });
+  clearError();
+  calculate();
+})();
+</script>
+</body>
+</html>

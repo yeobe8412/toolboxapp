@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kapazitätsrechner für Erdbaugeräte | Toolbox</title>
+  <meta name="description" content="Der Kapazitätsrechner für Erdbaugeräte schätzt die stündliche Materialleistung eines zyklisch arbeitenden Geräts aus nutzbarem Schaufelvolumen,…">
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/earthwork_equipment_capacity_estimator/">
+  <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/earthwork_equipment_capacity_estimator/">
+  <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/earthwork_equipment_capacity_estimator/">
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/earthwork_equipment_capacity_estimator/">
+  <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/earthwork_equipment_capacity_estimator/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:site_name" content="Toolbox">
+  <meta property="og:title" content="Kapazitätsrechner für Erdbaugeräte | Toolbox">
+  <meta property="og:description" content="Der Kapazitätsrechner für Erdbaugeräte schätzt die stündliche Materialleistung eines zyklisch arbeitenden Geräts aus nutzbarem Schaufelvolumen,…">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/earthwork_equipment_capacity_estimator/">
+  <meta property="og:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kapazitätsrechner für Erdbaugeräte | Toolbox">
+  <meta name="twitter:description" content="Der Kapazitätsrechner für Erdbaugeräte schätzt die stündliche Materialleistung eines zyklisch arbeitenden Geräts aus nutzbarem Schaufelvolumen,…">
+  <meta name="twitter:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <!-- FIXED ADSENSE LOADER: KEEP EXACTLY ONCE PER PAGE -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3030226322885854" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Immobilien & Bauwesen","item":"https://www.toolboxapp.cc/de/calculator/categories/property-construction/"},{"@type":"ListItem","position":3,"name":"Kapazitätsrechner für Erdbaugeräte","item":"https://www.toolboxapp.cc/de/calculator/earthwork_equipment_capacity_estimator/"}]},{"@type":"WebApplication","name":"Kapazitätsrechner für Erdbaugeräte","url":"https://www.toolboxapp.cc/de/calculator/earthwork_equipment_capacity_estimator/","applicationCategory":"ConstructionApplication","operatingSystem":"Web","description":"Der Kapazitätsrechner für Erdbaugeräte schätzt die stündliche Materialleistung eines zyklisch arbeitenden Geräts aus nutzbarem Schaufelvolumen,…","inLanguage":"de"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie berechne ich die Stundenkapazität eines Erdbaugeräts?","acceptedAnswer":{"@type":"Answer","text":"Multipliziere das nutzbare Volumen je Zyklus mit Zyklen pro Stunde, Füllgrad und Betriebswirkungsgrad."}},{"@type":"Question","name":"Was bedeutet der Füllgrad bei einem Bagger oder Lader?","acceptedAnswer":{"@type":"Answer","text":"Der Füllgrad beschreibt, wie stark das nominelle Arbeitsvolumen im Mittel tatsächlich genutzt wird."}},{"@type":"Question","name":"Warum wird ein Betriebswirkungsgrad berücksichtigt?","acceptedAnswer":{"@type":"Answer","text":"Er bildet Wartezeiten, Positionierung und andere Nebenzeiten ab, die die nutzbare Stundenleistung reduzieren."}},{"@type":"Question","name":"Kann der Füllgrad über 100 Prozent liegen?","acceptedAnswer":{"@type":"Answer","text":"In bestimmten Materialien kann ein gehäufter Löffel rechnerisch über dem Nennvolumen liegen; deshalb lässt der Rechner Werte bis 150 % zu."}},{"@type":"Question","name":"Ist die berechnete Kapazität Fest- oder Lockervolumen?","acceptedAnswer":{"@type":"Answer","text":"Sie hat dieselbe Volumenbasis wie dein eingegebenes Schaufelvolumen. Für Umrechnungen zwischen Fest- und Lockervolumen ist ein separater Faktor nötig."}}]}</script>
+<style>
+    :root{--bg:#f7f4ee;--card:rgba(255,255,255,.86);--ink:#1e293b;--muted:#64748b;--line:rgba(30,41,59,.11);--accent:#13b981;--accent-dark:#0f8d67;--accent2:#2563eb;--danger:#b91c1c;--shadow:0 18px 50px rgba(15,23,42,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(circle at 10% 0%,rgba(19,185,129,.14),transparent 34%),radial-gradient(circle at 90% 10%,rgba(37,99,235,.13),transparent 32%),var(--bg);color:var(--ink);line-height:1.55}a{color:inherit;text-decoration:none}.page{width:min(1120px,92vw);margin:auto;padding:24px 0 54px}.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:20px}.logo{font-weight:950;font-size:25px;letter-spacing:-.04em}.logo span{color:var(--accent)}.nav-pill,.eyebrow{border:1px solid var(--line);background:rgba(255,255,255,.64);border-radius:999px;padding:8px 12px;font-size:13px;font-weight:850;color:var(--muted);display:inline-flex;width:max-content}.breadcrumb{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);margin:10px 0 24px;flex-wrap:wrap}.breadcrumb a{font-weight:800}.hero{display:grid;gap:10px;margin-bottom:22px}.hero h1{font-size:clamp(34px,6vw,62px);line-height:.98;margin:0;letter-spacing:-.055em}.hero p{font-size:18px;color:var(--muted);max-width:790px;margin:0;line-height:1.6}.layout{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.card{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);backdrop-filter:blur(12px)}.card-pad{padding:18px}.section-title{display:flex;justify-content:space-between;gap:12px;align-items:start;margin-bottom:16px}.section-title h2{margin:0;font-size:22px;letter-spacing:-.03em}.section-title small{color:var(--muted);font-weight:800}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field.full{grid-column:1/-1}label{display:block;font-size:13px;font-weight:850;color:var(--muted);margin-bottom:7px}.help{display:block;margin-top:5px;color:var(--muted);font-size:12px}.input-wrap{display:flex;align-items:center;border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden}.input-wrap:focus-within{border-color:rgba(19,185,129,.65);box-shadow:0 0 0 4px rgba(19,185,129,.12)}.input-wrap span{padding:0 12px;color:var(--muted);font-weight:900;white-space:nowrap}input,select{width:100%;border:0;outline:0;padding:14px 12px;font:inherit;font-size:16px;background:transparent;color:var(--ink);font-weight:800}input[aria-invalid="true"],select[aria-invalid="true"]{background:#fef2f2}.btn-row{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}button{border:0;border-radius:999px;padding:13px 18px;font:inherit;font-weight:950;cursor:pointer}.primary{background:var(--accent);color:#fff}.primary:hover{background:var(--accent-dark)}.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid rgba(37,99,235,.45);outline-offset:3px}.error-box{display:none;margin-top:14px;border:1px solid #fecaca;background:#fff1f2;color:var(--danger);border-radius:16px;padding:11px 13px;font-weight:800}.error-box.is-visible{display:block}.ad-slot{margin:14px 0;border:1px dashed rgba(100,116,139,.35);border-radius:22px;min-height:92px;display:grid;place-items:center;color:var(--muted);background:rgba(255,255,255,.45);font-weight:800}.result-card{position:sticky;top:18px;background:linear-gradient(145deg,#111827,#1e293b)!important;color:#f8fafc;border-color:rgba(255,255,255,.12)!important;box-shadow:0 24px 70px rgba(15,23,42,.28)!important}.result-card .section-title h2,.result-card .stat strong{color:#f8fafc}.result-card .section-title small,.result-card .result-sub,.result-card .stat small{color:#cbd5e1}.big-number{font-size:clamp(34px,5vw,54px);font-weight:950;letter-spacing:-.05em;color:#34d399;margin:8px 0;overflow-wrap:anywhere}.result-sub{line-height:1.55;margin:0 0 10px}.interpretation{margin:0 0 16px;padding:13px 14px;border-radius:18px;background:rgba(52,211,153,.10);border:1px solid rgba(52,211,153,.28);color:#d1fae5;font-weight:850;line-height:1.45}.stats{display:grid;gap:10px}.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:12px}.stat small{display:block;font-weight:850;margin-bottom:5px}.stat strong{font-size:18px}.content-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.article{line-height:1.72;color:#334155}.article h2,.article h3{color:var(--ink);letter-spacing:-.03em}.formula,.note{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;margin:12px 0}.formula{font-weight:850;color:var(--accent2);overflow-wrap:anywhere}.note{color:#334155;font-weight:750}.link-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.link-grid a{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;font-weight:850}.table-wrap{overflow-x:auto}.table{width:100%;border-collapse:separate;border-spacing:0 8px}.table td,.table th{background:#fff;padding:10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:left}.table th{font-size:13px;color:var(--muted)}details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;margin:10px 0}summary{font-weight:900;cursor:pointer}.faq-section{margin-top:18px}.category-section{margin-top:18px}.category-nav{display:flex;gap:8px;flex-wrap:wrap}.category-nav a{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 11px;color:#334155;font-size:12px;font-weight:900}.category-nav a[aria-current="page"]{background:var(--ink);color:#fff;border-color:var(--ink)}footer{margin-top:28px;color:var(--muted);font-weight:750;text-align:center}footer a{text-decoration:underline;text-underline-offset:3px}
+    @media(max-width:860px){.layout,.content-grid{grid-template-columns:1fr}.result-card{position:static}.form-grid,.link-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero h1{font-size:42px}.hero p{font-size:16px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body data-slug="earthwork_equipment_capacity_calculator">
+<main class="page">
+  <nav class="nav" aria-label="Hauptnavigation"><a class="logo" href="/de/"><span>Tool</span>box</a><a class="nav-pill" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a></nav>
+  <nav class="breadcrumb" aria-label="Breadcrumb-Navigation"><a href="/de/">Startseite</a><span aria-hidden="true">›</span><a href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a><span aria-hidden="true">›</span><span aria-current="page">Kapazitätsrechner für Erdbaugeräte</span></nav>
+
+  <section class="hero"><div class="eyebrow">#2243 · Rechner für Immobilien & Bau</div><h1>Kapazitätsrechner für Erdbaugeräte</h1><p>Der Kapazitätsrechner für Erdbaugeräte schätzt die stündliche Materialleistung eines zyklisch arbeitenden Geräts aus nutzbarem Schaufelvolumen, Zyklenzahl, Füllgrad und Betriebswirkungsgrad. Damit lassen sich theoretische und realistische Kapazität sowie die durch Betriebsverluste entstehende Differenz vergleichen.</p></section>
+
+  <section class="layout">
+    <div>
+      <section class="card card-pad">
+        <div class="section-title"><h2>Rechner</h2><small>Projektwerte</small></div>
+        <form id="calculatorForm" novalidate>
+          <div class="form-grid"><div class="field"><label for="bucket">Nutzbares Schaufelvolumen</label><div class="input-wrap"><input id="bucket" type="number" value="2.4" min="0.01" max="1000" step="0.01" required><span>m³</span></div></div><div class="field"><label for="cycles">Arbeitszyklen pro Stunde</label><div class="input-wrap"><input id="cycles" type="number" value="24" min="0.1" max="1000" step="0.1" required><span>Zyklen/h</span></div></div><div class="field"><label for="fillFactor">Füllgrad</label><div class="input-wrap"><input id="fillFactor" type="number" value="90" min="1" max="150" step="0.1" required><span>%</span></div></div><div class="field"><label for="efficiency">Betriebswirkungsgrad</label><div class="input-wrap"><input id="efficiency" type="number" value="75" min="1" max="100" step="0.1" required><span>%</span></div></div></div>
+          <div class="error-box" id="formError" role="alert" aria-live="assertive"></div>
+          <div class="btn-row"><button class="primary" type="submit">Berechnen</button><button class="ghost" type="reset">Zurücksetzen</button></div>
+        </form>
+      </section>
+      <div class="ad-slot" aria-label="Werbung"><!-- Auto Ads über den globalen AdSense-Loader --></div>
+    </div>
+
+    <aside class="card card-pad result-card" aria-labelledby="resultHeading">
+      <div class="section-title"><h2 id="resultHeading">Ergebnis</h2><small>Live-Schätzung</small></div>
+      <div id="resultLive" aria-live="polite" aria-atomic="true">
+        <div class="big-number" id="mainResult">—</div>
+        <p class="result-sub" id="summary">Gib die Werte ein und starte die Berechnung.</p>
+        <p class="interpretation" id="interpretation">Hier erscheint eine praktische Einordnung des Ergebnisses.</p>
+      </div>
+
+      <div class="stats" id="resultStats"><div class="stat"><small>Theoretische Kapazität</small><strong id="theoretical">—</strong></div><div class="stat"><small>Effektive Zyklen</small><strong id="effectiveCycles">—</strong></div><div class="stat"><small>Kapazitätsdifferenz</small><strong id="loss">—</strong></div></div>
+    </aside>
+  </section>
+
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>So verwendest du diesen Rechner</h2><ol><li>Trage das nutzbare Volumen je Arbeitszyklus ein.</li><li>Gib die realistische Anzahl Zyklen pro Stunde an.</li><li>Erfasse den durchschnittlichen Füllgrad.</li><li>Setze den Betriebswirkungsgrad für Warte- und Nebenzeiten.</li></ol></article>
+    <article class="card card-pad article"><h2>Formel</h2><div class="formula">Theoretische Kapazität = Schaufelvolumen × Zyklen/h × Füllgrad<br>Effektive Kapazität = theoretische Kapazität × Betriebswirkungsgrad</div><h3>Was das Ergebnis bedeutet</h3><p>Die effektive Kapazität ist eine Planungsgröße für die tatsächlich nutzbare Stundenleistung. Ein hoher theoretischer Wert nützt wenig, wenn Füllgrad, Taktung oder Betriebswirkungsgrad in der Baustellenlogistik nicht erreicht werden.</p><p class="note">Die Formel eignet sich für zyklische Erdbewegungsgeräte. Dichte, Auflockerungsfaktor, Steigung und Transportweg können zusätzliche Korrekturen erfordern.</p></article>
+  </section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Beispielrechnung</h2><p>2,4 m³ je Zyklus, 24 Zyklen/h und 90 % Füllgrad ergeben 51,84 m³/h theoretisch. Bei 75 % Betriebswirkungsgrad beträgt die effektive Kapazität 38,88 m³/h.</p></article>
+    <article class="card card-pad article"><h2>Tipps für bessere Ergebnisse</h2><ul><li>Zykluszeiten vor Ort messen statt Katalogwerte ungeprüft zu verwenden.</li><li>Füllgrad an Material und Bedienweise anpassen.</li><li>Bei Transportketten das schwächste Glied separat prüfen.</li><li>Lockervolumen und Festvolumen nicht vermischen.</li></ul></article>
+  </section>
+
+  <section class="card card-pad article faq-section"><h2>Häufig gestellte Fragen</h2><details><summary>Wie berechne ich die Stundenkapazität eines Erdbaugeräts?</summary><p>Multipliziere das nutzbare Volumen je Zyklus mit Zyklen pro Stunde, Füllgrad und Betriebswirkungsgrad.</p></details><details><summary>Was bedeutet der Füllgrad bei einem Bagger oder Lader?</summary><p>Der Füllgrad beschreibt, wie stark das nominelle Arbeitsvolumen im Mittel tatsächlich genutzt wird.</p></details><details><summary>Warum wird ein Betriebswirkungsgrad berücksichtigt?</summary><p>Er bildet Wartezeiten, Positionierung und andere Nebenzeiten ab, die die nutzbare Stundenleistung reduzieren.</p></details><details><summary>Kann der Füllgrad über 100 Prozent liegen?</summary><p>In bestimmten Materialien kann ein gehäufter Löffel rechnerisch über dem Nennvolumen liegen; deshalb lässt der Rechner Werte bis 150 % zu.</p></details><details><summary>Ist die berechnete Kapazität Fest- oder Lockervolumen?</summary><p>Sie hat dieselbe Volumenbasis wie dein eingegebenes Schaufelvolumen. Für Umrechnungen zwischen Fest- und Lockervolumen ist ein separater Faktor nötig.</p></details></section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Ähnliche Rechner</h2><div class="link-grid"><a href="/de/calculator/earthwork_crew_productivity_calculator/">Produktivitätsrechner für Erdbaukolonnen</a><a href="/de/calculator/earthwork_project_timeline_estimator/">Bauzeitrechner für Erdarbeiten</a><a href="/de/calculator/asphalt_paving_equipment_capacity_estimator/">Kapazitätsrechner für Asphaltfertiger</a><a href="/de/calculator/construction_crane_material_requirements_estimator/">Materialumschlagsrechner für Baukräne</a></div></article>
+    <article class="card card-pad"><h2>Kapazitätsfaktoren</h2><div class="table-wrap"><table class="table"><tr><th>Faktor</th><th>Einfluss</th></tr><tr><td>Schaufelvolumen</td><td>Material je Zyklus</td></tr><tr><td>Zyklen/h</td><td>Arbeitsgeschwindigkeit</td></tr><tr><td>Wirkungsgrad</td><td>Verfügbarkeit im Betrieb</td></tr></table></div></article>
+  </section>
+
+  <section class="card card-pad category-section">
+    <div class="section-title"><h2>Rechner-Kategorien entdecken</h2><small>22 Kategorien</small></div>
+    <nav class="category-nav" aria-label="Rechner-Kategorien">
+      <a href="/de/calculator/categories/ai-data-technology/">KI & Technologie</a><a href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft & Haustiere</a><a href="/de/calculator/categories/business-operations/">Unternehmen</a><a href="/de/calculator/categories/sales-marketing-audience/">Creator & Social Media</a><a href="/de/calculator/categories/online-selling-retail/">E-Commerce</a><a href="/de/calculator/categories/learning-grades/">Bildung</a><a href="/de/calculator/categories/energy-sustainability/">Energie & Umwelt</a><a href="/de/calculator/categories/money-investing/">Finanzen</a><a href="/de/calculator/categories/food-cooking-hospitality/">Gastronomie & Hotellerie</a><a href="/de/calculator/categories/health-body-fitness/">Gesundheit & Fitness</a><a href="/de/calculator/categories/legal-safety-compliance/">Recht & Compliance</a><a href="/de/calculator/categories/home-everyday-life/">Lifestyle & Haushalt</a><a href="/de/calculator/categories/shipping-supply-chain/">Logistik & Fertigung</a><a href="/de/calculator/categories/sales-marketing-audience/">Marketing</a><a href="/de/calculator/categories/time-productivity/">Produktivität</a><a href="/de/calculator/categories/property-construction/">Immobilien & Bau</a><a href="/de/calculator/categories/jobs-pay-workforce/">Gehalt & Personalwesen</a><a href="/de/calculator/categories/science-math-engineering/">Wissenschaft & Ingenieurwesen</a><a href="/de/calculator/categories/travel-events-recreation/">Sport & Gaming</a><a href="/de/calculator/categories/startups-digital-business/">Startups & SaaS</a><a href="/de/calculator/categories/taxes-insurance-benefits/">Steuern & Versicherungen</a><a href="/de/calculator/categories/travel-events-recreation/">Reisen & Veranstaltungen</a>
+    </nav>
+  </section>
+
+  <footer>© Toolbox · <a href="/about/">Über uns</a> · <a href="/contact/">Kontakt</a> · <a href="/privacy-policy/">Datenschutz</a> · <a href="/terms-of-use/">Nutzungsbedingungen</a> · <a href="/de/sitemap.xml">Sitemap</a></footer>
+</main>
+<noscript><p class="page">Dieser Rechner benötigt JavaScript, um Berechnungen durchzuführen.</p></noscript>
+<script>
+(() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const finite = value => value !== '' && value !== null && value !== undefined && Number.isFinite(Number(value));
+  const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
+  const formatNumber = (value, digits = 2) => Number(value).toLocaleString('de-DE', { maximumFractionDigits: digits });
+  const formatMoney = (value, currency = 'USD', digits = 2) => new Intl.NumberFormat('de-DE', { style: 'currency', currency, maximumFractionDigits: digits }).format(value);
+  const formatPercent = (value, digits = 2) => `${Number(value).toLocaleString('de-DE', { minimumFractionDigits: digits, maximumFractionDigits: digits })} %`;
+  const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
+  const showError = message => { const box = byId('formError'); box.textContent = message; box.classList.add('is-visible'); };
+  const clearError = () => { const box = byId('formError'); box.textContent = ''; box.classList.remove('is-visible'); document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute('aria-invalid', 'false')); };
+  const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute('aria-invalid', 'true'); showError(message); if (node) node.focus(); return false; };
+
+  function calculate(){
+ const bucket=Number(byId('bucket').value), cycles=Number(byId('cycles').value), fill=Number(byId('fillFactor').value), eff=Number(byId('efficiency').value); if(!finite(bucket)||bucket<=0)return invalidate('bucket','Bitte ein Schaufelvolumen größer als 0 eingeben.'); if(!finite(cycles)||cycles<=0)return invalidate('cycles','Bitte Zyklen pro Stunde größer als 0 eingeben.'); if(!finite(fill)||fill<=0||fill>150)return invalidate('fillFactor','Der Füllgrad muss zwischen 0 und 150 % liegen.'); if(!finite(eff)||eff<=0||eff>100)return invalidate('efficiency','Der Betriebswirkungsgrad muss zwischen 0 und 100 % liegen.'); const theoretical=bucket*cycles*fill/100, effective=theoretical*eff/100, effCycles=cycles*eff/100, loss=theoretical-effective; setText('mainResult',formatNumber(effective,2)+' m³/h'); setText('summary','Theoretisch '+formatNumber(theoretical,2)+' m³/h bei '+formatNumber(cycles,1)+' Zyklen/h.'); setText('interpretation','Nach Betriebsverlusten stehen '+formatPercent(eff,1)+' der theoretischen Kapazität als nutzbare Stundenleistung zur Verfügung.'); setText('theoretical',formatNumber(theoretical,2)+' m³/h'); setText('effectiveCycles',formatNumber(effCycles,2)+' Zyklen/h'); setText('loss',formatNumber(loss,2)+' m³/h');
+}
+
+  const form = byId('calculatorForm');
+  form.addEventListener('submit', event => { event.preventDefault(); clearError(); calculate(); });
+  form.addEventListener('reset', () => { clearError(); window.setTimeout(calculate, 0); });
+  form.addEventListener('input', event => { if (event.target.matches('input,select')) event.target.setAttribute('aria-invalid', 'false'); });
+  clearError();
+  calculate();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Fitness-Index-Rechner fürs Training | Toolbox</title>
+  <meta name="description" content="Berechne einen transparenten Fitness-Index aus Ruhepuls, Trainingsminuten, Trainingstagen und Erholung und erkenne deine stärksten Stellhebel.">
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/workout_fitness_calculator/">
+  <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/workout_fitness_calculator/">
+  <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/workout_fitness_calculator/">
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/workout_fitness_calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/workout_fitness_calculator/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:site_name" content="Toolbox">
+  <meta property="og:title" content="Fitness-Index-Rechner fürs Training | Toolbox">
+  <meta property="og:description" content="Berechne einen transparenten Fitness-Index aus Ruhepuls, Trainingsminuten, Trainingstagen und Erholung und erkenne deine stärksten Stellhebel.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/workout_fitness_calculator/">
+  <meta property="og:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fitness-Index-Rechner fürs Training | Toolbox">
+  <meta name="twitter:description" content="Berechne einen transparenten Fitness-Index aus Ruhepuls, Trainingsminuten, Trainingstagen und Erholung und erkenne deine stärksten Stellhebel.">
+  <meta name="twitter:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <!-- FIXED ADSENSE LOADER: KEEP EXACTLY ONCE PER PAGE -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3030226322885854" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Gesundheit, Körper & Fitness","item":"https://www.toolboxapp.cc/de/calculator/categories/health-body-fitness/"},{"@type":"ListItem","position":3,"name":"Fitness-Index-Rechner fürs Training","item":"https://www.toolboxapp.cc/de/calculator/workout_fitness_calculator/"}]},{"@type":"WebApplication","name":"Fitness-Index-Rechner fürs Training","description":"Berechne einen transparenten Fitness-Index aus Ruhepuls, Trainingsminuten, Trainingstagen und Erholung und erkenne deine stärksten Stellhebel.","applicationCategory":"HealthApplication","operatingSystem":"Jeder moderne Webbrowser","url":"https://www.toolboxapp.cc/de/calculator/workout_fitness_calculator/","inLanguage":"de"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ist der Fitness-Index ein medizinisch validierter Fitnesstest?","acceptedAnswer":{"@type":"Answer","text":"Nein. Er ist eine transparente interne Planungsskala aus vier Eingaben und ausdrücklich keine medizinische oder diagnostische Norm."}},{"@type":"Question","name":"Warum fließt der Ruhepuls in den Trainings-Fitnessindex ein?","acceptedAnswer":{"@type":"Answer","text":"Der Ruhepuls kann bei derselben Person Hinweise auf Belastung und Ausdaueranpassung liefern, wird aber von vielen weiteren Faktoren beeinflusst."}},{"@type":"Question","name":"Wie viele aktive Minuten erhöhen den Aktivitätsanteil im Index?","acceptedAnswer":{"@type":"Answer","text":"Der Aktivitätsanteil steigt linear bis 300 Minuten pro Woche. Darüber wird dieser Teilwert nicht weiter erhöht."}},{"@type":"Question","name":"Warum werden höchstens fünf Trainingstage für den Häufigkeitsanteil gewertet?","acceptedAnswer":{"@type":"Answer","text":"Die Skala belohnt Regelmäßigkeit, ohne tägliches Training automatisch als besser einzustufen. Zusätzliche Tage können je nach Trainingsziel sinnvoll sein, erhöhen diesen Teilwert aber nicht."}},{"@type":"Question","name":"Wie oft sollte ich den Fitness-Index neu berechnen?","acceptedAnswer":{"@type":"Answer","text":"Für Trends reicht meist ein wöchentlicher oder zweiwöchentlicher Vergleich unter ähnlichen Bedingungen."}}]}</script>
+<style>
+    :root{--bg:#f7f4ee;--card:rgba(255,255,255,.86);--ink:#1e293b;--muted:#64748b;--line:rgba(30,41,59,.11);--accent:#13b981;--accent-dark:#0f8d67;--accent2:#2563eb;--danger:#b91c1c;--shadow:0 18px 50px rgba(15,23,42,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(circle at 10% 0%,rgba(19,185,129,.14),transparent 34%),radial-gradient(circle at 90% 10%,rgba(37,99,235,.13),transparent 32%),var(--bg);color:var(--ink);line-height:1.55}a{color:inherit;text-decoration:none}.page{width:min(1120px,92vw);margin:auto;padding:24px 0 54px}.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:20px}.logo{font-weight:950;font-size:25px;letter-spacing:-.04em}.logo span{color:var(--accent)}.nav-pill,.eyebrow{border:1px solid var(--line);background:rgba(255,255,255,.64);border-radius:999px;padding:8px 12px;font-size:13px;font-weight:850;color:var(--muted);display:inline-flex;width:max-content}.breadcrumb{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);margin:10px 0 24px;flex-wrap:wrap}.breadcrumb a{font-weight:800}.hero{display:grid;gap:10px;margin-bottom:22px}.hero h1{font-size:clamp(34px,6vw,62px);line-height:.98;margin:0;letter-spacing:-.055em}.hero p{font-size:18px;color:var(--muted);max-width:790px;margin:0;line-height:1.6}.layout{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.card{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);backdrop-filter:blur(12px)}.card-pad{padding:18px}.section-title{display:flex;justify-content:space-between;gap:12px;align-items:start;margin-bottom:16px}.section-title h2{margin:0;font-size:22px;letter-spacing:-.03em}.section-title small{color:var(--muted);font-weight:800}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field.full{grid-column:1/-1}label{display:block;font-size:13px;font-weight:850;color:var(--muted);margin-bottom:7px}.help{display:block;margin-top:5px;color:var(--muted);font-size:12px}.input-wrap{display:flex;align-items:center;border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden}.input-wrap:focus-within{border-color:rgba(19,185,129,.65);box-shadow:0 0 0 4px rgba(19,185,129,.12)}.input-wrap span{padding:0 12px;color:var(--muted);font-weight:900;white-space:nowrap}input,select{width:100%;border:0;outline:0;padding:14px 12px;font:inherit;font-size:16px;background:transparent;color:var(--ink);font-weight:800}input[aria-invalid="true"],select[aria-invalid="true"]{background:#fef2f2}.btn-row{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}button{border:0;border-radius:999px;padding:13px 18px;font:inherit;font-weight:950;cursor:pointer}.primary{background:var(--accent);color:#fff}.primary:hover{background:var(--accent-dark)}.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid rgba(37,99,235,.45);outline-offset:3px}.error-box{display:none;margin-top:14px;border:1px solid #fecaca;background:#fff1f2;color:var(--danger);border-radius:16px;padding:11px 13px;font-weight:800}.error-box.is-visible{display:block}.ad-slot{margin:14px 0;border:1px dashed rgba(100,116,139,.35);border-radius:22px;min-height:92px;display:grid;place-items:center;color:var(--muted);background:rgba(255,255,255,.45);font-weight:800}.result-card{position:sticky;top:18px;background:linear-gradient(145deg,#111827,#1e293b)!important;color:#f8fafc;border-color:rgba(255,255,255,.12)!important;box-shadow:0 24px 70px rgba(15,23,42,.28)!important}.result-card .section-title h2,.result-card .stat strong{color:#f8fafc}.result-card .section-title small,.result-card .result-sub,.result-card .stat small{color:#cbd5e1}.big-number{font-size:clamp(34px,5vw,54px);font-weight:950;letter-spacing:-.05em;color:#34d399;margin:8px 0;overflow-wrap:anywhere}.result-sub{line-height:1.55;margin:0 0 10px}.interpretation{margin:0 0 16px;padding:13px 14px;border-radius:18px;background:rgba(52,211,153,.10);border:1px solid rgba(52,211,153,.28);color:#d1fae5;font-weight:850;line-height:1.45}.stats{display:grid;gap:10px}.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:12px}.stat small{display:block;font-weight:850;margin-bottom:5px}.stat strong{font-size:18px}.content-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.article{line-height:1.72;color:#334155}.article h2,.article h3{color:var(--ink);letter-spacing:-.03em}.formula,.note{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;margin:12px 0}.formula{font-weight:850;color:var(--accent2);overflow-wrap:anywhere}.note{color:#334155;font-weight:750}.link-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.link-grid a{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;font-weight:850}.table-wrap{overflow-x:auto}.table{width:100%;border-collapse:separate;border-spacing:0 8px}.table td,.table th{background:#fff;padding:10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:left}.table th{font-size:13px;color:var(--muted)}details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;margin:10px 0}summary{font-weight:900;cursor:pointer}.faq-section{margin-top:18px}.category-section{margin-top:18px}.category-nav{display:flex;gap:8px;flex-wrap:wrap}.category-nav a{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 11px;color:#334155;font-size:12px;font-weight:900}.category-nav a[aria-current="page"]{background:var(--ink);color:#fff;border-color:var(--ink)}footer{margin-top:28px;color:var(--muted);font-weight:750;text-align:center}footer a{text-decoration:underline;text-underline-offset:3px}
+    @media(max-width:860px){.layout,.content-grid{grid-template-columns:1fr}.result-card{position:static}.form-grid,.link-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero h1{font-size:42px}.hero p{font-size:16px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body data-slug="workout_fitness_calculator">
+<main class="page">
+  <nav class="nav" aria-label="Hauptnavigation"><a class="logo" href="/de/"><span>Tool</span>box</a><a class="nav-pill" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a></nav>
+  <nav class="breadcrumb" aria-label="Breadcrumb-Navigation"><a href="/de/">Startseite</a><span aria-hidden="true">›</span><a href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a><span aria-hidden="true">›</span><span aria-current="page">Fitness-Index-Rechner fürs Training</span></nav>
+
+  <section class="hero"><div class="eyebrow">#1504 · Rechner für Gesundheit & Fitness</div><h1>Fitness-Index-Rechner fürs Training</h1><p>Dieser Rechner erstellt einen transparenten, nichtmedizinischen Fitness-Index aus vier leicht beobachtbaren Trainingsfaktoren: Ruhepuls, aktive Minuten, Trainingstage und subjektive Erholung. Der Index ist kein klinischer Test und kein Vergleich mit einer Bevölkerungsnorm. Er dient dazu, deine eigene Trainingsroutine über die Zeit konsistent zu beobachten.</p></section>
+
+  <section class="layout">
+    <div>
+      <section class="card card-pad">
+        <div class="section-title"><h2>Rechner</h2><small>Training & Erholung</small></div>
+        <form id="calculatorForm" novalidate>
+          <div class="form-grid"><div class="field"><label for="restHr">Ruhepuls</label><div class="input-wrap"><input id="restHr" type="number" value="62" min="35" max="120" step="1" required><span>bpm</span></div><small class="help">Möglichst morgens unter vergleichbaren Bedingungen.</small></div><div class="field"><label for="weeklyMinutes">Aktive Minuten pro Woche</label><div class="input-wrap"><input id="weeklyMinutes" type="number" value="180" min="0" max="1200" step="5" required><span>Min.</span></div><small class="help">Geplante oder tatsächlich absolvierte Bewegung.</small></div><div class="field"><label for="days">Trainingstage pro Woche</label><div class="input-wrap"><input id="days" type="number" value="4" min="0" max="7" step="1" required><span>Tage</span></div><small class="help">Tage mit gezielter Bewegung.</small></div><div class="field"><label for="recovery">Erholungsempfinden</label><div class="input-wrap"><input id="recovery" type="number" value="7" min="1" max="10" step="1" required><span>/ 10</span></div><small class="help">1 = sehr schlecht, 10 = sehr gut.</small></div></div>
+          <div class="error-box" id="formError" role="alert" aria-live="assertive"></div>
+          <div class="btn-row"><button class="primary" type="submit">Berechnen</button><button class="ghost" type="reset">Zurücksetzen</button></div>
+        </form>
+      </section>
+      <div class="ad-slot" aria-label="Werbung"><!-- Automatische Anzeigen über den globalen AdSense-Loader --></div>
+    </div>
+
+    <aside class="card card-pad result-card" aria-labelledby="resultHeading">
+      <div class="section-title"><h2 id="resultHeading">Ergebnis</h2><small>Live-Schätzung</small></div>
+      <div id="resultLive" aria-live="polite" aria-atomic="true">
+        <div class="big-number" id="mainResult">—</div>
+        <p class="result-sub" id="summary">Gib die Werte ein und starte die Berechnung.</p>
+        <p class="interpretation" id="interpretation">Hier erscheint eine praktische Einordnung des Ergebnisses.</p>
+      </div>
+
+      <div class="stats" id="resultStats"><div class="stat"><small>Aktivitätsanteil</small><strong id="activityScore">—</strong></div><div class="stat"><small>Erholungsanteil</small><strong id="recoveryScore">—</strong></div><div class="stat"><small>Ruhepuls-Anteil</small><strong id="hrScore">—</strong></div></div>
+    </aside>
+  </section>
+
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>So verwendest du diesen Rechner</h2><ol><li>Ruhepuls unter vergleichbaren Bedingungen erfassen.</li><li>Aktive Wochenminuten und Trainingstage eintragen.</li><li>Erholung ehrlich von 1 bis 10 bewerten.</li><li>Gesamtwert und Teilwerte getrennt analysieren.</li></ol></article>
+    <article class="card card-pad article"><h2>Formel</h2><div class="formula">Index = Aktivität (max. 35) + Häufigkeit (max. 20) + Erholung (max. 25) + Ruhepuls-Komponente (max. 20)</div><p>Alle Teilwerte und ihre Gewichtung sind offen angegeben. Der Index ist eine interne Planungsskala, keine medizinische Norm.</p><h3>Was das Ergebnis bedeutet</h3><p>Ein höherer Wert bedeutet nur, dass deine Eingaben innerhalb dieser festgelegten Skala günstiger ausfallen. Entscheidend ist vor allem der Vergleich deiner eigenen Werte über Zeit.</p><p class="note">Der Ruhepuls kann durch Medikamente, Stress, Infekte und viele andere Faktoren beeinflusst werden. Der Index darf nicht zur Diagnose verwendet werden.</p></article>
+  </section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Beispielrechnung</h2><p>Mit 62 bpm Ruhepuls, 180 aktiven Minuten, 4 Trainingstagen und Erholung 7/10 ergibt sich ein Index von rund <strong>67/100</strong>.</p></article>
+    <article class="card card-pad article"><h2>Tipps für bessere Ergebnisse</h2><ul><li>Vergleiche den Index nur mit deinen eigenen früheren Werten.</li><li>Steigere Wochenumfang schrittweise.</li><li>Beobachte Ruhepuls zusammen mit Erholungsempfinden.</li><li>Reduziere Belastung bei Krankheit oder ungewöhnlicher Erschöpfung.</li></ul></article>
+  </section>
+
+  <section class="card card-pad article faq-section"><h2>Häufig gestellte Fragen</h2><details><summary>Ist der Fitness-Index ein medizinisch validierter Fitnesstest?</summary><p>Nein. Er ist eine transparente interne Planungsskala aus vier Eingaben und ausdrücklich keine medizinische oder diagnostische Norm.</p></details><details><summary>Warum fließt der Ruhepuls in den Trainings-Fitnessindex ein?</summary><p>Der Ruhepuls kann bei derselben Person Hinweise auf Belastung und Ausdaueranpassung liefern, wird aber von vielen weiteren Faktoren beeinflusst.</p></details><details><summary>Wie viele aktive Minuten erhöhen den Aktivitätsanteil im Index?</summary><p>Der Aktivitätsanteil steigt linear bis 300 Minuten pro Woche. Darüber wird dieser Teilwert nicht weiter erhöht.</p></details><details><summary>Warum werden höchstens fünf Trainingstage für den Häufigkeitsanteil gewertet?</summary><p>Die Skala belohnt Regelmäßigkeit, ohne tägliches Training automatisch als besser einzustufen. Zusätzliche Tage können je nach Trainingsziel sinnvoll sein, erhöhen diesen Teilwert aber nicht.</p></details><details><summary>Wie oft sollte ich den Fitness-Index neu berechnen?</summary><p>Für Trends reicht meist ein wöchentlicher oder zweiwöchentlicher Vergleich unter ähnlichen Bedingungen.</p></details></section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Ähnliche Rechner</h2><div class="link-grid"><a href="/de/calculator/workout_heart_rate_estimator/">Herzfrequenz-Rechner fürs Training</a><a href="/de/calculator/workout_volume_calculator/">Trainingsvolumen-Rechner</a><a href="/de/calculator/workout_sleep_calculator/">Schlafbedarf-Rechner fürs Training</a><a href="/de/calculator/workout_hydration_calculator/">Flüssigkeitsbedarf-Rechner fürs Training</a></div></article>
+    <article class="card card-pad"><h2>Index-Gewichtung</h2><div class="table-wrap"><table class="table"><thead><tr><th>Baustein</th><th>Definition</th></tr></thead><tbody><tr><td>Aktivität</td><td>0–35 Punkte</td></tr><tr><td>Häufigkeit</td><td>0–20 Punkte</td></tr><tr><td>Erholung</td><td>0–25 Punkte</td></tr><tr><td>Ruhepuls</td><td>0–20 Punkte</td></tr></tbody></table></div></article>
+  </section>
+
+  <section class="card card-pad category-section">
+    <div class="section-title"><h2>Rechner-Kategorien entdecken</h2><small>22 Kategorien</small></div>
+    <nav class="category-nav" aria-label="Rechner-Kategorien">
+      <a href="/de/calculator/categories/ai-data-technology/">KI & Technologie</a><a href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft & Haustiere</a><a href="/de/calculator/categories/business-operations/">Unternehmen</a><a href="/de/calculator/categories/sales-marketing-audience/">Creator & Social Media</a><a href="/de/calculator/categories/online-selling-retail/">E-Commerce</a><a href="/de/calculator/categories/learning-grades/">Bildung</a><a href="/de/calculator/categories/energy-sustainability/">Energie & Umwelt</a><a href="/de/calculator/categories/money-investing/">Finanzen</a><a href="/de/calculator/categories/food-cooking-hospitality/">Gastronomie & Hotellerie</a><a href="/de/calculator/categories/health-body-fitness/">Gesundheit & Fitness</a><a href="/de/calculator/categories/legal-safety-compliance/">Recht & Compliance</a><a href="/de/calculator/categories/home-everyday-life/">Lifestyle & Haushalt</a><a href="/de/calculator/categories/shipping-supply-chain/">Logistik & Fertigung</a><a href="/de/calculator/categories/sales-marketing-audience/">Marketing</a><a href="/de/calculator/categories/time-productivity/">Produktivität</a><a href="/de/calculator/categories/property-construction/">Immobilien & Bau</a><a href="/de/calculator/categories/jobs-pay-workforce/">Gehalt & Personalwesen</a><a href="/de/calculator/categories/science-math-engineering/">Wissenschaft & Ingenieurwesen</a><a href="/de/calculator/categories/travel-events-recreation/">Sport & Gaming</a><a href="/de/calculator/categories/startups-digital-business/">Startups & SaaS</a><a href="/de/calculator/categories/taxes-insurance-benefits/">Steuern & Versicherungen</a><a href="/de/calculator/categories/travel-events-recreation/">Reisen & Veranstaltungen</a>
+    </nav>
+  </section>
+
+  <footer>© Toolbox · <a href="/about/">Über uns</a> · <a href="/contact/">Kontakt</a> · <a href="/privacy-policy/">Datenschutz</a> · <a href="/terms-of-use/">Nutzungsbedingungen</a> · <a href="/de/sitemap.xml">Sitemap</a></footer>
+</main>
+<noscript><p class="page">Dieser Rechner benötigt JavaScript, um Berechnungen durchzuführen.</p></noscript>
+<script>
+(() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const finite = value => value !== '' && value !== null && value !== undefined && Number.isFinite(Number(value));
+  const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
+  const formatNumber = (value, digits = 2) => Number(value).toLocaleString('de-DE', { maximumFractionDigits: digits });
+  const formatMoney = (value, currency = 'USD', digits = 2) => new Intl.NumberFormat('de-DE', { style: 'currency', currency, maximumFractionDigits: digits }).format(value);
+  const formatPercent = (value, digits = 2) => `${Number(value).toLocaleString('de-DE', { minimumFractionDigits: digits, maximumFractionDigits: digits })} %`;
+  const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
+  const showError = message => { const box = byId('formError'); box.textContent = message; box.classList.add('is-visible'); };
+  const clearError = () => { const box = byId('formError'); box.textContent = ''; box.classList.remove('is-visible'); document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute('aria-invalid', 'false')); };
+  const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute('aria-invalid', 'true'); showError(message); if (node) node.focus(); return false; };
+
+  function calculate(){
+    for(const id of ['restHr','weeklyMinutes','days','recovery']) if(!finite(byId(id).value)) return invalidate(id,'Bitte gib gültige Zahlen ein.');
+    const hr=Number(byId('restHr').value), min=Number(byId('weeklyMinutes').value), days=Number(byId('days').value), rec=Number(byId('recovery').value);
+    if(hr<35||hr>120) return invalidate('restHr','Der Ruhepuls muss zwischen 35 und 120 bpm liegen.');
+    if(days<0||days>7) return invalidate('days','Trainingstage müssen zwischen 0 und 7 liegen.');
+    if(rec<1||rec>10) return invalidate('recovery','Erholung muss zwischen 1 und 10 liegen.');
+    const activity=clamp(min/300*35,0,35), frequency=clamp(days/5*20,0,20), recovery=rec/10*25, hrs=clamp((100-hr)/60*20,0,20);
+    const total=clamp(activity+frequency+recovery+hrs,0,100);
+    setText('mainResult',`${formatNumber(total,0)} / 100`);
+    setText('summary',`Aktivität ${formatNumber(activity,0)}/35, Häufigkeit ${formatNumber(frequency,0)}/20, Erholung ${formatNumber(recovery,0)}/25 und Ruhepuls ${formatNumber(hrs,0)}/20.`);
+    setText('interpretation',total>=75?'Deine aktuellen Eingaben ergeben einen hohen internen Index. Beobachte vor allem, ob dieser Wert über Wochen stabil bleibt.':total>=50?'Der Index liegt im mittleren Bereich. Prüfe, welcher Teilwert mit realistischem Aufwand verbessert werden kann.':'Der Index ist niedrig. Beginne mit regelmäßiger Bewegung und ausreichender Erholung statt mit maximaler Intensität.');
+    setText('activityScore',`${formatNumber(activity+frequency,0)} / 55`); setText('recoveryScore',`${formatNumber(recovery,0)} / 25`); setText('hrScore',`${formatNumber(hrs,0)} / 20`);
+  }
+
+  const form = byId('calculatorForm');
+  form.addEventListener('submit', event => { event.preventDefault(); clearError(); calculate(); });
+  form.addEventListener('reset', () => { clearError(); window.setTimeout(calculate, 0); });
+  form.addEventListener('input', event => { if (event.target.matches('input,select')) event.target.setAttribute('aria-invalid', 'false'); });
+  clearError();
+  calculate();
+})();
+</script>
+</body>
+</html>

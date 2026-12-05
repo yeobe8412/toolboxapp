@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ransomware-Wiederherstellungszeit-Rechner | Toolbox</title>
+  <meta name="description" content="Schätze die technische Wiederherstellungsdauer nach einem Ransomware-Vorfall. Der Rechner kombiniert betroffene Systeme, parallele Wiederherstellungskapazi.">
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/ransomware_recovery_time_estimator/">
+  <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/ransomware_recovery_time_estimator/">
+  <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/ransomware_recovery_time_estimator/">
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/ransomware_recovery_time_estimator/">
+  <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/ransomware_recovery_time_estimator/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:site_name" content="Toolbox">
+  <meta property="og:title" content="Ransomware-Wiederherstellungszeit-Rechner | Toolbox">
+  <meta property="og:description" content="Schätze die technische Wiederherstellungsdauer nach einem Ransomware-Vorfall. Der Rechner kombiniert betroffene Systeme, parallele Wiederherstellungskapazi.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/ransomware_recovery_time_estimator/">
+  <meta property="og:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ransomware-Wiederherstellungszeit-Rechner | Toolbox">
+  <meta name="twitter:description" content="Schätze die technische Wiederherstellungsdauer nach einem Ransomware-Vorfall. Der Rechner kombiniert betroffene Systeme, parallele Wiederherstellungskapazi.">
+  <meta name="twitter:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <!-- FIXED ADSENSE LOADER: KEEP EXACTLY ONCE PER PAGE -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3030226322885854" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"KI, Daten & Technologie","item":"https://www.toolboxapp.cc/de/calculator/categories/ai-data-technology/"},{"@type":"ListItem","position":3,"name":"Ransomware-Wiederherstellungszeit-Rechner","item":"https://www.toolboxapp.cc/de/calculator/ransomware_recovery_time_estimator/"}]},{"@type":"WebApplication","name":"Ransomware-Wiederherstellungszeit-Rechner","applicationCategory":"SecurityApplication","operatingSystem":"Web","inLanguage":"de","url":"https://www.toolboxapp.cc/de/calculator/ransomware_recovery_time_estimator/","description":"Schätze die technische Wiederherstellungsdauer nach einem Ransomware-Vorfall. Der Rechner kombiniert betroffene Systeme, parallele Wiederherstellungskapazi."}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie schätze ich die Ransomware-Wiederherstellungszeit für viele Systeme?","acceptedAnswer":{"@type":"Answer","text":"Multipliziere die Systeme mit der durchschnittlichen Restore-Zeit und dem Prüfaufschlag und teile den Aufwand durch die parallel verfügbare Recovery-Kapazität."}},{"@type":"Question","name":"Warum kann eine höhere Teamzahl die Recovery-Zeit nicht unbegrenzt verkürzen?","acceptedAnswer":{"@type":"Answer","text":"Gemeinsame Abhängigkeiten wie Storage, Netzwerk, Identität oder Freigaben können die Parallelisierung begrenzen."}},{"@type":"Question","name":"Soll ich Sicherheitsprüfungen in die Ransomware-Recovery-Zeit einrechnen?","acceptedAnswer":{"@type":"Answer","text":"Ja. Scans, Integritätsprüfung und Freigabe sollten als zusätzlicher Zeitaufschlag berücksichtigt werden."}},{"@type":"Question","name":"Wie nutze ich den Rechner für einen Disaster-Recovery-Test?","acceptedAnswer":{"@type":"Answer","text":"Setze die im Test gemessene Restore-Zeit je System, die tatsächlich parallele Kapazität und die verfügbaren Einsatzstunden ein."}},{"@type":"Question","name":"Was ist der Unterschied zwischen technischem Restore und vollständiger Geschäftsaufnahme?","acceptedAnswer":{"@type":"Answer","text":"Ein technischer Restore stellt Systeme wieder her; die Geschäftsaufnahme kann zusätzliche Prüfungen, Datenabgleiche, Freigaben und Prozessstarts erfordern."}}]}</script>
+<style>
+    :root{--bg:#f7f4ee;--card:rgba(255,255,255,.86);--ink:#1e293b;--muted:#64748b;--line:rgba(30,41,59,.11);--accent:#13b981;--accent-dark:#0f8d67;--accent2:#2563eb;--danger:#b91c1c;--shadow:0 18px 50px rgba(15,23,42,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(circle at 10% 0%,rgba(19,185,129,.14),transparent 34%),radial-gradient(circle at 90% 10%,rgba(37,99,235,.13),transparent 32%),var(--bg);color:var(--ink);line-height:1.55}a{color:inherit;text-decoration:none}.page{width:min(1120px,92vw);margin:auto;padding:24px 0 54px}.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:20px}.logo{font-weight:950;font-size:25px;letter-spacing:-.04em}.logo span{color:var(--accent)}.nav-pill,.eyebrow{border:1px solid var(--line);background:rgba(255,255,255,.64);border-radius:999px;padding:8px 12px;font-size:13px;font-weight:850;color:var(--muted);display:inline-flex;width:max-content}.breadcrumb{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);margin:10px 0 24px;flex-wrap:wrap}.breadcrumb a{font-weight:800}.hero{display:grid;gap:10px;margin-bottom:22px}.hero h1{font-size:clamp(34px,6vw,62px);line-height:.98;margin:0;letter-spacing:-.055em}.hero p{font-size:18px;color:var(--muted);max-width:790px;margin:0;line-height:1.6}.layout{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.card{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);backdrop-filter:blur(12px)}.card-pad{padding:18px}.section-title{display:flex;justify-content:space-between;gap:12px;align-items:start;margin-bottom:16px}.section-title h2{margin:0;font-size:22px;letter-spacing:-.03em}.section-title small{color:var(--muted);font-weight:800}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field.full{grid-column:1/-1}label{display:block;font-size:13px;font-weight:850;color:var(--muted);margin-bottom:7px}.help{display:block;margin-top:5px;color:var(--muted);font-size:12px}.input-wrap{display:flex;align-items:center;border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden}.input-wrap:focus-within{border-color:rgba(19,185,129,.65);box-shadow:0 0 0 4px rgba(19,185,129,.12)}.input-wrap span{padding:0 12px;color:var(--muted);font-weight:900;white-space:nowrap}input,select{width:100%;border:0;outline:0;padding:14px 12px;font:inherit;font-size:16px;background:transparent;color:var(--ink);font-weight:800}input[aria-invalid="true"],select[aria-invalid="true"]{background:#fef2f2}.btn-row{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}button{border:0;border-radius:999px;padding:13px 18px;font:inherit;font-weight:950;cursor:pointer}.primary{background:var(--accent);color:#fff}.primary:hover{background:var(--accent-dark)}.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid rgba(37,99,235,.45);outline-offset:3px}.error-box{display:none;margin-top:14px;border:1px solid #fecaca;background:#fff1f2;color:var(--danger);border-radius:16px;padding:11px 13px;font-weight:800}.error-box.is-visible{display:block}.ad-slot{margin:14px 0;border:1px dashed rgba(100,116,139,.35);border-radius:22px;min-height:92px;display:grid;place-items:center;color:var(--muted);background:rgba(255,255,255,.45);font-weight:800}.result-card{position:sticky;top:18px;background:linear-gradient(145deg,#111827,#1e293b)!important;color:#f8fafc;border-color:rgba(255,255,255,.12)!important;box-shadow:0 24px 70px rgba(15,23,42,.28)!important}.result-card .section-title h2,.result-card .stat strong{color:#f8fafc}.result-card .section-title small,.result-card .result-sub,.result-card .stat small{color:#cbd5e1}.big-number{font-size:clamp(34px,5vw,54px);font-weight:950;letter-spacing:-.05em;color:#34d399;margin:8px 0;overflow-wrap:anywhere}.result-sub{line-height:1.55;margin:0 0 10px}.interpretation{margin:0 0 16px;padding:13px 14px;border-radius:18px;background:rgba(52,211,153,.10);border:1px solid rgba(52,211,153,.28);color:#d1fae5;font-weight:850;line-height:1.45}.stats{display:grid;gap:10px}.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:12px}.stat small{display:block;font-weight:850;margin-bottom:5px}.stat strong{font-size:18px}.content-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.article{line-height:1.72;color:#334155}.article h2,.article h3{color:var(--ink);letter-spacing:-.03em}.formula,.note{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;margin:12px 0}.formula{font-weight:850;color:var(--accent2);overflow-wrap:anywhere}.note{color:#334155;font-weight:750}.link-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.link-grid a{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;font-weight:850}.table-wrap{overflow-x:auto}.table{width:100%;border-collapse:separate;border-spacing:0 8px}.table td,.table th{background:#fff;padding:10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:left}.table th{font-size:13px;color:var(--muted)}details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;margin:10px 0}summary{font-weight:900;cursor:pointer}.faq-section{margin-top:18px}.category-section{margin-top:18px}.category-nav{display:flex;gap:8px;flex-wrap:wrap}.category-nav a{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 11px;color:#334155;font-size:12px;font-weight:900}.category-nav a[aria-current="page"]{background:var(--ink);color:#fff;border-color:var(--ink)}footer{margin-top:28px;color:var(--muted);font-weight:750;text-align:center}footer a{text-decoration:underline;text-underline-offset:3px}
+    @media(max-width:860px){.layout,.content-grid{grid-template-columns:1fr}.result-card{position:static}.form-grid,.link-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero h1{font-size:42px}.hero p{font-size:16px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body data-slug="ransomware_recovery_time_calculator">
+<main class="page">
+  <nav class="nav" aria-label="Hauptnavigation"><a class="logo" href="/de/"><span>Tool</span>box</a><a class="nav-pill" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a></nav>
+  <nav class="breadcrumb" aria-label="Breadcrumb-Navigation"><a href="/de/">Startseite</a><span aria-hidden="true">›</span><a href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a><span aria-hidden="true">›</span><span aria-current="page">Ransomware-Wiederherstellungszeit-Rechner</span></nav>
+
+  <section class="hero"><div class="eyebrow">#1632 · Rechner für KI & Technologie</div><h1>Ransomware-Wiederherstellungszeit-Rechner</h1><p>Schätze die technische Wiederherstellungsdauer nach einem Ransomware-Vorfall. Der Rechner kombiniert betroffene Systeme, parallele Wiederherstellungskapazität, durchschnittliche Restore-Zeit, Prüfaufwand und verfügbare Arbeitsstunden zu einer transparenten Planungsgröße für Recovery- und Notfallteams.</p></section>
+
+  <section class="layout">
+    <div>
+      <section class="card card-pad">
+        <div class="section-title"><h2>Rechner</h2><small>Systeme und Wiederherstellung</small></div>
+        <form id="calculatorForm" novalidate>
+          <div class="form-grid"><div class="field"><label for="systems">Betroffene Systeme</label><div class="input-wrap"><input id="systems" name="systems" type="number" value="40" min="1" max="100000" step="1" required><span>Systeme</span></div><small class="help">Anzahl der Systeme oder Workloads, die wiederhergestellt werden müssen.</small></div><div class="field"><label for="teams">Parallele Recovery-Spuren</label><div class="input-wrap"><input id="teams" name="teams" type="number" value="4" min="1" max="1000" step="1" required><span>Teams</span></div><small class="help">Wie viele Systeme gleichzeitig bearbeitet werden können.</small></div><div class="field"><label for="restoreHours">Restore-Zeit je System</label><div class="input-wrap"><input id="restoreHours" name="restoreHours" type="number" value="3" min="0.1" max="1000" step="0.1" required><span>Std.</span></div><small class="help">Durchschnittliche aktive Zeit für Wiederherstellung pro System.</small></div><div class="field"><label for="verification">Prüf- und Sicherheitsaufschlag</label><div class="input-wrap"><input id="verification" name="verification" type="number" value="30" min="0" max="500" step="1" required><span>%</span></div><small class="help">Zusätzliche Zeit für Scans, Integritätsprüfung und Freigabe.</small></div><div class="field"><label for="hoursPerDay">Verfügbare Recovery-Stunden pro Tag</label><div class="input-wrap"><input id="hoursPerDay" name="hoursPerDay" type="number" value="16" min="1" max="24" step="1" required><span>Std.</span></div><small class="help">Effektive tägliche Einsatzzeit des Recovery-Teams.</small></div></div>
+          <div class="error-box" id="formError" role="alert" aria-live="assertive"></div>
+          <div class="btn-row"><button class="primary" type="submit">Berechnen</button><button class="ghost" type="reset">Zurücksetzen</button></div>
+        </form>
+      </section>
+      <div class="ad-slot" aria-label="Werbung"><!-- Auto Ads werden über den einmaligen Loader im Kopfbereich gesteuert. --></div>
+    </div>
+
+    <aside class="card card-pad result-card" aria-labelledby="resultHeading">
+      <div class="section-title"><h2 id="resultHeading">Ergebnis</h2><small>Live-Schätzung</small></div>
+      <div id="resultLive" aria-live="polite" aria-atomic="true">
+        <div class="big-number" id="mainResult">—</div>
+        <p class="result-sub" id="summary">Gib die Werte ein und starte die Berechnung.</p>
+        <p class="interpretation" id="interpretation">Hier erscheint eine praktische Einordnung des Ergebnisses.</p>
+      </div>
+
+      <div class="stats" id="resultStats"><div class="stat"><small>Gesamter Recovery-Aufwand</small><strong id="totalHours">—</strong></div><div class="stat"><small>Geschätzte Kalendertage</small><strong id="calendarDays">—</strong></div><div class="stat"><small>Wiederherstellungskapazität pro Tag</small><strong id="systemsPerDay">—</strong></div></div>
+    </aside>
+  </section>
+
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>So verwendest du diesen Rechner</h2><ol><li>Trage deine aktuellen oder geplanten Werte in die Eingabefelder ein.</li><li>Nutze Werte aus demselben Zeitraum und derselben Bezugsgröße.</li><li>Klicke auf „Berechnen“, um Haupt- und Zusatzkennzahlen zu sehen.</li><li>Ändere einzelne Annahmen, um alternative Szenarien zu vergleichen.</li></ol></article>
+    <article class="card card-pad article"><h2>Formel</h2><div class="formula">Gesamtaufwand = Systeme × Restore-Zeit × (1 + Prüfaufschlag). Verstrichene Stunden = Gesamtaufwand ÷ parallele Recovery-Spuren. Tage = verstrichene Stunden ÷ verfügbare Stunden pro Tag.</div><h3>Was das Ergebnis bedeutet</h3><p>Das Ergebnis zeigt eine Kapazitätsschätzung für die technische Wiederherstellung. Es bildet keine forensischen, rechtlichen oder organisatorischen Freigaben ab, sofern diese nicht im Prüfaufschlag enthalten sind.</p><p class="note">Nutze konservative Restore-Zeiten aus Wiederanlaufproben. Ein unbekannter Verschlüsselungsumfang oder kompromittierte Backups können die reale Dauer erheblich verlängern.</p></article>
+  </section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Beispielrechnung</h2><p>Bei 40 Systemen, vier parallelen Recovery-Spuren, 3 Stunden je System, 30 % Prüfaufschlag und 16 Einsatzstunden pro Tag ergeben sich 156 Arbeitsstunden, 39 verstrichene Stunden und rund 2,44 Recovery-Tage.</p></article>
+    <article class="card card-pad article"><h2>Tipps für bessere Ergebnisse</h2><ul><li>Verwende Messwerte aus Restore-Tests statt theoretischer Backup-Geschwindigkeiten.</li><li>Plane zusätzliche Zeit für Malware-Scans und Integritätsprüfungen ein.</li><li>Trenne kritische Systeme von weniger wichtigen Workloads und priorisiere die Recovery-Reihenfolge.</li><li>Teste, wie sich zusätzliche parallele Recovery-Spuren auf die Dauer auswirken.</li><li>Berücksichtige Engpässe bei Storage, Netzwerk und Identitätsdiensten.</li></ul></article>
+  </section>
+
+  <section class="card card-pad article faq-section"><h2>Häufig gestellte Fragen</h2><details><summary>Wie schätze ich die Ransomware-Wiederherstellungszeit für viele Systeme?</summary><p>Multipliziere die Systeme mit der durchschnittlichen Restore-Zeit und dem Prüfaufschlag und teile den Aufwand durch die parallel verfügbare Recovery-Kapazität.</p></details><details><summary>Warum kann eine höhere Teamzahl die Recovery-Zeit nicht unbegrenzt verkürzen?</summary><p>Gemeinsame Abhängigkeiten wie Storage, Netzwerk, Identität oder Freigaben können die Parallelisierung begrenzen.</p></details><details><summary>Soll ich Sicherheitsprüfungen in die Ransomware-Recovery-Zeit einrechnen?</summary><p>Ja. Scans, Integritätsprüfung und Freigabe sollten als zusätzlicher Zeitaufschlag berücksichtigt werden.</p></details><details><summary>Wie nutze ich den Rechner für einen Disaster-Recovery-Test?</summary><p>Setze die im Test gemessene Restore-Zeit je System, die tatsächlich parallele Kapazität und die verfügbaren Einsatzstunden ein.</p></details><details><summary>Was ist der Unterschied zwischen technischem Restore und vollständiger Geschäftsaufnahme?</summary><p>Ein technischer Restore stellt Systeme wieder her; die Geschäftsaufnahme kann zusätzliche Prüfungen, Datenabgleiche, Freigaben und Prozessstarts erfordern.</p></details></section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Ähnliche Rechner</h2><div class="link-grid"><a href="/de/calculator/phishing_expected_loss_estimator/">Phishing-Erwarteter-Verlust-Rechner</a><a href="/de/calculator/phishing_downtime_cost_estimator/">Phishing-Ausfallkosten-Rechner</a><a href="/de/calculator/categories/ai-data-technology/">Weitere Rechner: KI &amp; Technologie</a></div></article>
+    <article class="card card-pad"><h2>Ergebniskennzahlen</h2><div class="table-wrap"><table class="table"><thead><tr><th>Kennzahl</th><th>Bedeutung</th></tr></thead><tbody><tr><td>Gesamter Recovery-Aufwand</td><td>Wird aus deinen Eingaben live berechnet.</td></tr><tr><td>Geschätzte Kalendertage</td><td>Wird aus deinen Eingaben live berechnet.</td></tr><tr><td>Wiederherstellungskapazität pro Tag</td><td>Wird aus deinen Eingaben live berechnet.</td></tr></tbody></table></div></article>
+  </section>
+
+  <section class="card card-pad category-section">
+    <div class="section-title"><h2>Rechner-Kategorien entdecken</h2><small>22 Kategorien</small></div>
+    <nav class="category-nav" aria-label="Rechner-Kategorien">
+      <a href="/de/calculator/categories/ai-data-technology/">KI & Technologie</a><a href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft & Haustiere</a><a href="/de/calculator/categories/business-operations/">Unternehmen</a><a href="/de/calculator/categories/sales-marketing-audience/">Creator & Social Media</a><a href="/de/calculator/categories/online-selling-retail/">E-Commerce</a><a href="/de/calculator/categories/learning-grades/">Bildung</a><a href="/de/calculator/categories/energy-sustainability/">Energie & Umwelt</a><a href="/de/calculator/categories/money-investing/">Finanzen</a><a href="/de/calculator/categories/food-cooking-hospitality/">Gastronomie & Hotellerie</a><a href="/de/calculator/categories/health-body-fitness/">Gesundheit & Fitness</a><a href="/de/calculator/categories/legal-safety-compliance/">Recht & Compliance</a><a href="/de/calculator/categories/home-everyday-life/">Lifestyle & Haushalt</a><a href="/de/calculator/categories/shipping-supply-chain/">Logistik & Fertigung</a><a href="/de/calculator/categories/sales-marketing-audience/">Marketing</a><a href="/de/calculator/categories/time-productivity/">Produktivität</a><a href="/de/calculator/categories/property-construction/">Immobilien & Bau</a><a href="/de/calculator/categories/jobs-pay-workforce/">Gehalt & Personalwesen</a><a href="/de/calculator/categories/science-math-engineering/">Wissenschaft & Ingenieurwesen</a><a href="/de/calculator/categories/travel-events-recreation/">Sport & Gaming</a><a href="/de/calculator/categories/startups-digital-business/">Startups & SaaS</a><a href="/de/calculator/categories/taxes-insurance-benefits/">Steuern & Versicherungen</a><a href="/de/calculator/categories/travel-events-recreation/">Reisen & Veranstaltungen</a>
+    </nav>
+  </section>
+
+  <footer>© Toolbox · <a href="/about/">Über uns</a> · <a href="/contact/">Kontakt</a> · <a href="/privacy-policy/">Datenschutz</a> · <a href="/terms-of-use/">Nutzungsbedingungen</a> · <a href="/de/sitemap.xml">Sitemap</a></footer>
+</main>
+<noscript><p class="page">Dieser Rechner benötigt JavaScript, um Berechnungen durchzuführen.</p></noscript>
+<script>
+(() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const finite = value => value !== '' && value !== null && value !== undefined && Number.isFinite(Number(value));
+  const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
+  const formatNumber = (value, digits = 2) => Number(value).toLocaleString('de-DE', { maximumFractionDigits: digits });
+  const formatMoney = (value, currency = 'USD', digits = 2) => new Intl.NumberFormat('de-DE', { style: 'currency', currency, maximumFractionDigits: digits }).format(value);
+  const formatPercent = (value, digits = 2) => `${Number(value).toLocaleString('de-DE', { minimumFractionDigits: digits, maximumFractionDigits: digits })} %`;
+  const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
+  const showError = message => { const box = byId('formError'); box.textContent = message; box.classList.add('is-visible'); };
+  const clearError = () => { const box = byId('formError'); box.textContent = ''; box.classList.remove('is-visible'); document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute('aria-invalid', 'false')); };
+  const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute('aria-invalid', 'true'); showError(message); if (node) node.focus(); return false; };
+
+  function calculate(){
+  const systems=Number(byId('systems').value), teams=Number(byId('teams').value), restoreHours=Number(byId('restoreHours').value), verification=Number(byId('verification').value), hoursPerDay=Number(byId('hoursPerDay').value);
+  if(!finite(systems)||systems<1) return invalidate('systems','Bitte gib mindestens ein betroffenes System ein.');
+  if(!finite(teams)||teams<1) return invalidate('teams','Bitte gib mindestens eine parallele Recovery-Spur ein.');
+  if(!finite(restoreHours)||restoreHours<=0) return invalidate('restoreHours','Die Restore-Zeit muss größer als 0 sein.');
+  if(!finite(verification)||verification<0) return invalidate('verification','Der Prüfaufschlag darf nicht negativ sein.');
+  if(!finite(hoursPerDay)||hoursPerDay<=0||hoursPerDay>24) return invalidate('hoursPerDay','Die täglichen Recovery-Stunden müssen zwischen 1 und 24 liegen.');
+  const total=systems*restoreHours*(1+verification/100); const elapsed=total/teams; const days=elapsed/hoursPerDay; const capacity=systems/(days||1);
+  setText('mainResult',`${formatNumber(days,2)} Tage`); setText('summary',`${formatNumber(total,1)} Arbeitsstunden bei ${formatNumber(teams,0)} parallelen Recovery-Spuren.`);
+  setText('interpretation',days<=1?'Die technische Wiederherstellung liegt im Modell innerhalb eines Tages. Prüfe dennoch Abhängigkeiten und Freigaben.':days<=3?'Die Wiederherstellung ist mehrtägig; priorisiere kritische Dienste und validiere die Parallelisierung.':'Die Schätzung zeigt einen langen Recovery-Pfad. Zusätzliche Kapazität oder schnellere Restore-Verfahren können besonders wirksam sein.');
+  setText('totalHours',`${formatNumber(total,1)} Std.`); setText('calendarDays',`${formatNumber(days,2)} Tage`); setText('systemsPerDay',`${formatNumber(capacity,1)} Systeme/Tag`);
+  }
+
+  const form = byId('calculatorForm');
+  form.addEventListener('submit', event => { event.preventDefault(); clearError(); calculate(); });
+  form.addEventListener('reset', () => { clearError(); window.setTimeout(calculate, 0); });
+  form.addEventListener('input', event => { if (event.target.matches('input,select')) event.target.setAttribute('aria-invalid', 'false'); });
+  clearError();
+  calculate();
+})();
+</script>
+</body>
+</html>

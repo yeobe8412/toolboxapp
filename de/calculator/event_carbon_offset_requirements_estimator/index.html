@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CO₂-Kompensationsrechner für Veranstaltungen | Toolbox</title>
+  <meta name="description" content="Der Event-Kompensationsrechner zeigt, welcher Teil eines Veranstaltungs-Fußabdrucks nach direkten Minderungsmaßnahmen noch als Restemission übrig bleibt un.">
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/event_carbon_offset_requirements_estimator/">
+  <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/event_carbon_offset_requirements_estimator/">
+  <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/event_carbon_offset_requirements_estimator/">
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/event_carbon_offset_requirements_estimator/">
+  <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/event_carbon_offset_requirements_estimator/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:site_name" content="Toolbox">
+  <meta property="og:title" content="CO₂-Kompensationsrechner für Veranstaltungen | Toolbox">
+  <meta property="og:description" content="Der Event-Kompensationsrechner zeigt, welcher Teil eines Veranstaltungs-Fußabdrucks nach direkten Minderungsmaßnahmen noch als Restemission übrig bleibt un.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/event_carbon_offset_requirements_estimator/">
+  <meta property="og:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CO₂-Kompensationsrechner für Veranstaltungen | Toolbox">
+  <meta name="twitter:description" content="Der Event-Kompensationsrechner zeigt, welcher Teil eines Veranstaltungs-Fußabdrucks nach direkten Minderungsmaßnahmen noch als Restemission übrig bleibt un.">
+  <meta name="twitter:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <!-- FIXED ADSENSE LOADER: KEEP EXACTLY ONCE PER PAGE -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3030226322885854" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Energie & Nachhaltigkeit","item":"https://www.toolboxapp.cc/de/calculator/categories/energy-sustainability/"},{"@type":"ListItem","position":3,"name":"CO₂-Kompensationsrechner für Veranstaltungen","item":"https://www.toolboxapp.cc/de/calculator/event_carbon_offset_requirements_estimator/"}]},{"@type":"WebApplication","name":"CO₂-Kompensationsrechner für Veranstaltungen","url":"https://www.toolboxapp.cc/de/calculator/event_carbon_offset_requirements_estimator/","applicationCategory":"CalculatorApplication","operatingSystem":"Web","inLanguage":"de","description":"Der Event-Kompensationsrechner zeigt, welcher Teil eines Veranstaltungs-Fußabdrucks nach direkten Minderungsmaßnahmen noch als Restemission übrig bleibt un."}]}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Kann ich 50 % der Restemissionen kompensieren?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Setze den Kompensationsanteil auf 50 %, dann wird nur die Hälfte der verbleibenden Emissionen als Bedarf ausgegeben."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was ist der Unterschied zwischen direkter Reduktion und Kompensation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Direkte Reduktion senkt die Emissionen der Veranstaltung selbst; Kompensation adressiert den verbleibenden Rest über externe Klimaschutzmaßnahmen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was passiert bei einem Fußabdruck von 0 t CO₂e?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Alle ausgegebenen Mengen, einschließlich Kompensationsbedarf, sind 0 t CO₂e."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Berücksichtigt der Rechner Zertifikatspreise?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Er berechnet nur Mengen. Für eine Kostenschätzung kann der separate CO₂-Kostenrechner verwendet werden."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ist vollständige Kompensation gleichbedeutend mit emissionsfreier Veranstaltung?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Die Veranstaltung verursacht weiterhin Restemissionen; diese werden rechnerisch durch Kompensationsmaßnahmen abgedeckt."
+      }
+    }
+  ]
+}</script>
+<style>
+    :root{--bg:#f7f4ee;--card:rgba(255,255,255,.86);--ink:#1e293b;--muted:#64748b;--line:rgba(30,41,59,.11);--accent:#13b981;--accent-dark:#0f8d67;--accent2:#2563eb;--danger:#b91c1c;--shadow:0 18px 50px rgba(15,23,42,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(circle at 10% 0%,rgba(19,185,129,.14),transparent 34%),radial-gradient(circle at 90% 10%,rgba(37,99,235,.13),transparent 32%),var(--bg);color:var(--ink);line-height:1.55}a{color:inherit;text-decoration:none}.page{width:min(1120px,92vw);margin:auto;padding:24px 0 54px}.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:20px}.logo{font-weight:950;font-size:25px;letter-spacing:-.04em}.logo span{color:var(--accent)}.nav-pill,.eyebrow{border:1px solid var(--line);background:rgba(255,255,255,.64);border-radius:999px;padding:8px 12px;font-size:13px;font-weight:850;color:var(--muted);display:inline-flex;width:max-content}.breadcrumb{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);margin:10px 0 24px;flex-wrap:wrap}.breadcrumb a{font-weight:800}.hero{display:grid;gap:10px;margin-bottom:22px}.hero h1{font-size:clamp(34px,6vw,62px);line-height:.98;margin:0;letter-spacing:-.055em}.hero p{font-size:18px;color:var(--muted);max-width:790px;margin:0;line-height:1.6}.layout{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.card{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);backdrop-filter:blur(12px)}.card-pad{padding:18px}.section-title{display:flex;justify-content:space-between;gap:12px;align-items:start;margin-bottom:16px}.section-title h2{margin:0;font-size:22px;letter-spacing:-.03em}.section-title small{color:var(--muted);font-weight:800}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field.full{grid-column:1/-1}label{display:block;font-size:13px;font-weight:850;color:var(--muted);margin-bottom:7px}.help{display:block;margin-top:5px;color:var(--muted);font-size:12px}.input-wrap{display:flex;align-items:center;border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden}.input-wrap:focus-within{border-color:rgba(19,185,129,.65);box-shadow:0 0 0 4px rgba(19,185,129,.12)}.input-wrap span{padding:0 12px;color:var(--muted);font-weight:900;white-space:nowrap}input,select{width:100%;border:0;outline:0;padding:14px 12px;font:inherit;font-size:16px;background:transparent;color:var(--ink);font-weight:800}input[aria-invalid="true"],select[aria-invalid="true"]{background:#fef2f2}.btn-row{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}button{border:0;border-radius:999px;padding:13px 18px;font:inherit;font-weight:950;cursor:pointer}.primary{background:var(--accent);color:#fff}.primary:hover{background:var(--accent-dark)}.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid rgba(37,99,235,.45);outline-offset:3px}.error-box{display:none;margin-top:14px;border:1px solid #fecaca;background:#fff1f2;color:var(--danger);border-radius:16px;padding:11px 13px;font-weight:800}.error-box.is-visible{display:block}.ad-slot{margin:14px 0;border:1px dashed rgba(100,116,139,.35);border-radius:22px;min-height:92px;display:grid;place-items:center;color:var(--muted);background:rgba(255,255,255,.45);font-weight:800}.result-card{position:sticky;top:18px;background:linear-gradient(145deg,#111827,#1e293b)!important;color:#f8fafc;border-color:rgba(255,255,255,.12)!important;box-shadow:0 24px 70px rgba(15,23,42,.28)!important}.result-card .section-title h2,.result-card .stat strong{color:#f8fafc}.result-card .section-title small,.result-card .result-sub,.result-card .stat small{color:#cbd5e1}.big-number{font-size:clamp(34px,5vw,54px);font-weight:950;letter-spacing:-.05em;color:#34d399;margin:8px 0;overflow-wrap:anywhere}.result-sub{line-height:1.55;margin:0 0 10px}.interpretation{margin:0 0 16px;padding:13px 14px;border-radius:18px;background:rgba(52,211,153,.10);border:1px solid rgba(52,211,153,.28);color:#d1fae5;font-weight:850;line-height:1.45}.stats{display:grid;gap:10px}.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:12px}.stat small{display:block;font-weight:850;margin-bottom:5px}.stat strong{font-size:18px}.content-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.article{line-height:1.72;color:#334155}.article h2,.article h3{color:var(--ink);letter-spacing:-.03em}.formula,.note{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;margin:12px 0}.formula{font-weight:850;color:var(--accent2);overflow-wrap:anywhere}.note{color:#334155;font-weight:750}.link-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.link-grid a{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;font-weight:850}.table-wrap{overflow-x:auto}.table{width:100%;border-collapse:separate;border-spacing:0 8px}.table td,.table th{background:#fff;padding:10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:left}.table th{font-size:13px;color:var(--muted)}details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;margin:10px 0}summary{font-weight:900;cursor:pointer}.faq-section{margin-top:18px}.category-section{margin-top:18px}.category-nav{display:flex;gap:8px;flex-wrap:wrap}.category-nav a{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 11px;color:#334155;font-size:12px;font-weight:900}.category-nav a[aria-current="page"]{background:var(--ink);color:#fff;border-color:var(--ink)}footer{margin-top:28px;color:var(--muted);font-weight:750;text-align:center}footer a{text-decoration:underline;text-underline-offset:3px}
+    @media(max-width:860px){.layout,.content-grid{grid-template-columns:1fr}.result-card{position:static}.form-grid,.link-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero h1{font-size:42px}.hero p{font-size:16px} }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important} }
+  </style>
+</head>
+<body data-slug="event_carbon_offset_requirement_calculator">
+<main class="page">
+  <nav class="nav" aria-label="Hauptnavigation"><a class="logo" href="/de/"><span>Tool</span>box</a><a class="nav-pill" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a></nav>
+  <nav class="breadcrumb" aria-label="Breadcrumb-Navigation"><a href="/de/">Startseite</a><span aria-hidden="true">›</span><a href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a><span aria-hidden="true">›</span><span aria-current="page">CO₂-Kompensationsrechner für Veranstaltungen</span></nav>
+
+  <section class="hero"><div class="eyebrow">#2926 · Rechner für Energie & Umwelt</div><h1>CO₂-Kompensationsrechner für Veranstaltungen</h1><p>Der Event-Kompensationsrechner zeigt, welcher Teil eines Veranstaltungs-Fußabdrucks nach direkten Minderungsmaßnahmen noch als Restemission übrig bleibt und wie viel davon freiwillig kompensiert werden soll. Zusätzlich weist er die tatsächlich vermiedene Menge und einen nicht abgedeckten Rest aus. Das schafft eine klare Trennung zwischen Emissionsreduktion und Kompensation.</p></section>
+
+  <section class="layout">
+    <div>
+      <section class="card card-pad">
+        <div class="section-title"><h2>Rechner</h2><small>Eingaben</small></div>
+        <form id="calculatorForm" novalidate>
+          <div class="form-grid"><div class="field"><label for="footprint">Veranstaltungs-Fußabdruck</label><div class="input-wrap"><input id="footprint" type="number" value="120" min="0" max="100000000" step="0.01" required><span>t CO₂e</span></div></div><div class="field"><label for="reduction">Direkte Emissionsreduktion</label><div class="input-wrap"><input id="reduction" type="number" value="30" min="0" max="100" step="0.1" required><span>%</span></div></div><div class="field"><label for="coverage">Kompensationsanteil der Restemissionen</label><div class="input-wrap"><input id="coverage" type="number" value="100" min="0" max="100" step="0.1" required><span>%</span></div></div></div>
+          <div class="error-box" id="formError" role="alert" aria-live="assertive"></div>
+          <div class="btn-row"><button class="primary" type="submit">Berechnen</button><button class="ghost" type="reset">Zurücksetzen</button></div>
+        </form>
+      </section>
+      <div class="ad-slot" aria-label="Werbung"><!-- Automatische Anzeigen über den globalen AdSense-Loader --></div>
+    </div>
+
+    <aside class="card card-pad result-card" aria-labelledby="resultHeading">
+      <div class="section-title"><h2 id="resultHeading">Ergebnis</h2><small>Live-Schätzung</small></div>
+      <div id="resultLive" aria-live="polite" aria-atomic="true">
+        <div class="big-number" id="mainResult">—</div>
+        <p class="result-sub" id="summary">Gib die Werte ein und starte die Berechnung.</p>
+        <p class="interpretation" id="interpretation">Hier erscheint eine praktische Einordnung des Ergebnisses.</p>
+      </div>
+
+      <div class="stats" id="resultStats"><div class="stat"><small>Restemissionen</small><strong id="residual">—</strong></div><div class="stat"><small>Direkt vermieden</small><strong id="directAvoided">—</strong></div><div class="stat"><small>Nicht abgedeckt</small><strong id="notCovered">—</strong></div></div>
+    </aside>
+  </section>
+
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>So verwendest du diesen Rechner</h2><ol><li>Trage die Ausgangswerte in derselben Bilanzgrenze ein.</li><li>Passe Faktoren, Preise oder Zielquoten an dein Szenario an.</li><li>Klicke auf „Berechnen“.</li><li>Prüfe Hauptergebnis, Nebenwerte und Einordnung gemeinsam.</li></ol></article>
+    <article class="card card-pad article"><h2>Formel</h2><div class="formula">Kompensation = Fußabdruck × (1 − direkte Reduktion) × Kompensationsanteil</div><h3>Was das Ergebnis bedeutet</h3><p>Das Hauptergebnis beziffert die Menge an Restemissionen, für die nach dem gewählten Plan Kompensation vorgesehen ist. Es sagt nichts über Qualität oder Klimawirkung einzelner Zertifikate aus.</p><p class="note">Priorisiere direkte Reduktionen und prüfe Kompensationsprojekte anhand belastbarer Qualitätskriterien.</p></article>
+  </section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Beispielrechnung</h2><p>Bei 120 t CO₂e Ausgangs-Fußabdruck und 30 % direkter Reduktion verbleiben 84 t CO₂e. Bei 100 % Kompensationsanteil beträgt der Bedarf daher <strong>84 t CO₂e</strong>; 36 t CO₂e wurden direkt vermieden.</p></article>
+    <article class="card card-pad article"><h2>Tipps für bessere Ergebnisse</h2><ul><li>Bilanzgrenze vor und nach der Reduktion unverändert halten.</li><li>Reduktion immer separat von Kompensation berichten.</li><li>Nur den tatsächlich gewünschten Restanteil kompensieren.</li><li>Qualitätsprüfung von Projekten getrennt durchführen.</li><li>Nach jeder Veranstaltung reale Daten statt Planwerte einpflegen.</li></ul></article>
+  </section>
+
+  <section class="card card-pad article faq-section"><h2>Häufig gestellte Fragen</h2><details><summary>Kann ich 50 % der Restemissionen kompensieren?</summary><p>Ja. Setze den Kompensationsanteil auf 50 %, dann wird nur die Hälfte der verbleibenden Emissionen als Bedarf ausgegeben.</p></details><details><summary>Was ist der Unterschied zwischen direkter Reduktion und Kompensation?</summary><p>Direkte Reduktion senkt die Emissionen der Veranstaltung selbst; Kompensation adressiert den verbleibenden Rest über externe Klimaschutzmaßnahmen.</p></details><details><summary>Was passiert bei einem Fußabdruck von 0 t CO₂e?</summary><p>Alle ausgegebenen Mengen, einschließlich Kompensationsbedarf, sind 0 t CO₂e.</p></details><details><summary>Berücksichtigt der Rechner Zertifikatspreise?</summary><p>Nein. Er berechnet nur Mengen. Für eine Kostenschätzung kann der separate CO₂-Kostenrechner verwendet werden.</p></details><details><summary>Ist vollständige Kompensation gleichbedeutend mit emissionsfreier Veranstaltung?</summary><p>Nein. Die Veranstaltung verursacht weiterhin Restemissionen; diese werden rechnerisch durch Kompensationsmaßnahmen abgedeckt.</p></details></section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Ähnliche Rechner</h2><div class="link-grid"><a href="/de/calculator/event_carbon_emission_footprint_calculator/">CO₂-Fußabdruck-Rechner für Veranstaltungen</a><a href="/de/calculator/event_carbon_reduction_target_calculator/">CO₂-Reduktionsziel-Rechner für Veranstaltungen</a><a href="/de/calculator/event_carbon_carbon_cost_estimator/">CO₂-Kostenrechner für Veranstaltungen</a><a href="/de/calculator/event_carbon_transition_risk_estimator/">CO₂-Übergangsrisiko-Rechner für Veranstaltungen</a></div></article>
+    <article class="card card-pad"><h2>Kompensationsplan</h2><div class="table-wrap"><table class="table"><tr><th>Fußabdruck</th><td>120 t CO₂e</td></tr><tr><th>Direkte Reduktion</th><td>30 %</td></tr><tr><th>Kompensationsanteil</th><td>100 %</td></tr></table></div></article>
+  </section>
+
+  <section class="card card-pad category-section">
+    <div class="section-title"><h2>Rechner-Kategorien entdecken</h2><small>22 Kategorien</small></div>
+    <nav class="category-nav" aria-label="Rechner-Kategorien">
+      <a href="/de/calculator/categories/ai-data-technology/">KI & Technologie</a><a href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft & Haustiere</a><a href="/de/calculator/categories/business-operations/">Unternehmen</a><a href="/de/calculator/categories/sales-marketing-audience/">Creator & Social Media</a><a href="/de/calculator/categories/online-selling-retail/">E-Commerce</a><a href="/de/calculator/categories/learning-grades/">Bildung</a><a href="/de/calculator/categories/energy-sustainability/">Energie & Umwelt</a><a href="/de/calculator/categories/money-investing/">Finanzen</a><a href="/de/calculator/categories/food-cooking-hospitality/">Gastronomie & Hotellerie</a><a href="/de/calculator/categories/health-body-fitness/">Gesundheit & Fitness</a><a href="/de/calculator/categories/legal-safety-compliance/">Recht & Compliance</a><a href="/de/calculator/categories/home-everyday-life/">Lifestyle & Haushalt</a><a href="/de/calculator/categories/shipping-supply-chain/">Logistik & Fertigung</a><a href="/de/calculator/categories/sales-marketing-audience/">Marketing</a><a href="/de/calculator/categories/time-productivity/">Produktivität</a><a href="/de/calculator/categories/property-construction/">Immobilien & Bau</a><a href="/de/calculator/categories/jobs-pay-workforce/">Gehalt & Personalwesen</a><a href="/de/calculator/categories/science-math-engineering/">Wissenschaft & Ingenieurwesen</a><a href="/de/calculator/categories/travel-events-recreation/">Sport & Gaming</a><a href="/de/calculator/categories/startups-digital-business/">Startups & SaaS</a><a href="/de/calculator/categories/taxes-insurance-benefits/">Steuern & Versicherungen</a><a href="/de/calculator/categories/travel-events-recreation/">Reisen & Veranstaltungen</a>
+    </nav>
+  </section>
+
+  <footer>© Toolbox · <a href="/about/">Über uns</a> · <a href="/contact/">Kontakt</a> · <a href="/privacy-policy/">Datenschutz</a> · <a href="/terms-of-use/">Nutzungsbedingungen</a> · <a href="/de/sitemap.xml">Sitemap</a></footer>
+</main>
+<noscript><p class="page">Dieser Rechner benötigt JavaScript, um Berechnungen durchzuführen.</p></noscript>
+<script>
+(() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const finite = value => value !== '' && value !== null && value !== undefined && Number.isFinite(Number(value));
+  const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
+  const formatNumber = (value, digits = 2) => Number(value).toLocaleString('de-DE', { maximumFractionDigits: digits });
+  const formatMoney = (value, currency = 'USD', digits = 2) => new Intl.NumberFormat('de-DE', { style: 'currency', currency, maximumFractionDigits: digits }).format(value);
+  const formatPercent = (value, digits = 2) => `${Number(value).toLocaleString('de-DE', { minimumFractionDigits: digits, maximumFractionDigits: digits })} %`;
+  const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
+  const showError = message => { const box = byId('formError'); box.textContent = message; box.classList.add('is-visible'); };
+  const clearError = () => { const box = byId('formError'); box.textContent = ''; box.classList.remove('is-visible'); document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute('aria-invalid', 'false')); };
+  const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute('aria-invalid', 'true'); showError(message); if (node) node.focus(); return false; };
+
+  function calculate(){const f=Number(byId('footprint').value),r=Number(byId('reduction').value),c=Number(byId('coverage').value);if(!finite(f)||f<0)return invalidate('footprint','Bitte gib einen Fußabdruck ab 0 t CO₂e ein.');if(!finite(r)||r<0||r>100)return invalidate('reduction','Die Reduktion muss zwischen 0 und 100 % liegen.');if(!finite(c)||c<0||c>100)return invalidate('coverage','Der Kompensationsanteil muss zwischen 0 und 100 % liegen.');const avoided=f*r/100,res=f-avoided,off=res*c/100,unc=res-off;setText('mainResult',formatNumber(off,2)+' t CO₂e');setText('summary','Nach direkter Reduktion verbleiben '+formatNumber(res,2)+' t CO₂e Restemissionen.');setText('interpretation',c===100?'Der gewählte Kompensationsanteil deckt den gesamten berechneten Rest ab.':'Nach der gewählten Kompensation bleiben '+formatNumber(unc,2)+' t CO₂e unbedeckt.');setText('residual',formatNumber(res,2)+' t CO₂e');setText('directAvoided',formatNumber(avoided,2)+' t CO₂e');setText('notCovered',formatNumber(unc,2)+' t CO₂e');}
+
+  const form = byId('calculatorForm');
+  form.addEventListener('submit', event => { event.preventDefault(); clearError(); calculate(); });
+  form.addEventListener('reset', () => { clearError(); window.setTimeout(calculate, 0); });
+  form.addEventListener('input', event => { if (event.target.matches('input,select')) event.target.setAttribute('aria-invalid', 'false'); });
+  clearError();
+  calculate();
+})();
+</script>
+</body>
+</html>

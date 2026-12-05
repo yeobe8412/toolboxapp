@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>3D-Druck-OEE-Rechner | Toolbox</title>
+  <meta name="description" content="Berechne die OEE für 3D-Druck aus Verfügbarkeit, Leistung und Qualität. Ermittle außerdem Netto-Laufzeit, Geschwindigkeitsverlust und Qualitätsverlust.">
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/3d_printing_overall_equipment_effectiveness_calculator/">
+  <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/3d_printing_overall_equipment_effectiveness_calculator/">
+  <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/3d_printing_overall_equipment_effectiveness_calculator/">
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/3d_printing_overall_equipment_effectiveness_calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/3d_printing_overall_equipment_effectiveness_calculator/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:site_name" content="Toolbox">
+  <meta property="og:title" content="3D-Druck-OEE-Rechner | Toolbox">
+  <meta property="og:description" content="Berechne die OEE für 3D-Druck aus Verfügbarkeit, Leistung und Qualität. Ermittle außerdem Netto-Laufzeit, Geschwindigkeitsverlust und Qualitätsverlust.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/3d_printing_overall_equipment_effectiveness_calculator/">
+  <meta property="og:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="3D-Druck-OEE-Rechner | Toolbox">
+  <meta name="twitter:description" content="Berechne die OEE für 3D-Druck aus Verfügbarkeit, Leistung und Qualität. Ermittle außerdem Netto-Laufzeit, Geschwindigkeitsverlust und Qualitätsverlust.">
+  <meta name="twitter:image" content="https://www.toolboxapp.cc/favicon.svg">
+  <!-- FIXED ADSENSE LOADER: KEEP EXACTLY ONCE PER PAGE -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3030226322885854" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Fertigung & Produktion","item":"https://www.toolboxapp.cc/de/calculator/categories/manufacturing-production/"},{"@type":"ListItem","position":3,"name":"3D-Druck-OEE-Rechner","item":"https://www.toolboxapp.cc/de/calculator/3d_printing_overall_equipment_effectiveness_calculator/"}]},{"@type":"WebApplication","name":"3D-Druck-OEE-Rechner","url":"https://www.toolboxapp.cc/de/calculator/3d_printing_overall_equipment_effectiveness_calculator/","applicationCategory":"BusinessApplication","operatingSystem":"Webbrowser","description":"Berechne die OEE für 3D-Druck aus Verfügbarkeit, Leistung und Qualität. Ermittle außerdem Netto-Laufzeit, Geschwindigkeitsverlust und Qualitätsverlust.","inLanguage":"de-DE"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Welche Daten brauche ich für die OEE bei 3D-Druck?", "acceptedAnswer": {"@type": "Answer", "text": "Du benötigst Planzeit, ungeplante Stillstandszeit, ideale Zykluszeit, produzierte Gesamtmenge und Gutmenge für denselben Zeitraum."}}, {"@type": "Question", "name": "Wie wirkt sich eine längere Stillstandszeit auf die OEE aus?", "acceptedAnswer": {"@type": "Answer", "text": "Längere ungeplante Stillstände senken direkt die Verfügbarkeit und damit bei unveränderten anderen Faktoren auch die OEE."}}, {"@type": "Question", "name": "Kann die Leistungskennzahl über 100 Prozent liegen?", "acceptedAnswer": {"@type": "Answer", "text": "Rechnerisch ja, wenn die eingegebene ideale Zykluszeit langsamer als die tatsächlich erreichte Geschwindigkeit ist. Der Rechner begrenzt die Leistung für die OEE auf 100 Prozent und weist damit auf eine zu konservative Idealzeit hin."}}, {"@type": "Question", "name": "Soll Nacharbeit als Gutmenge oder Ausschuss gezählt werden?", "acceptedAnswer": {"@type": "Answer", "text": "Für eine saubere Qualitätskomponente sollte nur die Menge als gut gelten, die den definierten Qualitätsstandard ohne zusätzliche Korrekturschritte erfüllt."}}, {"@type": "Question", "name": "Wie vergleiche ich OEE-Werte bei wechselnden Produkten?", "acceptedAnswer": {"@type": "Answer", "text": "Vergleiche nur Zeiträume mit vergleichbaren Idealzyklen oder werte Produktfamilien separat aus, damit ein Produktmix die Leistungskomponente nicht verzerrt."}}]}</script>
+<style>
+    :root{--bg:#f7f4ee;--card:rgba(255,255,255,.86);--ink:#1e293b;--muted:#64748b;--line:rgba(30,41,59,.11);--accent:#13b981;--accent-dark:#0f8d67;--accent2:#2563eb;--danger:#b91c1c;--shadow:0 18px 50px rgba(15,23,42,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(circle at 10% 0%,rgba(19,185,129,.14),transparent 34%),radial-gradient(circle at 90% 10%,rgba(37,99,235,.13),transparent 32%),var(--bg);color:var(--ink);line-height:1.55}a{color:inherit;text-decoration:none}.page{width:min(1120px,92vw);margin:auto;padding:24px 0 54px}.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:20px}.logo{font-weight:950;font-size:25px;letter-spacing:-.04em}.logo span{color:var(--accent)}.nav-pill,.eyebrow{border:1px solid var(--line);background:rgba(255,255,255,.64);border-radius:999px;padding:8px 12px;font-size:13px;font-weight:850;color:var(--muted);display:inline-flex;width:max-content}.breadcrumb{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);margin:10px 0 24px;flex-wrap:wrap}.breadcrumb a{font-weight:800}.hero{display:grid;gap:10px;margin-bottom:22px}.hero h1{font-size:clamp(34px,6vw,62px);line-height:.98;margin:0;letter-spacing:-.055em}.hero p{font-size:18px;color:var(--muted);max-width:790px;margin:0;line-height:1.6}.layout{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.card{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);backdrop-filter:blur(12px)}.card-pad{padding:18px}.section-title{display:flex;justify-content:space-between;gap:12px;align-items:start;margin-bottom:16px}.section-title h2{margin:0;font-size:22px;letter-spacing:-.03em}.section-title small{color:var(--muted);font-weight:800}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field.full{grid-column:1/-1}label{display:block;font-size:13px;font-weight:850;color:var(--muted);margin-bottom:7px}.help{display:block;margin-top:5px;color:var(--muted);font-size:12px}.input-wrap{display:flex;align-items:center;border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden}.input-wrap:focus-within{border-color:rgba(19,185,129,.65);box-shadow:0 0 0 4px rgba(19,185,129,.12)}.input-wrap span{padding:0 12px;color:var(--muted);font-weight:900;white-space:nowrap}input,select{width:100%;border:0;outline:0;padding:14px 12px;font:inherit;font-size:16px;background:transparent;color:var(--ink);font-weight:800}input[aria-invalid="true"],select[aria-invalid="true"]{background:#fef2f2}.btn-row{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}button{border:0;border-radius:999px;padding:13px 18px;font:inherit;font-weight:950;cursor:pointer}.primary{background:var(--accent);color:#fff}.primary:hover{background:var(--accent-dark)}.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid rgba(37,99,235,.45);outline-offset:3px}.error-box{display:none;margin-top:14px;border:1px solid #fecaca;background:#fff1f2;color:var(--danger);border-radius:16px;padding:11px 13px;font-weight:800}.error-box.is-visible{display:block}.ad-slot{margin:14px 0;border:1px dashed rgba(100,116,139,.35);border-radius:22px;min-height:92px;display:grid;place-items:center;color:var(--muted);background:rgba(255,255,255,.45);font-weight:800}.result-card{position:sticky;top:18px;background:linear-gradient(145deg,#111827,#1e293b)!important;color:#f8fafc;border-color:rgba(255,255,255,.12)!important;box-shadow:0 24px 70px rgba(15,23,42,.28)!important}.result-card .section-title h2,.result-card .stat strong{color:#f8fafc}.result-card .section-title small,.result-card .result-sub,.result-card .stat small{color:#cbd5e1}.big-number{font-size:clamp(34px,5vw,54px);font-weight:950;letter-spacing:-.05em;color:#34d399;margin:8px 0;overflow-wrap:anywhere}.result-sub{line-height:1.55;margin:0 0 10px}.interpretation{margin:0 0 16px;padding:13px 14px;border-radius:18px;background:rgba(52,211,153,.10);border:1px solid rgba(52,211,153,.28);color:#d1fae5;font-weight:850;line-height:1.45}.stats{display:grid;gap:10px}.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:12px}.stat small{display:block;font-weight:850;margin-bottom:5px}.stat strong{font-size:18px}.content-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.article{line-height:1.72;color:#334155}.article h2,.article h3{color:var(--ink);letter-spacing:-.03em}.formula,.note{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;margin:12px 0}.formula{font-weight:850;color:var(--accent2);overflow-wrap:anywhere}.note{color:#334155;font-weight:750}.link-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.link-grid a{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;font-weight:850}.table-wrap{overflow-x:auto}.table{width:100%;border-collapse:separate;border-spacing:0 8px}.table td,.table th{background:#fff;padding:10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:left}.table th{font-size:13px;color:var(--muted)}details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;margin:10px 0}summary{font-weight:900;cursor:pointer}.faq-section{margin-top:18px}.category-section{margin-top:18px}.category-nav{display:flex;gap:8px;flex-wrap:wrap}.category-nav a{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 11px;color:#334155;font-size:12px;font-weight:900}.category-nav a[aria-current="page"]{background:var(--ink);color:#fff;border-color:var(--ink)}footer{margin-top:28px;color:var(--muted);font-weight:750;text-align:center}footer a{text-decoration:underline;text-underline-offset:3px}
+    @media(max-width:860px){.layout,.content-grid{grid-template-columns:1fr}.result-card{position:static}.form-grid,.link-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero h1{font-size:42px}.hero p{font-size:16px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body data-slug="3d_printing_oee_calculator">
+<main class="page">
+  <nav class="nav" aria-label="Hauptnavigation"><a class="logo" href="/de/"><span>Tool</span>box</a><a class="nav-pill" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a></nav>
+  <nav class="breadcrumb" aria-label="Breadcrumb-Navigation"><a href="/de/">Startseite</a><span aria-hidden="true">›</span><a href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a><span aria-hidden="true">›</span><span aria-current="page">3D-Druck-OEE-Rechner</span></nav>
+
+  <section class="hero"><div class="eyebrow">#2132 · Rechner für Logistik & Fertigung</div><h1>3D-Druck-OEE-Rechner</h1><p>Dieser OEE-Rechner bewertet die Gesamteffektivität einer 3D-Druck-Produktion anhand der drei klassischen OEE-Komponenten Verfügbarkeit, Leistung und Qualität. Er verbindet geplante Produktionszeit, ungeplante Stillstände, ideale Zykluszeit sowie Gesamt- und Gutmenge zu einer konsistenten Kennzahl. Zusätzlich zeigt er, welcher Verlustanteil aus Stillstand, Geschwindigkeit und Qualitätsabweichungen entsteht.</p></section>
+
+  <section class="layout">
+    <div>
+      <section class="card card-pad">
+        <div class="section-title"><h2>Rechner</h2><small>Produktionsdaten</small></div>
+        <form id="calculatorForm" novalidate>
+          <div class="form-grid"><div class="field"><label for="planned">Geplante Produktionszeit</label><div class="input-wrap"><input id="planned" name="planned" type="number" value="480" min="1" max="10080" step="1" required><span>min</span></div></div><div class="field"><label for="downtime">Ungeplante Stillstandszeit</label><div class="input-wrap"><input id="downtime" name="downtime" type="number" value="40" min="0" max="10079" step="1" required><span>min</span></div></div><div class="field"><label for="idealCycle">Ideale Zykluszeit je Einheit</label><div class="input-wrap"><input id="idealCycle" name="idealCycle" type="number" value="30" min="0.01" max="100000" step="0.01" required><span>s</span></div></div><div class="field"><label for="totalCount">Gesamtmenge</label><div class="input-wrap"><input id="totalCount" name="totalCount" type="number" value="700" min="1" max="10000000" step="1" required><span>Stk.</span></div></div><div class="field"><label for="goodCount">Gutmenge</label><div class="input-wrap"><input id="goodCount" name="goodCount" type="number" value="665" min="0" max="10000000" step="1" required><span>Stk.</span></div></div></div>
+          <div class="error-box" id="formError" role="alert" aria-live="assertive"></div>
+          <div class="btn-row"><button class="primary" type="submit">Berechnen</button><button class="ghost" type="reset">Zurücksetzen</button></div>
+        </form>
+      </section>
+      <div class="ad-slot" aria-label="Werbung"><!-- Auto Ads werden über den Loader im Kopfbereich bereitgestellt. --></div>
+    </div>
+
+    <aside class="card card-pad result-card" aria-labelledby="resultHeading">
+      <div class="section-title"><h2 id="resultHeading">Ergebnis</h2><small>Live-Schätzung</small></div>
+      <div id="resultLive" aria-live="polite" aria-atomic="true">
+        <div class="big-number" id="mainResult">—</div>
+        <p class="result-sub" id="summary">Gib die Werte ein und starte die Berechnung.</p>
+        <p class="interpretation" id="interpretation">Hier erscheint eine praktische Einordnung des Ergebnisses.</p>
+      </div>
+
+      <div class="stats" id="resultStats"><div class="stat"><small>Verfügbarkeit</small><strong id="availability">—</strong></div><div class="stat"><small>Leistung</small><strong id="performance">—</strong></div><div class="stat"><small>Qualität</small><strong id="quality">—</strong></div><div class="stat"><small>Netto-Laufzeit</small><strong id="operatingTime">—</strong></div></div>
+    </aside>
+  </section>
+
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>So verwendest du diesen Rechner</h2><ol><li>Erfasse die geplante Produktionszeit und ungeplante Stillstände.</li><li>Gib die technisch ideale Zykluszeit für eine Einheit an.</li><li>Trage Gesamtmenge und Gutmenge des gleichen Zeitraums ein.</li><li>Berechne OEE und prüfe die drei Teilfaktoren separat.</li></ol></article>
+    <article class="card card-pad article"><h2>Formel</h2><div class="formula">OEE = Verfügbarkeit × Leistung × Qualität</div><p>Verfügbarkeit = Laufzeit ÷ Planzeit. Leistung = ideale Zykluszeit × Gesamtmenge ÷ Laufzeit. Qualität = Gutmenge ÷ Gesamtmenge.</p><h3>Was das Ergebnis bedeutet</h3><p>OEE bündelt Zeit-, Geschwindigkeits- und Qualitätsverluste in einer Kennzahl. Für Verbesserungen ist jedoch meist der schwächste Teilfaktor wichtiger als der Gesamtwert, weil er direkt auf die dominierende Verlustart hinweist.</p><p class="note">Die ideale Zykluszeit muss technisch erreichbar und für den betrachteten Produkttyp passend sein. Mischproduktion sollte möglichst nach Produktfamilien getrennt ausgewertet werden.</p></article>
+  </section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Beispielrechnung</h2><p>Bei 480 Minuten Planzeit, 40 Minuten Stillstand, 30 Sekunden Idealzyklus, 700 Einheiten und 665 Gutteilen ergeben sich rund <strong>91,7 % Verfügbarkeit</strong>, <strong>79,5 % Leistung</strong>, <strong>95,0 % Qualität</strong> und damit etwa <strong>69,3 % OEE</strong>.</p></article>
+    <article class="card card-pad article"><h2>Tipps für bessere Ergebnisse</h2><ul><li>Nutze Stillstandszeiten aus Maschinen- oder Schichtdaten statt Schätzungen.</li><li>Definiere den Idealzyklus pro Produktfamilie sauber.</li><li>Trenne Ausschuss von Nacharbeit, wenn beide unterschiedliche Ursachen haben.</li><li>Verfolge die drei OEE-Komponenten als Zeitreihe, nicht nur den Gesamtwert.</li></ul></article>
+  </section>
+
+  <section class="card card-pad article faq-section"><h2>Häufig gestellte Fragen</h2><details><summary>Welche Daten brauche ich für die OEE bei 3D-Druck?</summary><p>Du benötigst Planzeit, ungeplante Stillstandszeit, ideale Zykluszeit, produzierte Gesamtmenge und Gutmenge für denselben Zeitraum.</p></details><details><summary>Wie wirkt sich eine längere Stillstandszeit auf die OEE aus?</summary><p>Längere ungeplante Stillstände senken direkt die Verfügbarkeit und damit bei unveränderten anderen Faktoren auch die OEE.</p></details><details><summary>Kann die Leistungskennzahl über 100 Prozent liegen?</summary><p>Rechnerisch ja, wenn die eingegebene ideale Zykluszeit langsamer als die tatsächlich erreichte Geschwindigkeit ist. Der Rechner begrenzt die Leistung für die OEE auf 100 Prozent und weist damit auf eine zu konservative Idealzeit hin.</p></details><details><summary>Soll Nacharbeit als Gutmenge oder Ausschuss gezählt werden?</summary><p>Für eine saubere Qualitätskomponente sollte nur die Menge als gut gelten, die den definierten Qualitätsstandard ohne zusätzliche Korrekturschritte erfüllt.</p></details><details><summary>Wie vergleiche ich OEE-Werte bei wechselnden Produkten?</summary><p>Vergleiche nur Zeiträume mit vergleichbaren Idealzyklen oder werte Produktfamilien separat aus, damit ein Produktmix die Leistungskomponente nicht verzerrt.</p></details></section>
+  <section class="content-grid">
+    <article class="card card-pad article"><h2>Ähnliche Rechner</h2><div class="link-grid"><a href="/de/calculator/3d_printing_cycle_time_estimator/">3D-Druck-Zykluszeitrechner</a><a href="/de/calculator/3d_printing_takt_time_estimator/">3D-Druck-Taktzeitrechner</a><a href="/de/calculator/3d_printing_throughput_estimator/">3D-Druck-Durchsatzrechner</a><a href="/de/calculator/3d_printing_yield_loss_estimator/">3D-Druck-Ausschussverlustrechner</a></div></article>
+    <article class="card card-pad"><h2>Kennzahlen im Überblick</h2><div class="table-wrap"><table class="table"><thead><tr><th>Kennzahl</th><th>Bedeutung</th></tr></thead><tbody><tr><td>OEE</td><td>Produkt aus Verfügbarkeit, Leistung und Qualität</td></tr><tr><td>Verfügbarkeit</td><td>Anteil der Planzeit, in der tatsächlich produziert wurde</td></tr><tr><td>Leistung</td><td>Geschwindigkeit im Verhältnis zur idealen Zykluszeit</td></tr><tr><td>Qualität</td><td>Anteil der Gutmenge an der Gesamtmenge</td></tr></tbody></table></div></article>
+  </section>
+
+  <section class="card card-pad category-section">
+    <div class="section-title"><h2>Rechner-Kategorien entdecken</h2><small>22 Kategorien</small></div>
+    <nav class="category-nav" aria-label="Rechner-Kategorien">
+      <a href="/de/calculator/categories/ai-data-technology/">KI & Technologie</a><a href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft & Haustiere</a><a href="/de/calculator/categories/business-operations/">Unternehmen</a><a href="/de/calculator/categories/sales-marketing-audience/">Creator & Social Media</a><a href="/de/calculator/categories/online-selling-retail/">E-Commerce</a><a href="/de/calculator/categories/learning-grades/">Bildung</a><a href="/de/calculator/categories/energy-sustainability/">Energie & Umwelt</a><a href="/de/calculator/categories/money-investing/">Finanzen</a><a href="/de/calculator/categories/food-cooking-hospitality/">Gastronomie & Hotellerie</a><a href="/de/calculator/categories/health-body-fitness/">Gesundheit & Fitness</a><a href="/de/calculator/categories/legal-safety-compliance/">Recht & Compliance</a><a href="/de/calculator/categories/home-everyday-life/">Lifestyle & Haushalt</a><a href="/de/calculator/categories/shipping-supply-chain/">Logistik & Fertigung</a><a href="/de/calculator/categories/sales-marketing-audience/">Marketing</a><a href="/de/calculator/categories/time-productivity/">Produktivität</a><a href="/de/calculator/categories/property-construction/">Immobilien & Bau</a><a href="/de/calculator/categories/jobs-pay-workforce/">Gehalt & Personalwesen</a><a href="/de/calculator/categories/science-math-engineering/">Wissenschaft & Ingenieurwesen</a><a href="/de/calculator/categories/travel-events-recreation/">Sport & Gaming</a><a href="/de/calculator/categories/startups-digital-business/">Startups & SaaS</a><a href="/de/calculator/categories/taxes-insurance-benefits/">Steuern & Versicherungen</a><a href="/de/calculator/categories/travel-events-recreation/">Reisen & Veranstaltungen</a>
+    </nav>
+  </section>
+
+  <footer>© Toolbox · <a href="/about/">Über uns</a> · <a href="/contact/">Kontakt</a> · <a href="/privacy-policy/">Datenschutz</a> · <a href="/terms-of-use/">Nutzungsbedingungen</a> · <a href="/de/sitemap.xml">Sitemap</a></footer>
+</main>
+<noscript><p class="page">Dieser Rechner benötigt JavaScript, um Berechnungen durchzuführen.</p></noscript>
+<script>
+(() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const finite = value => value !== '' && value !== null && value !== undefined && Number.isFinite(Number(value));
+  const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
+  const formatNumber = (value, digits = 2) => Number(value).toLocaleString('de-DE', { maximumFractionDigits: digits });
+  const formatMoney = (value, currency = 'USD', digits = 2) => new Intl.NumberFormat('de-DE', { style: 'currency', currency, maximumFractionDigits: digits }).format(value);
+  const formatPercent = (value, digits = 2) => `${Number(value).toLocaleString('de-DE', { minimumFractionDigits: digits, maximumFractionDigits: digits })} %`;
+  const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
+  const showError = message => { const box = byId('formError'); box.textContent = message; box.classList.add('is-visible'); };
+  const clearError = () => { const box = byId('formError'); box.textContent = ''; box.classList.remove('is-visible'); document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute('aria-invalid', 'false')); };
+  const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute('aria-invalid', 'true'); showError(message); if (node) node.focus(); return false; };
+
+  
+  function calculate(){
+    const ids=['planned','downtime','idealCycle','totalCount','goodCount'];
+    for(const id of ids){ if(!finite(byId(id).value) || Number(byId(id).value)<0) return invalidate(id,'Bitte gib gültige, nicht negative Werte ein.'); }
+    const planned=Number(byId('planned').value), downtime=Number(byId('downtime').value), ideal=Number(byId('idealCycle').value), total=Number(byId('totalCount').value), good=Number(byId('goodCount').value);
+    if(planned<=0) return invalidate('planned','Die geplante Produktionszeit muss größer als 0 sein.');
+    if(downtime>=planned) return invalidate('downtime','Die Stillstandszeit muss kleiner als die geplante Produktionszeit sein.');
+    if(ideal<=0) return invalidate('idealCycle','Die ideale Zykluszeit muss größer als 0 sein.');
+    if(total<=0) return invalidate('totalCount','Die Gesamtmenge muss größer als 0 sein.');
+    if(good>total) return invalidate('goodCount','Die Gutmenge darf die Gesamtmenge nicht überschreiten.');
+    const operating=planned-downtime, availability=operating/planned, rawPerformance=(ideal*total)/(operating*60), performance=clamp(rawPerformance,0,1), quality=good/total, oee=availability*performance*quality;
+    setText('mainResult',formatPercent(oee*100,1)); setText('summary',`OEE aus ${formatPercent(availability*100,1)} Verfügbarkeit, ${formatPercent(performance*100,1)} Leistung und ${formatPercent(quality*100,1)} Qualität.`);
+    const weakest=Math.min(availability,performance,quality); const label=weakest===availability?'Verfügbarkeit':(weakest===performance?'Leistung':'Qualität');
+    setText('interpretation',`Der derzeit schwächste OEE-Faktor ist ${label}. Dort liegt der größte direkte Ansatzpunkt für die Ursachenanalyse.`);
+    setText('availability',formatPercent(availability*100,1)); setText('performance',formatPercent(performance*100,1)); setText('quality',formatPercent(quality*100,1)); setText('operatingTime',formatNumber(operating,0)+' min');
+  }
+
+
+  const form = byId('calculatorForm');
+  form.addEventListener('submit', event => { event.preventDefault(); clearError(); calculate(); });
+  form.addEventListener('reset', () => { clearError(); window.setTimeout(calculate, 0); });
+  form.addEventListener('input', event => { if (event.target.matches('input,select')) event.target.setAttribute('aria-invalid', 'false'); });
+  clearError();
+  calculate();
+})();
+</script>
+</body>
+</html>
