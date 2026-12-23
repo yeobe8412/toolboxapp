@@ -1,48 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Estima solicitudes, tokens y coste mensual de un chatbot con Claude según usuarios, conversaciones, mensajes y tarifas configurables." />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/claude_chatbot_calculator/" />
+  <meta name="description" content="Plane die monatlichen Modellkosten eines Claude-Chatbots aus der aktiven Nutzerzahl und dem typischen Gesprächsverlauf." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/claude_chatbot_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/claude_chatbot_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/claude_chatbot_calculator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/claude_chatbot_calculator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/claude_chatbot_calculator/" />
-  <title>Calculadora de chatbot con Claude | toolbox</title>
+  <title>Claude-Chatbot-Kosten schätzen | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Calculadora de chatbot con Claude | toolbox" />
-  <meta property="og:description" content="Estima solicitudes, tokens y coste mensual de un chatbot con Claude según usuarios, conversaciones, mensajes y tarifas configurables." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/claude_chatbot_calculator/" />
+  <meta property="og:title" content="Claude-Chatbot-Kosten schätzen" />
+  <meta property="og:description" content="Plane die monatlichen Modellkosten eines Claude-Chatbots aus der aktiven Nutzerzahl und dem typischen Gesprächsverlauf." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/claude_chatbot_calculator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Calculadora de chatbot con Claude | toolbox" />
-  <meta name="twitter:description" content="Estima solicitudes, tokens y coste mensual de un chatbot con Claude según usuarios, conversaciones, mensajes y tarifas configurables." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "AI, datos y tecnología", "item": "https://www.toolboxapp.cc/es/calculator/categories/ai-data-technology/" },
-          { "@type": "ListItem", "position": 3, "name": "Calculadora de chatbot con Claude", "item": "https://www.toolboxapp.cc/es/calculator/claude_chatbot_calculator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Calculadora de chatbot con Claude",
-        "url": "https://www.toolboxapp.cc/es/calculator/claude_chatbot_calculator/",
-        "description": "Estima solicitudes, tokens y coste mensual de un chatbot con Claude según usuarios, conversaciones, mensajes y tarifas configurables.",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo cuento un turno?", "acceptedAnswer": {"@type": "Answer", "text": "En esta calculadora, un turno es una respuesta del asistente que genera una llamada facturable al modelo. Si tu arquitectura hace varias llamadas internas por respuesta, aumenta el número equivalente de turnos o calcula esas llamadas aparte."}}, {"@type": "Question", "name": "¿El historial de conversación está incluido?", "acceptedAnswer": {"@type": "Answer", "text": "Solo si lo reflejas en los tokens medios de entrada. En chatbots que reenvían mucho historial, ese promedio puede crecer con la duración de la conversación."}}, {"@type": "Question", "name": "¿Qué ocurre si uso herramientas?", "acceptedAnswer": {"@type": "Answer", "text": "Las definiciones, llamadas y resultados pueden añadir tokens, y algunas herramientas del servidor pueden tener cargos adicionales. Inclúyelos en el presupuesto si aplican."}}, {"@type": "Question", "name": "¿Puedo usar esta estimación para fijar un precio por usuario?", "acceptedAnswer": {"@type": "Answer", "text": "Puede servir como componente del coste variable, pero añade infraestructura, soporte, almacenamiento, margen y otros costes antes de fijar precios."}}, {"@type": "Question", "name": "¿Cómo modelo usuarios muy intensivos?", "acceptedAnswer": {"@type": "Answer", "text": "Crea un escenario separado para ese segmento o utiliza una media ponderada. Un promedio único puede ocultar una cola de usuarios con consumo muy alto."}}]}</script>
-
+  <meta name="twitter:title" content="Claude-Chatbot-Kosten schätzen" />
+  <meta name="twitter:description" content="Plane die monatlichen Modellkosten eines Claude-Chatbots aus der aktiven Nutzerzahl und dem typischen Gesprächsverlauf." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"KI, Daten & Technologie","item":"https://www.toolboxapp.cc/de/calculator/categories/ai-data-technology/"},{"@type":"ListItem","position":3,"name":"Claude-Chatbot-Kosten schätzen","item":"https://www.toolboxapp.cc/de/calculator/claude_chatbot_calculator/"}]},{"@type":"WebApplication","name":"Claude-Chatbot-Kosten schätzen","description":"Plane die monatlichen Modellkosten eines Claude-Chatbots aus der aktiven Nutzerzahl und dem typischen Gesprächsverlauf.","url":"https://www.toolboxapp.cc/de/calculator/claude_chatbot_calculator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Was passiert bei mehr aktiven Nutzern?","acceptedAnswer":{"@type":"Answer","text":"Bei unverändertem Nutzungsverhalten steigen die Gesamtkosten proportional. Der Betrag je Nutzer bleibt gleich."}},{"@type":"Question","name":"Wie zählt eine Runde?","acceptedAnswer":{"@type":"Answer","text":"Sie umfasst eine Eingabe und die Modellantwort."}},{"@type":"Question","name":"Ist der Verlauf enthalten?","acceptedAnswer":{"@type":"Answer","text":"Rechne den mitgesendeten Verlauf in die mittlere Eingabe ein."}},{"@type":"Question","name":"Was ist mit externen Werkzeugen?","acceptedAnswer":{"@type":"Answer","text":"Ergänze gesondert berechnete Gebühren zum Ergebnis."}},{"@type":"Question","name":"Wie erfasse ich intensive Nutzer?","acceptedAnswer":{"@type":"Answer","text":"Berechne Gruppen mit unterschiedlichen Gesprächszahlen einzeln."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -747,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -771,165 +754,123 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> / <a href="/es/calculator/categories/ai-data-technology/">AI, datos y tecnología</a> / Calculadora de chatbot con Claude
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Calculadora de chatbot con Claude</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Calculadora de chatbot con Claude a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Proyecta el consumo mensual de un chatbot basado en Claude a partir de usuarios activos, conversaciones por usuario, turnos por conversación y tokens medios de entrada y salida. El modelo sirve para estimar un presupuesto de API antes de disponer de métricas completas de producción.
-
-Las tarifas se introducen manualmente para que el cálculo siga siendo válido aunque cambien los modelos o precios. Si tu chatbot reenvía historial en cada turno, refleja ese crecimiento en el promedio de tokens de entrada; si usa herramientas o búsqueda, presupuesta también esos componentes.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Calculadora de chatbot con Claude">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a> / Claude-Chatbot-Kosten schätzen</div>
+    <div class="title-row"><h1 class="page-title">Claude-Chatbot-Kosten schätzen</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Claude-Chatbot-Kosten schätzen zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Plane die monatlichen Modellkosten eines Claude-Chatbots aus der aktiven Nutzerzahl und dem typischen Gesprächsverlauf.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="Claude-Chatbot-Kosten schätzen">
       <div class="panel input-panel">
-        <h2 class="panel-title">Datos de cálculo</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="users">Usuarios activos al mes</label><div class="input-wrap"><input class="input-control" id="users" type="number" value="5000" min="0" max="100000000" step="1" /></div></div><div class="field"><label for="conv">Conversaciones por usuario</label><div class="input-wrap"><input class="input-control" id="conv" type="number" value="4" min="0" max="10000" step="0.1" /></div></div><div class="field"><label for="turns">Turnos del asistente por conversación</label><div class="input-wrap"><input class="input-control" id="turns" type="number" value="6" min="0" max="10000" step="0.1" /></div></div><div class="field"><label for="inTok">Tokens de entrada por turno</label><div class="input-wrap"><input class="input-control" id="inTok" type="number" value="1400" min="0" max="10000000" step="1" /></div></div><div class="field"><label for="outTok">Tokens de salida por turno</label><div class="input-wrap"><input class="input-control" id="outTok" type="number" value="250" min="0" max="10000000" step="1" /></div></div><div class="field"><label for="inPrice">Precio entrada por 1 M</label><div class="input-wrap"><input class="input-control" id="inPrice" type="number" value="3" min="0" max="100000" step="0.01" /><span class="suffix">USD</span></div></div><div class="field"><label for="outPrice">Precio salida por 1 M</label><div class="input-wrap"><input class="input-control" id="outPrice" type="number" value="15" min="0" max="100000" step="0.01" /><span class="suffix">USD</span></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="users">Aktive Nutzer im Monat</label><div class="input-wrap"><input class="input-control" id="users" type="number" value="5000" min="0" max="100000000" step="1" /></div></div><div class="field"><label for="conv">Gespräche je Nutzer</label><div class="input-wrap"><input class="input-control" id="conv" type="number" value="4" min="0" max="10000" step="0.1" /></div></div><div class="field"><label for="turns">Runden je Gespräch</label><div class="input-wrap"><input class="input-control" id="turns" type="number" value="6" min="0" max="10000" step="0.1" /></div></div><div class="field"><label for="inTok">Eingabetokens je Runde</label><div class="input-wrap"><input class="input-control" id="inTok" type="number" value="1400" min="0" max="10000000" step="1" /></div></div><div class="field"><label for="outTok">Ausgabetokens je Runde</label><div class="input-wrap"><input class="input-control" id="outTok" type="number" value="250" min="0" max="10000000" step="1" /></div></div><div class="field"><label for="inPrice">Eingabepreis je Mio. Tokens</label><div class="input-wrap"><input class="input-control" id="inPrice" type="number" value="3" min="0" max="100000" step="0.01" /><span class="suffix">USD</span></div></div><div class="field"><label for="outPrice">Ausgabepreis je Mio. Tokens</label><div class="input-wrap"><input class="input-control" id="outPrice" type="number" value="15" min="0" max="100000" step="0.01" /><span class="suffix">USD</span></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">coste mensual estimado</div>
-            
+          <div class="result-label" id="resultLabel">Monatliche Modellkosten</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Respuestas del asistente/mes</span><strong id="requests">—</strong></div><div class="result-row"><span>Tokens de entrada</span><strong id="inTotal">—</strong></div><div class="result-row"><span>Tokens de salida</span><strong id="outTotal">—</strong></div><div class="result-row"><span>Coste medio/usuario activo</span><strong id="perUser">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Anfragen pro Monat</span><strong id="requests">—</strong></div><div class="result-row"><span>Eingabetokens im Monat</span><strong id="inTotal">—</strong></div><div class="result-row"><span>Ausgabetokens im Monat</span><strong id="outTotal">—</strong></div><div class="result-row"><span>Kosten je Nutzer</span><strong id="perUser">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>1. Estima usuarios</strong><br>Introduce el número de usuarios activos mensuales.</p><p><strong>2. Añade frecuencia</strong><br>Indica conversaciones medias por usuario y turnos por conversación.</p><p><strong>3. Mide mensajes</strong><br>Usa tokens medios reales de entrada y salida por turno cuando los tengas.</p><p><strong>4. Configura tarifas</strong><br>Introduce precios por millón de tokens del modelo elegido.</p><p><strong>5. Revisa coste unitario</strong><br>Comprueba el total y el coste medio por usuario para tus escenarios de crecimiento.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Schätze für einen aktiven Nutzer die Gespräche pro Monat und die Runden je Gespräch. Gib die mittleren Tokenmengen pro Runde ein. Die voreingestellten Preise sind Beispielwerte. Prüfe die Abrechnungseinheit und verwende den für dich geltenden Tarif.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <span class="formula">turnos/mes = usuarios × conversaciones/usuario × turnos/conversación<br>coste = turnos × [(tokens entrada × tarifa entrada + tokens salida × tarifa salida) / 1.000.000]</span>
-            <h3>Qué significa el resultado</h3>
-            <p>El resultado principal es el gasto mensual aproximado de tokens del chatbot con el patrón de uso indicado.</p>
-            <p>No incluye cargos adicionales por herramientas, búsquedas, almacenamiento, proveedores externos ni infraestructura de tu aplicación.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">Anfragen = Nutzer × Gespräche × Runden. Kosten = Anfragen × (Eingabetokens × Eingabepreis + Ausgabetokens × Ausgabepreis) ÷ 10⁶</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> 2.000 usuarios, 3 conversaciones/usuario, 5 turnos, 1.000 tokens de entrada y 200 de salida; 3 y 15 USD/M.</p><p><strong>Cálculo:</strong> 30.000 turnos; entrada 30 M × 3 = 90 USD; salida 6 M × 15 = 90 USD.</p><p><strong>Resultado:</strong> 180 USD/mes, 0,09 USD por usuario activo.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Aktive Nutzer im Monat <strong>5.000</strong></li><li>Gespräche je Nutzer <strong>4</strong></li><li>Runden je Gespräch <strong>6</strong></li><li>Eingabetokens je Runde <strong>1.400</strong></li><li>Ausgabetokens je Runde <strong>250</strong></li><li>Eingabepreis je Mio. Tokens <strong>3 USD</strong></li><li>Ausgabepreis je Mio. Tokens <strong>15 USD</strong></li></ul><p>Monatliche Modellkosten <strong>954,00 $</strong></p><ul><li>Anfragen pro Monat <strong>120.000</strong></li><li>Eingabetokens im Monat <strong>168.000.000</strong></li><li>Ausgabetokens im Monat <strong>30.000.000</strong></li><li>Kosten je Nutzer <strong>0,1908 $</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿Cómo cuento un turno?</h3><p>En esta calculadora, un turno es una respuesta del asistente que genera una llamada facturable al modelo. Si tu arquitectura hace varias llamadas internas por respuesta, aumenta el número equivalente de turnos o calcula esas llamadas aparte.</p></div><div class="faq-item"><h3 class="faq-question">¿El historial de conversación está incluido?</h3><p>Solo si lo reflejas en los tokens medios de entrada. En chatbots que reenvían mucho historial, ese promedio puede crecer con la duración de la conversación.</p></div><div class="faq-item"><h3 class="faq-question">¿Qué ocurre si uso herramientas?</h3><p>Las definiciones, llamadas y resultados pueden añadir tokens, y algunas herramientas del servidor pueden tener cargos adicionales. Inclúyelos en el presupuesto si aplican.</p></div><div class="faq-item"><h3 class="faq-question">¿Puedo usar esta estimación para fijar un precio por usuario?</h3><p>Puede servir como componente del coste variable, pero añade infraestructura, soporte, almacenamiento, margen y otros costes antes de fijar precios.</p></div><div class="faq-item"><h3 class="faq-question">¿Cómo modelo usuarios muy intensivos?</h3><p>Crea un escenario separado para ese segmento o utiliza una media ponderada. Un promedio único puede ocultar una cola de usuarios con consumo muy alto.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Was passiert bei mehr aktiven Nutzern?</h3><p>Bei unverändertem Nutzungsverhalten steigen die Gesamtkosten proportional. Der Betrag je Nutzer bleibt gleich.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie zählt eine Runde?</h3><p>Sie umfasst eine Eingabe und die Modellantwort.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Ist der Verlauf enthalten?</h3><p>Rechne den mitgesendeten Verlauf in die mittlere Eingabe ein.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Was ist mit externen Werkzeugen?</h3><p>Ergänze gesondert berechnete Gebühren zum Ergebnis.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie erfasse ich intensive Nutzer?</h3><p>Berechne Gruppen mit unterschiedlichen Gesprächszahlen einzeln.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/claude_prompt_calculator/"><span>Claude Prompt Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/claude_context_calculator/"><span>Claude Context Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/claude_token_calculator/"><span>Claude Token Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/claude_image_calculator/"><span>Claude Image Calculator</span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/claude_prompt_calculator/"><span>Claude-Prompt analysieren</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/claude_context_calculator/"><span>Claude-Kontextfenster berechnen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/claude_token_calculator/"><span>Claude-Tokens mit Reserve schätzen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/claude_image_calculator/"><span>Claude-Bildtokens schätzen</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Estimación orientativa; verifica tarifas, límites y condiciones vigentes del proveedor.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Calculadora de chatbot con Claude",
+      name: "Claude-Chatbot-Kosten schätzen",
       url: window.location.pathname
     };
 
@@ -947,7 +888,7 @@ Las tarifas se introducen manualmente para que el cálculo siga siendo válido a
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Calculadora de chatbot con Claude ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -972,15 +913,15 @@ Las tarifas se introducen manualmente para que el cálculo siga siendo válido a
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError();const u=+byId("users").value,c=+byId("conv").value,t=+byId("turns").value,i=+byId("inTok").value,o=+byId("outTok").value,ip=+byId("inPrice").value,op=+byId("outPrice").value;if([u,c,t,i,o,ip,op].some(v=>!Number.isFinite(v)||v<0))return invalidate("users","Introduce valores numéricos no negativos.");const q=u*c*t,ti=q*i,to=q*o,cost=ti/1e6*ip+to/1e6*op;setText("mainResult",formatMoney(cost));setText("requests",formatNumber(q,0));setText("inTotal",formatNumber(ti,0));setText("outTotal",formatNumber(to,0));setText("perUser",u?formatMoney(cost/u,'USD',4):formatMoney(0));}
+    function calculate(){clearError();const u=+byId("users").value,c=+byId("conv").value,t=+byId("turns").value,i=+byId("inTok").value,o=+byId("outTok").value,ip=+byId("inPrice").value,op=+byId("outPrice").value;if([u,c,t,i,o,ip,op].some(v=>!Number.isFinite(v)||v<0))return invalidate("users","Gib nur Zahlen ab null ein.");const q=u*c*t,ti=q*i,to=q*o,cost=ti/1e6*ip+to/1e6*op;setText("mainResult",formatMoney(cost));setText("requests",formatNumber(q,0));setText("inTotal",formatNumber(ti,0));setText("outTotal",formatNumber(to,0));setText("perUser",u?formatMoney(cost/u,'USD',4):formatMoney(0));}
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

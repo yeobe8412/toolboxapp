@@ -1,48 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Estima los tokens que se procesarán al crear embeddings y el coste de indexar un corpus, con una tarifa por millón de tokens introducida por ti." />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/openai_embedding_calculator/" />
+  <meta name="description" content="Berechne die Kosten für die erstmalige Vektorisierung von Dokumenten und spätere vollständige Neuindexierungen." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/openai_embedding_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/openai_embedding_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/openai_embedding_calculator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/openai_embedding_calculator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/openai_embedding_calculator/" />
-  <title>Calculadora de embeddings de OpenAI | toolbox</title>
+  <title>Kosten für OpenAI-Embeddings | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Calculadora de embeddings de OpenAI | toolbox" />
-  <meta property="og:description" content="Estima los tokens que se procesarán al crear embeddings y el coste de indexar un corpus, con una tarifa por millón de tokens introducida por ti." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/openai_embedding_calculator/" />
+  <meta property="og:title" content="Kosten für OpenAI-Embeddings" />
+  <meta property="og:description" content="Berechne die Kosten für die erstmalige Vektorisierung von Dokumenten und spätere vollständige Neuindexierungen." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/openai_embedding_calculator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Calculadora de embeddings de OpenAI | toolbox" />
-  <meta name="twitter:description" content="Estima los tokens que se procesarán al crear embeddings y el coste de indexar un corpus, con una tarifa por millón de tokens introducida por ti." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "IA, datos y tecnología", "item": "https://www.toolboxapp.cc/es/calculator/categories/ai-data-technology/" },
-          { "@type": "ListItem", "position": 3, "name": "Calculadora de embeddings de OpenAI", "item": "https://www.toolboxapp.cc/es/calculator/openai_embedding_calculator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Calculadora de embeddings de OpenAI",
-        "url": "https://www.toolboxapp.cc/es/calculator/openai_embedding_calculator/",
-        "description": "Estima los tokens que se procesarán al crear embeddings y el coste de indexar un corpus, con una tarifa por millón de tokens introducida por ti.",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Debo usar tokens del documento completo o de cada fragmento?", "acceptedAnswer": {"@type": "Answer", "text": "El coste depende del total de tokens enviado al servicio. Si la fragmentación añade solapamiento o metadatos, inclúyelos en el promedio."}}, {"@type": "Question", "name": "¿Cambiar las dimensiones del vector cambia este cálculo?", "acceptedAnswer": {"@type": "Answer", "text": "Esta calculadora se centra en el coste basado en tokens procesados. Las dimensiones pueden afectar al almacenamiento o a otros aspectos del sistema, que deben presupuestarse por separado."}}, {"@type": "Question", "name": "¿Qué ocurre si reindexo todo el corpus cada semana?", "acceptedAnswer": {"@type": "Answer", "text": "Aumenta el campo de indexaciones al número de pasadas del periodo. El coste crecerá aproximadamente de forma lineal si el corpus y la tarifa permanecen constantes."}}, {"@type": "Question", "name": "¿Incluye las consultas de búsqueda?", "acceptedAnswer": {"@type": "Answer", "text": "No. Generar el embedding de cada consulta también consume recursos y puede modelarse como otro volumen de tokens si quieres estimar operación continua."}}, {"@type": "Question", "name": "¿Por qué introducir la tarifa manualmente?", "acceptedAnswer": {"@type": "Answer", "text": "Los precios y modelos pueden cambiar. Escribir la tarifa vigente evita que una cifra fija quede obsoleta."}}]}</script>
-
+  <meta name="twitter:title" content="Kosten für OpenAI-Embeddings" />
+  <meta name="twitter:description" content="Berechne die Kosten für die erstmalige Vektorisierung von Dokumenten und spätere vollständige Neuindexierungen." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"KI, Daten & Technologie","item":"https://www.toolboxapp.cc/de/calculator/categories/ai-data-technology/"},{"@type":"ListItem","position":3,"name":"Kosten für OpenAI-Embeddings","item":"https://www.toolboxapp.cc/de/calculator/openai_embedding_calculator/"}]},{"@type":"WebApplication","name":"Kosten für OpenAI-Embeddings","description":"Berechne die Kosten für die erstmalige Vektorisierung von Dokumenten und spätere vollständige Neuindexierungen.","url":"https://www.toolboxapp.cc/de/calculator/openai_embedding_calculator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Wie zähle ich zwei Neuindexierungen nach dem Start?","acceptedAnswer":{"@type":"Answer","text":"Trage drei Durchläufe ein, wenn jedes Mal der gesamte Bestand verarbeitet wird."}},{"@type":"Question","name":"Dokument oder Abschnitt?","acceptedAnswer":{"@type":"Answer","text":"Verwende für Anzahl und Länge dieselbe Verarbeitungseinheit."}},{"@type":"Question","name":"Beeinflusst die Vektordimension den Preis?","acceptedAnswer":{"@type":"Answer","text":"In dieser Formel zählen nur Tokens und Tarif."}},{"@type":"Question","name":"Wie berücksichtige ich wöchentliche Durchläufe?","acceptedAnswer":{"@type":"Answer","text":"Trage ihre tatsächliche Anzahl im betrachteten Zeitraum ein."}},{"@type":"Question","name":"Sind spätere Suchanfragen enthalten?","acceptedAnswer":{"@type":"Answer","text":"Hier werden nur die Indexierungen kalkuliert."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -747,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -771,163 +754,123 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> / <a href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a> / Calculadora de embeddings de OpenAI
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Calculadora de embeddings de OpenAI</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Calculadora de embeddings de OpenAI a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Estima los tokens que se procesarán al crear embeddings y el coste de indexar un corpus, con una tarifa por millón de tokens introducida por ti.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Calculadora de embeddings de OpenAI">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a> / Kosten für OpenAI-Embeddings</div>
+    <div class="title-row"><h1 class="page-title">Kosten für OpenAI-Embeddings</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Kosten für OpenAI-Embeddings zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Berechne die Kosten für die erstmalige Vektorisierung von Dokumenten und spätere vollständige Neuindexierungen.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="Kosten für OpenAI-Embeddings">
       <div class="panel input-panel">
-        <h2 class="panel-title">Datos de cálculo</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="documents">Número de documentos</label><div class="input-wrap"><input class="input-control" id="documents" type="number" value="10000" min="1" max="1000000000" step="1" /><span class="suffix">docs</span></div></div><div class="field"><label for="tokensPerDoc">Tokens medios por documento</label><div class="input-wrap"><input class="input-control" id="tokensPerDoc" type="number" value="800" min="1" max="10000000" step="1" /><span class="suffix">tokens</span></div></div><div class="field"><label for="reindex">Indexaciones previstas</label><div class="input-wrap"><input class="input-control" id="reindex" type="number" value="1" min="1" max="10000" step="1" /><span class="suffix">veces</span></div></div><div class="field"><label for="embeddingRate">Tarifa por 1 M tokens</label><div class="input-wrap"><input class="input-control" id="embeddingRate" type="number" value="0.02" min="0" max="100000" step="0.000001" /><span class="suffix">USD</span></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="documents">Dokumente</label><div class="input-wrap"><input class="input-control" id="documents" type="number" value="10000" min="1" max="1000000000" step="1" /></div></div><div class="field"><label for="tokensPerDoc">Tokens je Dokument</label><div class="input-wrap"><input class="input-control" id="tokensPerDoc" type="number" value="800" min="1" max="10000000" step="1" /><span class="suffix">Tokens</span></div></div><div class="field"><label for="reindex">Indexierungen insgesamt</label><div class="input-wrap"><input class="input-control" id="reindex" type="number" value="1" min="1" max="10000" step="1" /></div></div><div class="field"><label for="embeddingRate">Preis je Mio. Tokens</label><div class="input-wrap"><input class="input-control" id="embeddingRate" type="number" value="0.02" min="0" max="100000" step="0.000001" /><span class="suffix">USD</span></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
-        <div class="ad-slot"><!-- Espacio reservado para publicidad --></div>
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
+        <div class="ad-slot"></div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Resultado estimado</div>
-            
+          <div class="result-label" id="resultLabel">Geschätzte Embedding-Kosten</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Tokens procesados</span><strong id="totalTokens">—</strong></div><div class="result-row"><span>Coste por indexación</span><strong id="costPerIndex">—</strong></div><div class="result-row"><span>Coste medio por documento</span><strong id="avgCostDoc">—</strong></div><div class="result-row"><span>Número de indexaciones</span><strong id="indexRuns">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Tokens insgesamt</span><strong id="totalTokens">—</strong></div><div class="result-row"><span>Kosten je Indexierung</span><strong id="costPerIndex">—</strong></div><div class="result-row"><span>Kosten je Dokument und Durchlauf</span><strong id="avgCostDoc">—</strong></div><div class="result-row"><span>Indexierungen</span><strong id="indexRuns">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
-        <div class="ad-slot"><!-- Espacio reservado para publicidad --></div>
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
+        <div class="ad-slot"></div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>1. Cuenta los documentos</strong><br>Introduce cuántos elementos se enviarán al modelo de embeddings.</p><p><strong>2. Estima su tamaño</strong><br>Usa el promedio de tokens después de la limpieza y fragmentación reales, no solo el tamaño del archivo original.</p><p><strong>3. Incluye reindexaciones</strong><br>Si prevés regenerar embeddings por cambios de modelo o contenido, añade el número total de pasadas.</p><p><strong>4. Introduce la tarifa vigente</strong><br>Escribe el precio por un millón de tokens del modelo de embeddings que estés presupuestando.</p><p><strong>5. Revisa coste y volumen</strong><br>El desglose muestra tanto el gasto como los tokens procesados para ayudarte a dimensionar una indexación inicial o recurrente.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Gib die mittlere Länge eines Dokuments an. Zähle die Erstindexierung als einen Durchlauf. Die voreingestellten Preise sind Beispielwerte. Prüfe die Abrechnungseinheit und verwende den für dich geltenden Tarif.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><span class="formula">tokens totales = documentos × tokens medios por documento × indexaciones</span></p><p><span class="formula">coste = tokens totales ÷ 1.000.000 × tarifa de embeddings</span></p>
-            <h3>Qué significa el resultado</h3>
-            <p>El resultado representa el coste estimado de generar embeddings para el volumen y número de indexaciones indicados.</p>
-            <p>No incluye almacenamiento del vector, transferencia, búsqueda, reranking ni generación posterior de respuestas.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">Kosten = Dokumente × Tokens je Dokument × Indexierungen × Preis ÷ 10⁶</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> 10.000 documentos, 800 tokens por documento, una indexación y 0,02 USD por millón de tokens.</p><p><strong>Cálculo:</strong> 10.000 × 800 = 8.000.000 tokens. Coste = 8.000.000 ÷ 1.000.000 × 0,02 = 0,16 USD.</p><p><strong>Resultado:</strong> 0,16 USD para esa pasada de embeddings.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Dokumente <strong>10.000</strong></li><li>Tokens je Dokument <strong>800 Tokens</strong></li><li>Indexierungen insgesamt <strong>1</strong></li><li>Preis je Mio. Tokens <strong>0,02 USD</strong></li></ul><p>Geschätzte Embedding-Kosten <strong>0,16 $</strong></p><ul><li>Tokens insgesamt <strong>8.000.000</strong></li><li>Kosten je Dokument und Durchlauf <strong>0,000016 $</strong></li><li>Indexierungen <strong>1</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿Debo usar tokens del documento completo o de cada fragmento?</h3><p>El coste depende del total de tokens enviado al servicio. Si la fragmentación añade solapamiento o metadatos, inclúyelos en el promedio.</p></div><div class="faq-item"><h3 class="faq-question">¿Cambiar las dimensiones del vector cambia este cálculo?</h3><p>Esta calculadora se centra en el coste basado en tokens procesados. Las dimensiones pueden afectar al almacenamiento o a otros aspectos del sistema, que deben presupuestarse por separado.</p></div><div class="faq-item"><h3 class="faq-question">¿Qué ocurre si reindexo todo el corpus cada semana?</h3><p>Aumenta el campo de indexaciones al número de pasadas del periodo. El coste crecerá aproximadamente de forma lineal si el corpus y la tarifa permanecen constantes.</p></div><div class="faq-item"><h3 class="faq-question">¿Incluye las consultas de búsqueda?</h3><p>No. Generar el embedding de cada consulta también consume recursos y puede modelarse como otro volumen de tokens si quieres estimar operación continua.</p></div><div class="faq-item"><h3 class="faq-question">¿Por qué introducir la tarifa manualmente?</h3><p>Los precios y modelos pueden cambiar. Escribir la tarifa vigente evita que una cifra fija quede obsoleta.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Wie zähle ich zwei Neuindexierungen nach dem Start?</h3><p>Trage drei Durchläufe ein, wenn jedes Mal der gesamte Bestand verarbeitet wird.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Dokument oder Abschnitt?</h3><p>Verwende für Anzahl und Länge dieselbe Verarbeitungseinheit.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Beeinflusst die Vektordimension den Preis?</h3><p>In dieser Formel zählen nur Tokens und Tarif.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie berücksichtige ich wöchentliche Durchläufe?</h3><p>Trage ihre tatsächliche Anzahl im betrachteten Zeitraum ein.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Sind spätere Suchanfragen enthalten?</h3><p>Hier werden nur die Indexierungen kalkuliert.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/rag_storage_calculator/"><span>RAG Storage Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/openai_rag_calculator/"><span>OpenAI RAG Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/openai_token_calculator/"><span>OpenAI Token Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/ai_model_comparison_calculator/"><span>AI Model Comparison Calculator</span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/rag_storage_calculator/"><span>Speicherbedarf für RAG berechnen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/openai_rag_calculator/"><span>OpenAI-RAG-Kosten im ersten Monat</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/openai_token_calculator/"><span>OpenAI-Tokens für einen Text schätzen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/ai_model_comparison_calculator/"><span>KI-Modelle nach Kosten, Tempo und Qualität vergleichen</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Los resultados son estimaciones orientativas. Comprueba las tarifas, límites y condiciones vigentes del servicio antes de tomar decisiones de presupuesto o arquitectura.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Calculadora de embeddings de OpenAI",
+      name: "Kosten für OpenAI-Embeddings",
       url: window.location.pathname
     };
 
@@ -945,7 +888,7 @@
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Calculadora de embeddings de OpenAI ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -970,16 +913,16 @@
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    
-function calculate(){clearError(); const d=Number(byId("documents").value),t=Number(byId("tokensPerDoc").value),x=Number(byId("reindex").value),r=Number(byId("embeddingRate").value); if([d,t,x].some(v=>!Number.isFinite(v)||v<1)||!Number.isFinite(r)||r<0)return showError("Introduce cantidades positivas y una tarifa válida."); const one=d*t,costOne=one/1e6*r,total=costOne*x;setText("mainResult",formatMoney(total,"USD",4));setText("resultLabel","coste estimado de embeddings");setText("totalTokens",formatNumber(one*x,0));setText("costPerIndex",formatMoney(costOne,"USD",4));setText("avgCostDoc",formatMoney(total/(d*x),"USD",6));setText("indexRuns",formatNumber(x,0));}
+
+function calculate(){clearError(); const d=Number(byId("documents").value),t=Number(byId("tokensPerDoc").value),x=Number(byId("reindex").value),r=Number(byId("embeddingRate").value); if([d,t,x].some(v=>!Number.isFinite(v)||v<1)||!Number.isFinite(r)||r<0)return showError("Gib positive Mengen und einen gültigen Tarif ein."); const one=d*t,costOne=one/1e6*r,total=costOne*x;setText("mainResult",formatMoney(total,"USD",4));setText("resultLabel","Geschätzte Embedding-Kosten");setText("totalTokens",formatNumber(one*x,0));setText("costPerIndex",formatMoney(costOne,"USD",4));setText("avgCostDoc",formatMoney(total/(d*x),"USD",6));setText("indexRuns",formatNumber(x,0));}
 
 
     resetButton.addEventListener("click", () => {

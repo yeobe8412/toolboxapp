@@ -1,95 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Calcula el coste de crear embeddings a partir del número de elementos, tokens por elemento, ciclos de indexación y tarifa por millón de tokens." />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/embedding_cost_estimator/" />
+  <meta name="description" content="Schätze das Budget für die Vektorisierung eines Datenbestands bei einmaliger oder wiederholter Verarbeitung." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/embedding_cost_estimator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/embedding_cost_estimator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/embedding_cost_estimator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/embedding_cost_estimator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/embedding_cost_estimator/" />
-  <title>Estimador de coste de embeddings | toolbox</title>
+  <title>Embedding-Kosten berechnen | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Estimador de coste de embeddings | toolbox" />
-  <meta property="og:description" content="Calcula el coste de crear embeddings a partir del número de elementos, tokens por elemento, ciclos de indexación y tarifa por millón de tokens." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/embedding_cost_estimator/" />
+  <meta property="og:title" content="Embedding-Kosten berechnen" />
+  <meta property="og:description" content="Schätze das Budget für die Vektorisierung eines Datenbestands bei einmaliger oder wiederholter Verarbeitung." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/embedding_cost_estimator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Estimador de coste de embeddings | toolbox" />
-  <meta name="twitter:description" content="Calcula el coste de crear embeddings a partir del número de elementos, tokens por elemento, ciclos de indexación y tarifa por millón de tokens." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "IA, datos y tecnología", "item": "https://www.toolboxapp.cc/es/calculator/categories/ai-data-technology/" },
-          { "@type": "ListItem", "position": 3, "name": "Estimador de coste de embeddings", "item": "https://www.toolboxapp.cc/es/calculator/embedding_cost_estimator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Estimador de coste de embeddings",
-        "url": "https://www.toolboxapp.cc/es/calculator/embedding_cost_estimator/",
-        "description": "Calcula el coste de crear embeddings a partir del número de elementos, tokens por elemento, ciclos de indexación y tarifa por millón de tokens.",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "¿Debo contar documentos o fragmentos?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Cuenta la unidad que realmente envías al modelo. Si un documento se divide en diez fragmentos, esos diez elementos deben quedar reflejados en el volumen."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Qué tamaño medio de fragmento conviene usar?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Mídelo en tu corpus real después de aplicar la segmentación. Una media basada solo en caracteres puede desviarse del número de tokens."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Qué significa un ciclo de generación?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Procesar una vez todo el conjunto indicado. Una reindexación completa adicional equivale a otro ciclo."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Incluye el coste de almacenar vectores?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Ese coste depende de dimensiones, metadatos, réplicas y precios del almacén vectorial y se calcula aparte."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Cómo estimo una actualización incremental?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sustituye el número total de elementos por los que realmente cambian en cada actualización o calcula por separado la carga inicial y los incrementos."
-      }
-    }
-  ]
-}
-</script>
-
+  <meta name="twitter:title" content="Embedding-Kosten berechnen" />
+  <meta name="twitter:description" content="Schätze das Budget für die Vektorisierung eines Datenbestands bei einmaliger oder wiederholter Verarbeitung." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"KI, Daten & Technologie","item":"https://www.toolboxapp.cc/de/calculator/categories/ai-data-technology/"},{"@type":"ListItem","position":3,"name":"Embedding-Kosten berechnen","item":"https://www.toolboxapp.cc/de/calculator/embedding_cost_estimator/"}]},{"@type":"WebApplication","name":"Embedding-Kosten berechnen","description":"Schätze das Budget für die Vektorisierung eines Datenbestands bei einmaliger oder wiederholter Verarbeitung.","url":"https://www.toolboxapp.cc/de/calculator/embedding_cost_estimator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Wie erfasse ich eine Teilaktualisierung?","acceptedAnswer":{"@type":"Answer","text":"Berechne nur die geänderten Elemente in einem eigenen Durchlauf."}},{"@type":"Question","name":"Welche Elemente zähle ich?","acceptedAnswer":{"@type":"Answer","text":"Verwende die tatsächlich einzeln verarbeiteten Textabschnitte."}},{"@type":"Question","name":"Wie bestimme ich die mittlere Länge?","acceptedAnswer":{"@type":"Answer","text":"Teile alle verarbeiteten Tokens eines Durchlaufs durch die Elementzahl."}},{"@type":"Question","name":"Was ist ein Durchlauf?","acceptedAnswer":{"@type":"Answer","text":"Eine vollständige Verarbeitung aller eingetragenen Elemente."}},{"@type":"Question","name":"Ist die Speicherung enthalten?","acceptedAnswer":{"@type":"Answer","text":"Die Rechnung umfasst nur die Erzeugung der Embeddings."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -794,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -818,163 +754,123 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> / <a href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a> / Estimador de coste de embeddings
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Estimador de coste de embeddings</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Estimador de coste de embeddings a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Este estimador calcula cuánto puede costar generar embeddings para documentos, fragmentos, productos u otros registros cuando el servicio factura por tokens procesados. Combina el número de elementos, su tamaño medio, la tarifa por millón de tokens y el número de veces que esperas volver a generar los vectores.<br><br>La estimación es útil para una carga inicial, una migración o un sistema que reindexa contenido con frecuencia. Separar el coste de embeddings del almacenamiento vectorial ayuda a entender qué parte del gasto procede del procesamiento y cuál de la infraestructura posterior.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Estimador de coste de embeddings">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a> / Embedding-Kosten berechnen</div>
+    <div class="title-row"><h1 class="page-title">Embedding-Kosten berechnen</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Embedding-Kosten berechnen zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Schätze das Budget für die Vektorisierung eines Datenbestands bei einmaliger oder wiederholter Verarbeitung.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="Embedding-Kosten berechnen">
       <div class="panel input-panel">
-        <h2 class="panel-title">Datos de cálculo</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="items">Elementos a vectorizar</label><div class="input-wrap"><input class="input-control" id="items" type="number" value="100000" min="0" max="10000000000" step="1" inputmode="decimal" /><span class="suffix">elementos</span></div></div><div class="field"><label for="tokensPerItem">Tokens medios por elemento</label><div class="input-wrap"><input class="input-control" id="tokensPerItem" type="number" value="450" min="0" max="10000000" step="1" inputmode="decimal" /><span class="suffix">tokens</span></div></div><div class="field"><label for="cycles">Ciclos de generación</label><div class="input-wrap"><input class="input-control" id="cycles" type="number" value="1" min="0" max="100000" step="1" inputmode="decimal" /><span class="suffix">veces</span></div></div><div class="field"><label for="rate">Precio por 1 M de tokens</label><div class="input-wrap"><input class="input-control" id="rate" type="number" value="0.1" min="0" max="1000000" step="0.0001" inputmode="decimal" /><span class="suffix">USD</span></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="items">Anzahl der Elemente</label><div class="input-wrap"><input class="input-control" id="items" type="number" value="100000" min="0" max="10000000000" step="1" inputmode="decimal" /></div></div><div class="field"><label for="tokensPerItem">Tokens je Element</label><div class="input-wrap"><input class="input-control" id="tokensPerItem" type="number" value="450" min="0" max="10000000" step="1" inputmode="decimal" /><span class="suffix">Tokens</span></div></div><div class="field"><label for="cycles">Vollständige Durchläufe</label><div class="input-wrap"><input class="input-control" id="cycles" type="number" value="1" min="0" max="100000" step="1" inputmode="decimal" /></div></div><div class="field"><label for="rate">Preis je Mio. Tokens</label><div class="input-wrap"><input class="input-control" id="rate" type="number" value="0.1" min="0" max="1000000" step="0.0001" inputmode="decimal" /><span class="suffix">USD</span></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
         <div class="ad-slot">Espacio publicitario</div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Coste de embeddings</div>
-            
+          <div class="result-label" id="resultLabel">Kosten aller Durchläufe</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Tokens por ciclo</span><strong id="tokensCycle">—</strong></div><div class="result-row"><span>Tokens procesados</span><strong id="tokensTotal">—</strong></div><div class="result-row"><span>Coste por ciclo</span><strong id="costCycle">—</strong></div><div class="result-row"><span>Coste por 1.000 elementos</span><strong id="perK">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Tokens je Durchlauf</span><strong id="tokensCycle">—</strong></div><div class="result-row"><span>Verarbeitete Tokens</span><strong id="tokensTotal">—</strong></div><div class="result-row"><span>Kosten je Durchlauf</span><strong id="costCycle">—</strong></div><div class="result-row"><span>Kosten je 1.000 Elemente</span><strong id="perK">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
         <div class="ad-slot">Espacio publicitario</div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <ol><li><strong>Cuenta los elementos.</strong> Usa el número de fragmentos que realmente enviarás al modelo de embeddings.</li><li><strong>Estima los tokens por elemento.</strong> Mide una muestra tras aplicar tu estrategia de segmentación.</li><li><strong>Indica los ciclos.</strong> Un ciclo representa procesar todo el conjunto una vez; añade más si prevés reindexaciones completas.</li><li><strong>Introduce la tarifa.</strong> Usa el precio por millón de tokens del modelo de embeddings elegido.</li><li><strong>Revisa el coste por ciclo.</strong> Esta cifra ayuda a valorar la frecuencia asumible de reindexación.</li></ol>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Verwende die Anzahl der Textabschnitte nach der Aufteilung und ihre durchschnittliche Tokenlänge. Zähle jeden vollständigen Durchlauf mit. Die voreingestellten Preise sind Beispielwerte. Prüfe die Abrechnungseinheit und verwende den für dich geltenden Tarif.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <span class="formula">Tokens procesados = elementos × tokens por elemento × ciclos<br>Coste = tokens procesados / 1.000.000 × tarifa</span><p>La fórmula supone que todos los elementos se vuelven a procesar en cada ciclo. Si tu sistema solo reindexa contenido nuevo o modificado, usa el número de elementos realmente afectados.</p>
-            <h3>Qué significa el resultado</h3>
-            <p>El total estima el gasto de creación de embeddings para el volumen y frecuencia indicados.</p>
-            <p>El almacenamiento y las consultas del índice vectorial no están incluidos.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">Kosten = Elemente × Tokens je Element × Durchläufe × Tokenpreis ÷ 1.000.000</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> 100.000 fragmentos, 450 tokens por fragmento, 1 ciclo y 0,10 USD por millón.</p><p><strong>Cálculo:</strong> 100.000 × 450 = 45.000.000 tokens; 45 × 0,10 = 4,50 USD.</p><p><strong>Resultado:</strong> 4,50 USD por una indexación completa.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Anzahl der Elemente <strong>100.000</strong></li><li>Tokens je Element <strong>450 Tokens</strong></li><li>Vollständige Durchläufe <strong>1</strong></li><li>Preis je Mio. Tokens <strong>0,1 USD</strong></li></ul><p>Kosten aller Durchläufe <strong>4,50 $</strong></p><ul><li>Tokens je Durchlauf <strong>45.000.000</strong></li><li>Verarbeitete Tokens <strong>45.000.000</strong></li><li>Kosten je 1.000 Elemente <strong>0,05 $</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿Debo contar documentos o fragmentos?</h3><p>Cuenta la unidad que realmente envías al modelo. Si un documento se divide en diez fragmentos, esos diez elementos deben quedar reflejados en el volumen.</p></div><div class="faq-item"><h3 class="faq-question">¿Qué tamaño medio de fragmento conviene usar?</h3><p>Mídelo en tu corpus real después de aplicar la segmentación. Una media basada solo en caracteres puede desviarse del número de tokens.</p></div><div class="faq-item"><h3 class="faq-question">¿Qué significa un ciclo de generación?</h3><p>Procesar una vez todo el conjunto indicado. Una reindexación completa adicional equivale a otro ciclo.</p></div><div class="faq-item"><h3 class="faq-question">¿Incluye el coste de almacenar vectores?</h3><p>No. Ese coste depende de dimensiones, metadatos, réplicas y precios del almacén vectorial y se calcula aparte.</p></div><div class="faq-item"><h3 class="faq-question">¿Cómo estimo una actualización incremental?</h3><p>Sustituye el número total de elementos por los que realmente cambian en cada actualización o calcula por separado la carga inicial y los incrementos.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Wie erfasse ich eine Teilaktualisierung?</h3><p>Berechne nur die geänderten Elemente in einem eigenen Durchlauf.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Welche Elemente zähle ich?</h3><p>Verwende die tatsächlich einzeln verarbeiteten Textabschnitte.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie bestimme ich die mittlere Länge?</h3><p>Teile alle verarbeiteten Tokens eines Durchlaufs durch die Elementzahl.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Was ist ein Durchlauf?</h3><p>Eine vollständige Verarbeitung aller eingetragenen Elemente.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Ist die Speicherung enthalten?</h3><p>Die Rechnung umfasst nur die Erzeugung der Embeddings.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/vector_database_cost_estimator/"><span>Vector Database Cost Estimator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/rag_storage_calculator/"><span>RAG Storage Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/openai_embedding_calculator/"><span>OpenAI Embedding Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/ai_token_cost_estimator/"><span>AI Token Cost Estimator</span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/vector_database_cost_estimator/"><span>Kosten einer Vektordatenbank</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/rag_storage_calculator/"><span>Speicherbedarf für RAG berechnen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/openai_embedding_calculator/"><span>Kosten für OpenAI-Embeddings</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/ai_token_cost_estimator/"><span>KI-Tokenkosten berechnen</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Las estimaciones dependen de los datos y tarifas introducidos.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Estimador de coste de embeddings",
+      name: "Embedding-Kosten berechnen",
       url: window.location.pathname
     };
 
@@ -992,7 +888,7 @@
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Estimador de coste de embeddings ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -1017,15 +913,15 @@
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError(); const n=optionalNumber("items"),t=optionalNumber("tokensPerItem"),c=optionalNumber("cycles"),r=optionalNumber("rate"); if([n,t,c,r].some(v=>!Number.isFinite(v)||v<0)) return showError("Introduce valores válidos iguales o mayores que cero."); const one=n*t,all=one*c,total=all/1e6*r; setText("mainResult",formatMoney(total)); setText("tokensCycle",formatNumber(one,0)); setText("tokensTotal",formatNumber(all,0)); setText("costCycle",formatMoney(one/1e6*r)); setText("perK",formatMoney(n?total/n*1000:0));}
+    function calculate(){clearError(); const n=optionalNumber("items"),t=optionalNumber("tokensPerItem"),c=optionalNumber("cycles"),r=optionalNumber("rate"); if([n,t,c,r].some(v=>!Number.isFinite(v)||v<0)) return showError("Gib gültige Werte ab null ein."); const one=n*t,all=one*c,total=all/1e6*r; setText("mainResult",formatMoney(total)); setText("tokensCycle",formatNumber(one,0)); setText("tokensTotal",formatNumber(all,0)); setText("costCycle",formatMoney(one/1e6*r)); setText("perK",formatMoney(n?total/n*1000:0));}
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

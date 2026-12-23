@@ -1,95 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Reparte facturas de electricidad, agua, gas, internet y otros suministros entre varias personas con reparto igual o ponderado." />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/utility_bill_split_calculator/" />
+  <meta name="description" content="Teile eine gemeinsame Rechnung nach Verbrauch oder Nutzungsanteilen auf und vergleiche den Betrag mit einer gleichmäßigen Verteilung." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/utility_bill_split_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/utility_bill_split_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/utility_bill_split_calculator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/utility_bill_split_calculator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/utility_bill_split_calculator/" />
-  <title>Calculadora para repartir facturas de suministros | toolbox</title>
+  <title>Nebenkosten aufteilen | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Calculadora para repartir facturas de suministros | toolbox" />
-  <meta property="og:description" content="Reparte facturas de electricidad, agua, gas, internet y otros suministros entre varias personas con reparto igual o ponderado." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/utility_bill_split_calculator/" />
+  <meta property="og:title" content="Nebenkosten aufteilen" />
+  <meta property="og:description" content="Teile eine gemeinsame Rechnung nach Verbrauch oder Nutzungsanteilen auf und vergleiche den Betrag mit einer gleichmäßigen Verteilung." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/utility_bill_split_calculator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Calculadora para repartir facturas de suministros | toolbox" />
-  <meta name="twitter:description" content="Reparte facturas de electricidad, agua, gas, internet y otros suministros entre varias personas con reparto igual o ponderado." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "Hogar y vida cotidiana", "item": "https://www.toolboxapp.cc/es/calculator/categories/home-everyday-life/" },
-          { "@type": "ListItem", "position": 3, "name": "Calculadora para repartir facturas de suministros", "item": "https://www.toolboxapp.cc/es/calculator/utility_bill_split_calculator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Calculadora para repartir facturas de suministros",
-        "url": "https://www.toolboxapp.cc/es/calculator/utility_bill_split_calculator/",
-        "description": "Reparte facturas de electricidad, agua, gas, internet y otros suministros entre varias personas con reparto igual o ponderado.",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "¿Qué significa usar un peso de 1?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Es una participación estándar. Si todas las personas usan peso 1, el reparto ponderado coincide con un reparto a partes iguales."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Puedo repartir solo una parte de las facturas?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí. Introduce únicamente la suma de los conceptos que queréis compartir y deja fuera los gastos individuales."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Qué ocurre si una persona estuvo menos días en la vivienda?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Puedes reflejarlo reduciendo su peso en proporción al tiempo acordado, siempre que todos utilicéis el mismo criterio."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿La calculadora redondea los pagos?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "La visualización se muestra con céntimos. Si repartís varios importes por separado, puede aparecer una diferencia mínima por redondeo."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿En qué se diferencia de repartir el alquiler?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Los suministros suelen variar por consumo y periodo, mientras que el alquiler parte de una renta fija y puede repartirse con otros criterios como tamaño de habitación."
-      }
-    }
-  ]
-}
-</script>
-
+  <meta name="twitter:title" content="Nebenkosten aufteilen" />
+  <meta name="twitter:description" content="Teile eine gemeinsame Rechnung nach Verbrauch oder Nutzungsanteilen auf und vergleiche den Betrag mit einer gleichmäßigen Verteilung." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Haushalt & Alltag","item":"https://www.toolboxapp.cc/de/calculator/categories/home-everyday-life/"},{"@type":"ListItem","position":3,"name":"Nebenkosten aufteilen","item":"https://www.toolboxapp.cc/de/calculator/utility_bill_split_calculator/"}]},{"@type":"WebApplication","name":"Nebenkosten aufteilen","description":"Teile eine gemeinsame Rechnung nach Verbrauch oder Nutzungsanteilen auf und vergleiche den Betrag mit einer gleichmäßigen Verteilung.","url":"https://www.toolboxapp.cc/de/calculator/utility_bill_split_calculator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Welche Gewichte eignen sich bei unterschiedlicher Wohndauer?","acceptedAnswer":{"@type":"Answer","text":"Nutze deine Anwesenheitstage und die Summe der Anwesenheitstage aller anderen als Gewichte."}},{"@type":"Question","name":"Was bedeutet das Gewicht 1?","acceptedAnswer":{"@type":"Answer","text":"Es ist eine relative Einheit, deren Anteil von den übrigen Gewichten abhängt."}},{"@type":"Question","name":"Kann ich nur einen Teilbetrag aufteilen?","acceptedAnswer":{"@type":"Answer","text":"Trage nur den gemeinsam zu zahlenden Betrag ein."}},{"@type":"Question","name":"Wie behandle ich Rundungen?","acceptedAnswer":{"@type":"Answer","text":"Vergleiche die Summe der Centbeträge mit der Rechnung und gleiche eine Restdifferenz aus."}},{"@type":"Question","name":"Was zeigt der gleiche Anteil?","acceptedAnswer":{"@type":"Answer","text":"Den Betrag je Person ohne Gewichtung."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -794,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -818,175 +754,128 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> / <a href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a> / Calculadora para repartir facturas de suministros
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Calculadora para repartir facturas de suministros</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Calculadora para repartir facturas de suministros a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Esta calculadora reparte el importe total de los suministros de una vivienda entre las personas que comparten los gastos. Permite usar un reparto a partes iguales o ajustar la contribución según un peso relativo, por ejemplo cuando una persona ocupa una habitación más grande o permanece más días en casa.</p><p class="intro">Es útil para pisos compartidos, parejas o familias que quieren convertir varias facturas en una cuota clara por persona. El resultado muestra cuánto corresponde pagar a cada participante y ayuda a documentar un criterio de reparto antes de hacer transferencias o saldar cuentas.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Calculadora para repartir facturas de suministros">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a> / Nebenkosten aufteilen</div>
+    <div class="title-row"><h1 class="page-title">Nebenkosten aufteilen</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Nebenkosten aufteilen zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Teile eine gemeinsame Rechnung nach Verbrauch oder Nutzungsanteilen auf und vergleiche den Betrag mit einer gleichmäßigen Verteilung.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="Nebenkosten aufteilen">
       <div class="panel input-panel">
-        <h2 class="panel-title">Datos de cálculo</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="total">Total de facturas</label><div class="input-wrap"><input class="input-control" id="total" type="number" value="180" min="0" max="100000" step="0.01" inputmode="decimal" /><span class="suffix">€</span></div></div>
-<div class="field"><label for="people">Número de personas</label><div class="input-wrap"><input class="input-control" id="people" type="number" value="3" min="1" max="50" step="1" inputmode="decimal" /></div></div>
-<div class="field"><label for="weight">Peso de esta persona</label><div class="input-wrap"><input class="input-control" id="weight" type="number" value="1" min="0" max="20" step="0.1" inputmode="decimal" /></div></div>
-<div class="field"><label for="otherWeight">Peso conjunto de las demás personas</label><div class="input-wrap"><input class="input-control" id="otherWeight" type="number" value="2" min="0" max="100" step="0.1" inputmode="decimal" /></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="total">Rechnungsbetrag</label><div class="input-wrap"><input class="input-control" id="total" type="number" value="180" min="0" max="100000" step="0.01" inputmode="decimal" /><span class="suffix">€</span></div></div>
+<div class="field"><label for="people">Personen</label><div class="input-wrap"><input class="input-control" id="people" type="number" value="3" min="1" max="50" step="1" inputmode="decimal" /></div></div>
+<div class="field"><label for="weight">Eigenes Gewicht</label><div class="input-wrap"><input class="input-control" id="weight" type="number" value="1" min="0" max="20" step="0.1" inputmode="decimal" /></div></div>
+<div class="field"><label for="otherWeight">Gesamtgewicht der übrigen Personen</label><div class="input-wrap"><input class="input-control" id="otherWeight" type="number" value="2" min="0" max="100" step="0.1" inputmode="decimal" /></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Estimación calculada</div>
-            
+          <div class="result-label" id="resultLabel">Eigener Kostenanteil</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Reparto igual por persona</span><strong id="equalShare">—</strong></div>
-<div class="result-row"><span>Cuota según peso</span><strong id="selectedShare">—</strong></div>
-<div class="result-row"><span>Importe para las demás personas</span><strong id="othersShare">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Bei gleicher Aufteilung pro Person</span><strong id="equalShare">—</strong></div>
+<div class="result-row"><span>Gewichteter Anteil</span><strong id="selectedShare">—</strong></div>
+<div class="result-row"><span>Restbetrag für alle anderen</span><strong id="othersShare">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>1. Suma las facturas</strong><br>Introduce el total del periodo que quieres repartir, incluyendo solo los conceptos que realmente compartiréis.</p><p><strong>2. Indica cuántas personas participan</strong><br>Usa el número total de personas para ver también la referencia de un reparto completamente igual.</p><p><strong>3. Define el peso de tu cuota</strong><br>Un peso de 1 representa una parte estándar. Un peso de 1,5 asigna una parte un 50 % mayor que una parte de peso 1.</p><p><strong>4. Añade el peso de los demás</strong><br>Introduce la suma de los pesos del resto de participantes. Si todos pesan 1, será igual al número de personas restantes.</p><p><strong>5. Revisa la cuota</strong><br>Compara la cuota ponderada con el reparto igual antes de acordar el pago.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Gib dein Gewicht und die Summe der Gewichte aller anderen Personen ein. Für den Vergleich nach Köpfen benötigst du die Gesamtzahl der Personen.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <span class="formula">Cuota seleccionada = Total × Peso individual ÷ (Peso individual + Peso de los demás)</span><p>El reparto igual de referencia se calcula como Total ÷ Número de personas. Los pesos no tienen unidad: solo expresan la proporción relativa del gasto que asume cada parte.</p>
-            <h3>Qué significa el resultado</h3>
-            <p>La cifra principal es la parte del total asignada a la persona cuyo peso has introducido. El resto del importe corresponde al conjunto de las demás personas.</p>
-            <p>La calculadora no determina qué criterio es jurídicamente exigible; aplica únicamente la proporción que introduzcas.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">Eigener Anteil = Rechnungsbetrag × eigenes Gewicht ÷ Summe aller Gewichte</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> facturas de 240 €, una persona con peso 1,5 y el resto con peso conjunto 2,5.</p><p><strong>Cálculo:</strong> 240 × 1,5 ÷ (1,5 + 2,5) = 90 €.</p><p><strong>Resultado:</strong> esa persona paga 90 € y las demás, en conjunto, 150 €.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Rechnungsbetrag <strong>180 €</strong></li><li>Personen <strong>3</strong></li><li>Eigenes Gewicht <strong>1</strong></li><li>Gesamtgewicht der übrigen Personen <strong>2</strong></li></ul><p>Eigener Kostenanteil <strong>60,00 €</strong></p><ul><li>Restbetrag für alle anderen <strong>120,00 €</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿Qué significa usar un peso de 1?</h3><p>Es una participación estándar. Si todas las personas usan peso 1, el reparto ponderado coincide con un reparto a partes iguales.</p></div>
-<div class="faq-item"><h3 class="faq-question">¿Puedo repartir solo una parte de las facturas?</h3><p>Sí. Introduce únicamente la suma de los conceptos que queréis compartir y deja fuera los gastos individuales.</p></div>
-<div class="faq-item"><h3 class="faq-question">¿Qué ocurre si una persona estuvo menos días en la vivienda?</h3><p>Puedes reflejarlo reduciendo su peso en proporción al tiempo acordado, siempre que todos utilicéis el mismo criterio.</p></div>
-<div class="faq-item"><h3 class="faq-question">¿La calculadora redondea los pagos?</h3><p>La visualización se muestra con céntimos. Si repartís varios importes por separado, puede aparecer una diferencia mínima por redondeo.</p></div>
-<div class="faq-item"><h3 class="faq-question">¿En qué se diferencia de repartir el alquiler?</h3><p>Los suministros suelen variar por consumo y periodo, mientras que el alquiler parte de una renta fija y puede repartirse con otros criterios como tamaño de habitación.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Welche Gewichte eignen sich bei unterschiedlicher Wohndauer?</h3><p>Nutze deine Anwesenheitstage und die Summe der Anwesenheitstage aller anderen als Gewichte.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Was bedeutet das Gewicht 1?</h3><p>Es ist eine relative Einheit, deren Anteil von den übrigen Gewichten abhängt.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Kann ich nur einen Teilbetrag aufteilen?</h3><p>Trage nur den gemeinsam zu zahlenden Betrag ein.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie behandle ich Rundungen?</h3><p>Vergleiche die Summe der Centbeträge mit der Rechnung und gleiche eine Restdifferenz aus.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Was zeigt der gleiche Anteil?</h3><p>Den Betrag je Person ohne Gewichtung.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/internet_bill_split_calculator/"><span>Internet Bill Split Calculator</span><span aria-hidden="true">→</span></a>
-<a class="related-link" href="/es/calculator/home_utility_calculator/"><span>Home Utility Calculator</span><span aria-hidden="true">→</span></a>
-<a class="related-link" href="/es/calculator/roommate_rent_split_calculator/"><span>Roommate Rent Split Calculator</span><span aria-hidden="true">→</span></a>
-<a class="related-link" href="/es/calculator/home_bill_calculator/"><span>Home Bill Calculator</span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/internet_bill_split_calculator/"><span>Internetrechnung anteilig aufteilen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/home_utility_calculator/"><span>Nebenkosten im Haushalt</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/roommate_rent_split_calculator/"><span>WG-Miete aufteilen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/home_bill_calculator/"><span>Haushaltsrechnungen</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Los resultados son estimaciones orientativas basadas en los datos introducidos.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Calculadora para repartir facturas de suministros",
+      name: "Nebenkosten aufteilen",
       url: window.location.pathname
     };
 
@@ -1004,7 +893,7 @@
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Calculadora para repartir facturas de suministros ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -1029,15 +918,15 @@
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError();const total=Number(byId("total").value),people=Number(byId("people").value),w=Number(byId("weight").value),ow=Number(byId("otherWeight").value);if(!finite(total)||total<0)return invalidate("total","Introduce un total válido.");if(!Number.isInteger(people)||people<1)return invalidate("people","El número de personas debe ser un entero positivo.");if(!finite(w)||!finite(ow)||w<0||ow<0||w+ow<=0)return invalidate("weight","Los pesos deben sumar más de cero.");const equal=total/people,selected=total*w/(w+ow),others=total-selected;setText("mainResult",formatMoney(selected,"EUR"));setText("equalShare",formatMoney(equal,"EUR"));setText("selectedShare",formatMoney(selected,"EUR"));setText("othersShare",formatMoney(others,"EUR"));}
+    function calculate(){clearError();const total=Number(byId("total").value),people=Number(byId("people").value),w=Number(byId("weight").value),ow=Number(byId("otherWeight").value);if(!finite(total)||total<0)return invalidate("total","Gib einen gültigen Gesamtbetrag ein.");if(!Number.isInteger(people)||people<1)return invalidate("people","Gib eine positive ganze Personenzahl ein.");if(!finite(w)||!finite(ow)||w<0||ow<0||w+ow<=0)return invalidate("weight","Die Gewichte dürfen nicht negativ sein und müssen zusammen mehr als null ergeben.");const equal=total/people,selected=total*w/(w+ow),others=total-selected;setText("mainResult",formatMoney(selected,"EUR"));setText("equalShare",formatMoney(equal,"EUR"));setText("selectedShare",formatMoney(selected,"EUR"));setText("othersShare",formatMoney(others,"EUR"));}
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

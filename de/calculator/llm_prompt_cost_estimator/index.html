@@ -1,95 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Calcula cuánto cuestan los prompts y las respuestas de un LLM con volumen, longitud media y tarifas por token configurables." />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/llm_prompt_cost_estimator/" />
+  <meta name="description" content="Vergleiche Prompt-Varianten über viele Ausführungen hinweg und schätze den Effekt kürzerer Anweisungen." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/llm_prompt_cost_estimator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/llm_prompt_cost_estimator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/llm_prompt_cost_estimator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/llm_prompt_cost_estimator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/llm_prompt_cost_estimator/" />
-  <title>Estimador de coste de prompts para LLM | toolbox</title>
+  <title>Kosten eines LLM-Prompts | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Estimador de coste de prompts para LLM | toolbox" />
-  <meta property="og:description" content="Calcula cuánto cuestan los prompts y las respuestas de un LLM con volumen, longitud media y tarifas por token configurables." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/llm_prompt_cost_estimator/" />
+  <meta property="og:title" content="Kosten eines LLM-Prompts" />
+  <meta property="og:description" content="Vergleiche Prompt-Varianten über viele Ausführungen hinweg und schätze den Effekt kürzerer Anweisungen." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/llm_prompt_cost_estimator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Estimador de coste de prompts para LLM | toolbox" />
-  <meta name="twitter:description" content="Calcula cuánto cuestan los prompts y las respuestas de un LLM con volumen, longitud media y tarifas por token configurables." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "IA, datos y tecnología", "item": "https://www.toolboxapp.cc/es/calculator/categories/ai-data-technology/" },
-          { "@type": "ListItem", "position": 3, "name": "Estimador de coste de prompts para LLM", "item": "https://www.toolboxapp.cc/es/calculator/llm_prompt_cost_estimator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Estimador de coste de prompts para LLM",
-        "url": "https://www.toolboxapp.cc/es/calculator/llm_prompt_cost_estimator/",
-        "description": "Calcula cuánto cuestan los prompts y las respuestas de un LLM con volumen, longitud media y tarifas por token configurables.",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "¿Debo contar el prompt del sistema?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí, cuando se envía y se factura como parte de la entrada. Incluye también contexto o ejemplos que acompañen de forma habitual a cada llamada."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Cómo estimo tokens si el prompt cambia en cada ejecución?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Usa una media de una muestra representativa o calcula varios escenarios. La variabilidad grande se entiende mejor separando casos cortos y largos."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Tiene sentido optimizar solo el prompt de entrada?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No siempre. Una instrucción más clara puede aumentar ligeramente la entrada y reducir salidas innecesarias o reintentos, por lo que conviene observar el coste total."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Puedo usarlo para una cadena de varios prompts?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí. Suma tokens de entrada y salida de todas las llamadas que componen una ejecución o calcula cada paso por separado."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿En qué se diferencia del calculador de longitud de prompt?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "La longitud de prompt mide tamaño; este estimador convierte ese tamaño, junto con el volumen y la salida, en un coste monetario."
-      }
-    }
-  ]
-}
-</script>
-
+  <meta name="twitter:title" content="Kosten eines LLM-Prompts" />
+  <meta name="twitter:description" content="Vergleiche Prompt-Varianten über viele Ausführungen hinweg und schätze den Effekt kürzerer Anweisungen." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"KI, Daten & Technologie","item":"https://www.toolboxapp.cc/de/calculator/categories/ai-data-technology/"},{"@type":"ListItem","position":3,"name":"Kosten eines LLM-Prompts","item":"https://www.toolboxapp.cc/de/calculator/llm_prompt_cost_estimator/"}]},{"@type":"WebApplication","name":"Kosten eines LLM-Prompts","description":"Vergleiche Prompt-Varianten über viele Ausführungen hinweg und schätze den Effekt kürzerer Anweisungen.","url":"https://www.toolboxapp.cc/de/calculator/llm_prompt_cost_estimator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Wie messe ich die Ersparnis einer kürzeren Vorlage?","acceptedAnswer":{"@type":"Answer","text":"Ändere nur die Prompt-Länge und vergleiche die beiden Gesamtbeträge."}},{"@type":"Question","name":"Zählt die Systemanweisung?","acceptedAnswer":{"@type":"Answer","text":"Nimm alle abgerechneten Eingabetokens auf."}},{"@type":"Question","name":"Wie behandle ich wechselnde Vorlagen?","acceptedAnswer":{"@type":"Answer","text":"Nutze den Mittelwert aus repräsentativen Läufen."}},{"@type":"Question","name":"Wann lohnt eine kürzere Antwort?","acceptedAnswer":{"@type":"Answer","text":"Besonders bei einem hohen Anteil der Ausgabekosten."}},{"@type":"Question","name":"Wie erfasse ich eine Prompt-Kette?","acceptedAnswer":{"@type":"Answer","text":"Addiere die Eingaben und Ausgaben aller Schritte mit gleichem Tarif."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -794,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -818,163 +754,123 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> / <a href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a> / Estimador de coste de prompts para LLM
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Estimador de coste de prompts para LLM</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Estimador de coste de prompts para LLM a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Este estimador se centra en el coste que genera un diseño de prompt cuando se ejecuta repetidamente. Permite separar los tokens de instrucciones y contexto enviados al modelo de los tokens de respuesta, y proyectar el gasto para un número concreto de ejecuciones.<br><br>Resulta útil al optimizar prompts largos, comparar versiones con más o menos contexto o estimar el impacto económico de una cadena que se ejecuta miles de veces. Como las tarifas dependen del modelo, los precios se introducen manualmente.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Estimador de coste de prompts para LLM">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a> / Kosten eines LLM-Prompts</div>
+    <div class="title-row"><h1 class="page-title">Kosten eines LLM-Prompts</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Kosten eines LLM-Prompts zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Vergleiche Prompt-Varianten über viele Ausführungen hinweg und schätze den Effekt kürzerer Anweisungen.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="Kosten eines LLM-Prompts">
       <div class="panel input-panel">
-        <h2 class="panel-title">Datos de cálculo</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="runs">Ejecuciones del prompt</label><div class="input-wrap"><input class="input-control" id="runs" type="number" value="50000" min="0" max="1000000000" step="1" inputmode="decimal" /><span class="suffix">ejecuciones</span></div></div><div class="field"><label for="promptTokens">Tokens de prompt por ejecución</label><div class="input-wrap"><input class="input-control" id="promptTokens" type="number" value="650" min="0" max="10000000" step="1" inputmode="decimal" /><span class="suffix">tokens</span></div></div><div class="field"><label for="outputTokens">Tokens de salida por ejecución</label><div class="input-wrap"><input class="input-control" id="outputTokens" type="number" value="180" min="0" max="10000000" step="1" inputmode="decimal" /><span class="suffix">tokens</span></div></div><div class="field"><label for="inputRate">Precio de entrada por 1 M de tokens</label><div class="input-wrap"><input class="input-control" id="inputRate" type="number" value="2" min="0" max="1000000" step="0.0001" inputmode="decimal" /><span class="suffix">USD</span></div></div><div class="field"><label for="outputRate">Precio de salida por 1 M de tokens</label><div class="input-wrap"><input class="input-control" id="outputRate" type="number" value="8" min="0" max="1000000" step="0.0001" inputmode="decimal" /><span class="suffix">USD</span></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="runs">Ausführungen</label><div class="input-wrap"><input class="input-control" id="runs" type="number" value="50000" min="0" max="1000000000" step="1" inputmode="decimal" /></div></div><div class="field"><label for="promptTokens">Prompt-Tokens je Lauf</label><div class="input-wrap"><input class="input-control" id="promptTokens" type="number" value="650" min="0" max="10000000" step="1" inputmode="decimal" /><span class="suffix">Tokens</span></div></div><div class="field"><label for="outputTokens">Antworttokens je Lauf</label><div class="input-wrap"><input class="input-control" id="outputTokens" type="number" value="180" min="0" max="10000000" step="1" inputmode="decimal" /><span class="suffix">Tokens</span></div></div><div class="field"><label for="inputRate">Eingabepreis je Mio. Tokens</label><div class="input-wrap"><input class="input-control" id="inputRate" type="number" value="2" min="0" max="1000000" step="0.0001" inputmode="decimal" /><span class="suffix">USD</span></div></div><div class="field"><label for="outputRate">Ausgabepreis je Mio. Tokens</label><div class="input-wrap"><input class="input-control" id="outputRate" type="number" value="8" min="0" max="1000000" step="0.0001" inputmode="decimal" /><span class="suffix">USD</span></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
         <div class="ad-slot">Espacio publicitario</div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Coste del prompt</div>
-            
+          <div class="result-label" id="resultLabel">Kosten aller Ausführungen</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Coste de entrada</span><strong id="inputCost">—</strong></div><div class="result-row"><span>Coste de salida</span><strong id="outputCost">—</strong></div><div class="result-row"><span>Coste por ejecución</span><strong id="perRun">—</strong></div><div class="result-row"><span>Tokens procesados</span><strong id="totalTokens">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Kosten der Prompts</span><strong id="inputCost">—</strong></div><div class="result-row"><span>Kosten der Antworten</span><strong id="outputCost">—</strong></div><div class="result-row"><span>Kosten je Ausführung</span><strong id="perRun">—</strong></div><div class="result-row"><span>Tokenverbrauch</span><strong id="totalTokens">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
         <div class="ad-slot">Espacio publicitario</div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <ol><li><strong>Cuenta las ejecuciones.</strong> Indica cuántas veces se enviará el prompt en el periodo analizado.</li><li><strong>Mide el prompt.</strong> Introduce sus tokens medios incluyendo instrucciones, variables y contexto añadido.</li><li><strong>Estima la respuesta.</strong> Añade los tokens de salida habituales por ejecución.</li><li><strong>Introduce las tarifas.</strong> Usa el precio de entrada y salida del LLM elegido.</li><li><strong>Compara versiones.</strong> Reduce o amplía el prompt y observa el efecto sobre el coste total y unitario.</li></ol>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Zähle den wiederkehrenden Teil des Prompts bei jeder Ausführung mit. Verwende für die Antwort eine realistische Durchschnittslänge. Die voreingestellten Preise sind Beispielwerte. Prüfe die Abrechnungseinheit und verwende den für dich geltenden Tarif.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <span class="formula">Coste = ejecuciones × (tokens prompt × tarifa entrada + tokens salida × tarifa salida) / 1.000.000</span><p>El cálculo supone que los tamaños indicados son promedios. En cadenas con varios pasos, puedes sumar los tokens de todas las llamadas de una ejecución o calcular cada paso por separado.</p>
-            <h3>Qué significa el resultado</h3>
-            <p>El coste total muestra el impacto económico del prompt a la escala de uso indicada.</p>
-            <p>Optimizar tokens no debe hacerse a costa de eliminar contexto necesario para la calidad o seguridad de la tarea.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">Kosten = Läufe × (Prompt-Tokens × Eingabepreis + Antworttokens × Ausgabepreis) ÷ 1.000.000</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> 50.000 ejecuciones, 650 tokens de prompt, 180 de salida, tarifas de 2 y 8 USD por millón.</p><p><strong>Cálculo:</strong> entrada = 32,5 M × 2 = 65 USD; salida = 9 M × 8 = 72 USD.</p><p><strong>Resultado:</strong> 137 USD, o unos 0,00274 USD por ejecución.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Ausführungen <strong>50.000</strong></li><li>Prompt-Tokens je Lauf <strong>650 Tokens</strong></li><li>Antworttokens je Lauf <strong>180 Tokens</strong></li><li>Eingabepreis je Mio. Tokens <strong>2 USD</strong></li><li>Ausgabepreis je Mio. Tokens <strong>8 USD</strong></li></ul><p>Kosten aller Ausführungen <strong>137,00 $</strong></p><ul><li>Kosten der Prompts <strong>65,00 $</strong></li><li>Kosten der Antworten <strong>72,00 $</strong></li><li>Kosten je Ausführung <strong>0,00274 $</strong></li><li>Tokenverbrauch <strong>41.500.000</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿Debo contar el prompt del sistema?</h3><p>Sí, cuando se envía y se factura como parte de la entrada. Incluye también contexto o ejemplos que acompañen de forma habitual a cada llamada.</p></div><div class="faq-item"><h3 class="faq-question">¿Cómo estimo tokens si el prompt cambia en cada ejecución?</h3><p>Usa una media de una muestra representativa o calcula varios escenarios. La variabilidad grande se entiende mejor separando casos cortos y largos.</p></div><div class="faq-item"><h3 class="faq-question">¿Tiene sentido optimizar solo el prompt de entrada?</h3><p>No siempre. Una instrucción más clara puede aumentar ligeramente la entrada y reducir salidas innecesarias o reintentos, por lo que conviene observar el coste total.</p></div><div class="faq-item"><h3 class="faq-question">¿Puedo usarlo para una cadena de varios prompts?</h3><p>Sí. Suma tokens de entrada y salida de todas las llamadas que componen una ejecución o calcula cada paso por separado.</p></div><div class="faq-item"><h3 class="faq-question">¿En qué se diferencia del calculador de longitud de prompt?</h3><p>La longitud de prompt mide tamaño; este estimador convierte ese tamaño, junto con el volumen y la salida, en un coste monetario.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Wie messe ich die Ersparnis einer kürzeren Vorlage?</h3><p>Ändere nur die Prompt-Länge und vergleiche die beiden Gesamtbeträge.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Zählt die Systemanweisung?</h3><p>Nimm alle abgerechneten Eingabetokens auf.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie behandle ich wechselnde Vorlagen?</h3><p>Nutze den Mittelwert aus repräsentativen Läufen.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wann lohnt eine kürzere Antwort?</h3><p>Besonders bei einem hohen Anteil der Ausgabekosten.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie erfasse ich eine Prompt-Kette?</h3><p>Addiere die Eingaben und Ausgaben aller Schritte mit gleichem Tarif.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/prompt_length_calculator/"><span>Prompt Length Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/ai_token_cost_estimator/"><span>AI Token Cost Estimator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/context_window_calculator/"><span>Context Window Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/ai_model_comparison_calculator/"><span>AI Model Comparison Calculator</span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/prompt_length_calculator/"><span>Prompt-Länge in Tokens schätzen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/ai_token_cost_estimator/"><span>KI-Tokenkosten berechnen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/context_window_calculator/"><span>Freies Kontextfenster berechnen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/ai_model_comparison_calculator/"><span>KI-Modelle nach Kosten, Tempo und Qualität vergleichen</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Las estimaciones dependen de los datos y tarifas introducidos.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Estimador de coste de prompts para LLM",
+      name: "Kosten eines LLM-Prompts",
       url: window.location.pathname
     };
 
@@ -992,7 +888,7 @@
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Estimador de coste de prompts para LLM ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -1017,15 +913,15 @@
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError(); const n=optionalNumber("runs"),p=optionalNumber("promptTokens"),o=optionalNumber("outputTokens"),ri=optionalNumber("inputRate"),ro=optionalNumber("outputRate"); if([n,p,o,ri,ro].some(v=>!Number.isFinite(v)||v<0)) return showError("Introduce valores válidos y no negativos."); const ci=n*p/1e6*ri,co=n*o/1e6*ro,total=ci+co; setText("mainResult",formatMoney(total)); setText("inputCost",formatMoney(ci)); setText("outputCost",formatMoney(co)); setText("perRun",new Intl.NumberFormat("es-ES",{style:"currency",currency:"USD",maximumFractionDigits:5}).format(n?total/n:0)); setText("totalTokens",formatNumber(n*(p+o),0));}
+    function calculate(){clearError(); const n=optionalNumber("runs"),p=optionalNumber("promptTokens"),o=optionalNumber("outputTokens"),ri=optionalNumber("inputRate"),ro=optionalNumber("outputRate"); if([n,p,o,ri,ro].some(v=>!Number.isFinite(v)||v<0)) return showError("Gib nur gültige Werte ab null ein."); const ci=n*p/1e6*ri,co=n*o/1e6*ro,total=ci+co; setText("mainResult",formatMoney(total)); setText("inputCost",formatMoney(ci)); setText("outputCost",formatMoney(co)); setText("perRun",new Intl.NumberFormat("de-DE",{style:"currency",currency:"USD",maximumFractionDigits:5}).format(n?total/n:0)); setText("totalTokens",formatNumber(n*(p+o),0));}
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

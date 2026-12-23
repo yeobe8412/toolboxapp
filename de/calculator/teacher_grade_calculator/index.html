@@ -1,95 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Combina tres categorías de evaluación con sus pesos para obtener una calificación final ponderada." />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/teacher_grade_calculator/" />
+  <meta name="description" content="Kombiniere zum Beispiel Klausur, Projekt und mündliche Leistung. Die Aufschlüsselung zeigt den Beitrag jeder Teilnote zum Ergebnis." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/teacher_grade_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/teacher_grade_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/teacher_grade_calculator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/teacher_grade_calculator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/teacher_grade_calculator/" />
-  <title>Calculadora de calificaciones para profesores | toolbox</title>
+  <title>Gesamtnote aus drei Teilnoten | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Calculadora de calificaciones para profesores | toolbox" />
-  <meta property="og:description" content="Combina tres categorías de evaluación con sus pesos para obtener una calificación final ponderada." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/teacher_grade_calculator/" />
+  <meta property="og:title" content="Gesamtnote aus drei Teilnoten" />
+  <meta property="og:description" content="Kombiniere zum Beispiel Klausur, Projekt und mündliche Leistung. Die Aufschlüsselung zeigt den Beitrag jeder Teilnote zum Ergebnis." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/teacher_grade_calculator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Calculadora de calificaciones para profesores | toolbox" />
-  <meta name="twitter:description" content="Combina tres categorías de evaluación con sus pesos para obtener una calificación final ponderada." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "Aprendizaje y calificaciones", "item": "https://www.toolboxapp.cc/es/calculator/categories/learning-grades/" },
-          { "@type": "ListItem", "position": 3, "name": "Calculadora de calificaciones para profesores", "item": "https://www.toolboxapp.cc/es/calculator/teacher_grade_calculator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Calculadora de calificaciones para profesores",
-        "url": "https://www.toolboxapp.cc/es/calculator/teacher_grade_calculator/",
-        "description": "Combina tres categorías de evaluación con sus pesos para obtener una calificación final ponderada.",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "¿Los pesos tienen que sumar 100 %?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. La calculadora divide entre la suma real de los pesos y los normaliza. Aun así, si tu sistema exige un 100 % exacto, conviene comprobarlo antes de publicar las calificaciones."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Puedo usar puntos en lugar de porcentajes?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Solo si todos los componentes ya están convertidos a una escala comparable. Para actividades con máximos distintos, convierte primero cada puntuación a porcentaje."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Qué ocurre si un componente tiene peso 0?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No influye en la nota final, aunque su calificación siga visible en el formulario."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Se aplican mínimos obligatorios por examen?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. La herramienta calcula únicamente la media ponderada; cualquier requisito adicional debe evaluarse por separado."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Cuándo conviene usar una media simple?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Cuando todos los componentes tienen exactamente la misma importancia. Si los pesos difieren, la media ponderada refleja mejor el esquema de evaluación."
-      }
-    }
-  ]
-}
-  </script>
-
+  <meta name="twitter:title" content="Gesamtnote aus drei Teilnoten" />
+  <meta name="twitter:description" content="Kombiniere zum Beispiel Klausur, Projekt und mündliche Leistung. Die Aufschlüsselung zeigt den Beitrag jeder Teilnote zum Ergebnis." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Lernen & Noten","item":"https://www.toolboxapp.cc/de/calculator/categories/learning-grades/"},{"@type":"ListItem","position":3,"name":"Gesamtnote aus drei Teilnoten","item":"https://www.toolboxapp.cc/de/calculator/teacher_grade_calculator/"}]},{"@type":"WebApplication","name":"Gesamtnote aus drei Teilnoten","description":"Kombiniere zum Beispiel Klausur, Projekt und mündliche Leistung. Die Aufschlüsselung zeigt den Beitrag jeder Teilnote zum Ergebnis.","url":"https://www.toolboxapp.cc/de/calculator/teacher_grade_calculator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Müssen die Gewichte 100 % ergeben?","acceptedAnswer":{"@type":"Answer","text":"Jede positive Summe ist zulässig. Der Rechner normiert die Gewichte auf diese Summe."}},{"@type":"Question","name":"Wie verwende ich Rohpunkte?","acceptedAnswer":{"@type":"Answer","text":"Teile sie durch die jeweilige Höchstpunktzahl und multipliziere mit 100."}},{"@type":"Question","name":"Was bewirkt Gewicht null?","acceptedAnswer":{"@type":"Answer","text":"Die Leistung bleibt unberücksichtigt."}},{"@type":"Question","name":"Gibt es Mindestnoten?","acceptedAnswer":{"@type":"Answer","text":"Separate Bestehensgrenzen werden nicht geprüft."}},{"@type":"Question","name":"Wann genügt ein einfacher Durchschnitt?","acceptedAnswer":{"@type":"Answer","text":"Wenn alle Leistungen gleich viel zählen."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -794,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -818,163 +754,123 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> / <a href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a> / Calculadora de calificaciones para profesores
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Calculadora de calificaciones para profesores</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Calculadora de calificaciones para profesores a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Combina tres componentes de evaluación y sus pesos para calcular una calificación final ponderada. Está pensada para situaciones en las que un docente quiere comprobar cómo contribuyen, por ejemplo, exámenes, tareas y participación a la nota total sin depender de una media aritmética simple.<br><br>Los pesos no tienen que sumar exactamente 100 porque la herramienta los normaliza sobre el total introducido. Esto permite trabajar con esquemas parciales o revisar escenarios antes de fijar la ponderación definitiva. Además de la nota final, se muestran el peso total y la contribución ponderada de cada componente.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Calculadora de calificaciones para profesores">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a> / Gesamtnote aus drei Teilnoten</div>
+    <div class="title-row"><h1 class="page-title">Gesamtnote aus drei Teilnoten</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Gesamtnote aus drei Teilnoten zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Kombiniere zum Beispiel Klausur, Projekt und mündliche Leistung. Die Aufschlüsselung zeigt den Beitrag jeder Teilnote zum Ergebnis.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="Gesamtnote aus drei Teilnoten">
       <div class="panel input-panel">
-        <h2 class="panel-title">Notas y ponderaciones</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="s1">Nota · componente 1</label><div class="input-wrap"><input class="input-control" id="s1" type="number" value="84" min="0" max="100" step="0.1" /><span class="suffix">%</span></div></div><div class="field"><label for="w1">Peso · componente 1</label><div class="input-wrap"><input class="input-control" id="w1" type="number" value="50" min="0" max="100" step="0.1" /><span class="suffix">%</span></div></div><div class="field"><label for="s2">Nota · componente 2</label><div class="input-wrap"><input class="input-control" id="s2" type="number" value="92" min="0" max="100" step="0.1" /><span class="suffix">%</span></div></div><div class="field"><label for="w2">Peso · componente 2</label><div class="input-wrap"><input class="input-control" id="w2" type="number" value="30" min="0" max="100" step="0.1" /><span class="suffix">%</span></div></div><div class="field"><label for="s3">Nota · componente 3</label><div class="input-wrap"><input class="input-control" id="s3" type="number" value="76" min="0" max="100" step="0.1" /><span class="suffix">%</span></div></div><div class="field"><label for="w3">Peso · componente 3</label><div class="input-wrap"><input class="input-control" id="w3" type="number" value="20" min="0" max="100" step="0.1" /><span class="suffix">%</span></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="s1">Teilnote 1</label><div class="input-wrap"><input class="input-control" id="s1" type="number" value="84" min="0" max="100" step="0.1" /><span class="suffix">%</span></div></div><div class="field"><label for="w1">Gewicht 1</label><div class="input-wrap"><input class="input-control" id="w1" type="number" value="50" min="0" max="100" step="0.1" /><span class="suffix">%</span></div></div><div class="field"><label for="s2">Teilnote 2</label><div class="input-wrap"><input class="input-control" id="s2" type="number" value="92" min="0" max="100" step="0.1" /><span class="suffix">%</span></div></div><div class="field"><label for="w2">Gewicht 2</label><div class="input-wrap"><input class="input-control" id="w2" type="number" value="30" min="0" max="100" step="0.1" /><span class="suffix">%</span></div></div><div class="field"><label for="s3">Teilnote 3</label><div class="input-wrap"><input class="input-control" id="s3" type="number" value="76" min="0" max="100" step="0.1" /><span class="suffix">%</span></div></div><div class="field"><label for="w3">Gewicht 3</label><div class="input-wrap"><input class="input-control" id="w3" type="number" value="20" min="0" max="100" step="0.1" /><span class="suffix">%</span></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Calificación ponderada</div>
-            
+          <div class="result-label" id="resultLabel">Gesamtergebnis</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Peso total</span><strong id="totalWeight">—</strong></div><div class="result-row"><span>Contribución 1</span><strong id="c1out">—</strong></div><div class="result-row"><span>Contribución 2</span><strong id="c2out">—</strong></div><div class="result-row"><span>Contribución 3</span><strong id="c3out">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Summe der Gewichte</span><strong id="totalWeight">—</strong></div><div class="result-row"><span>Beitrag der ersten Teilnote</span><strong id="c1out">—</strong></div><div class="result-row"><span>Beitrag der zweiten Teilnote</span><strong id="c2out">—</strong></div><div class="result-row"><span>Beitrag der dritten Teilnote</span><strong id="c3out">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>1. Introduce cada nota</strong><br>Escribe el porcentaje obtenido en cada uno de los tres componentes.</p><p><strong>2. Asigna los pesos</strong><br>Indica cuánto debe pesar cada componente en la evaluación.</p><p><strong>3. Comprueba el peso total</strong><br>La herramienta suma los pesos y los normaliza, por lo que también puede usarse con un esquema parcial.</p><p><strong>4. Revisa las contribuciones</strong><br>Observa cuánto aporta cada componente al resultado ponderado final.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Trage die Ergebnisse als Prozentwerte ein. Gib einer unbewerteten Leistung das Gewicht null.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <span class="formula">Nota final = Σ(Notaᵢ × Pesoᵢ) / Σ(Pesoᵢ)</span><p>Las notas y los pesos se introducen como porcentajes. La normalización por la suma de los pesos evita exigir que el total sea exactamente 100 %. Si necesitas una política que trate el peso faltante como cero, no utilices esta normalización.</p>
-            <h3>Qué significa el resultado</h3>
-            <p>El resultado resume el rendimiento combinado de los componentes en función de la importancia relativa que se les haya asignado.</p>
-            <p>Esta fórmula calcula una media ponderada; no aplica automáticamente mínimos por componente, penalizaciones, recuperación ni reglas de aprobado.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">Gesamtergebnis = (Note 1 × Gewicht 1 + Note 2 × Gewicht 2 + Note 3 × Gewicht 3) ÷ Gewichtssumme</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> exámenes 88 % con peso 50 %, tareas 94 % con peso 30 % y participación 80 % con peso 20 %.</p><p><strong>Cálculo:</strong> (88×50 + 94×30 + 80×20) / 100 = 88,2 %.</p><p><strong>Resultado:</strong> calificación ponderada = <strong>88,2 %</strong>.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Teilnote 1 <strong>84 %</strong></li><li>Gewicht 1 <strong>50 %</strong></li><li>Teilnote 2 <strong>92 %</strong></li><li>Gewicht 2 <strong>30 %</strong></li><li>Teilnote 3 <strong>76 %</strong></li><li>Gewicht 3 <strong>20 %</strong></li></ul><p>Gesamtergebnis <strong>84,80 %</strong></p><ul><li>Summe der Gewichte <strong>100,00 %</strong></li><li>Beitrag der ersten Teilnote <strong>42,00 %</strong></li><li>Beitrag der zweiten Teilnote <strong>27,60 %</strong></li><li>Beitrag der dritten Teilnote <strong>15,20 %</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿Los pesos tienen que sumar 100 %?</h3><p>No. La calculadora divide entre la suma real de los pesos y los normaliza. Aun así, si tu sistema exige un 100 % exacto, conviene comprobarlo antes de publicar las calificaciones.</p></div><div class="faq-item"><h3 class="faq-question">¿Puedo usar puntos en lugar de porcentajes?</h3><p>Solo si todos los componentes ya están convertidos a una escala comparable. Para actividades con máximos distintos, convierte primero cada puntuación a porcentaje.</p></div><div class="faq-item"><h3 class="faq-question">¿Qué ocurre si un componente tiene peso 0?</h3><p>No influye en la nota final, aunque su calificación siga visible en el formulario.</p></div><div class="faq-item"><h3 class="faq-question">¿Se aplican mínimos obligatorios por examen?</h3><p>No. La herramienta calcula únicamente la media ponderada; cualquier requisito adicional debe evaluarse por separado.</p></div><div class="faq-item"><h3 class="faq-question">¿Cuándo conviene usar una media simple?</h3><p>Cuando todos los componentes tienen exactamente la misma importancia. Si los pesos difieren, la media ponderada refleja mejor el esquema de evaluación.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Müssen die Gewichte 100 % ergeben?</h3><p>Jede positive Summe ist zulässig. Der Rechner normiert die Gewichte auf diese Summe.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie verwende ich Rohpunkte?</h3><p>Teile sie durch die jeweilige Höchstpunktzahl und multipliziere mit 100.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Was bewirkt Gewicht null?</h3><p>Die Leistung bleibt unberücksichtigt.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Gibt es Mindestnoten?</h3><p>Separate Bestehensgrenzen werden nicht geprüft.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wann genügt ein einfacher Durchschnitt?</h3><p>Wenn alle Leistungen gleich viel zählen.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/weighted_grade_calculator/"><span>Weighted Grade Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/course_grade_calculator/"><span>Course Grade Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/assignment_grade_calculator/"><span>Assignment Grade Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/class_grade_calculator/"><span>Class Grade Calculator</span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/weighted_grade_calculator/"><span>Gewichteter Notendurchschnitt</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/course_grade_calculator/"><span>Kursnote berechnen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/assignment_grade_calculator/"><span>Note für eine Aufgabe</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/class_grade_calculator/"><span>Gesamtnote der Klasse</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Los resultados son orientativos y dependen de los datos introducidos.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Calculadora de calificaciones para profesores",
+      name: "Gesamtnote aus drei Teilnoten",
       url: window.location.pathname
     };
 
@@ -992,7 +888,7 @@
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Calculadora de calificaciones para profesores ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -1017,15 +913,15 @@
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError(); let weighted=0,tw=0, parts=[]; for(let i=1;i<=3;i++){const s=Number(byId(`s${i}`).value),w=Number(byId(`w${i}`).value); if(!finite(s)||s<0||s>100) return invalidate(`s${i}`,"Cada nota debe estar entre 0 y 100."); if(!finite(w)||w<0) return invalidate(`w${i}`,"Los pesos no pueden ser negativos."); weighted+=s*w; tw+=w; parts.push(s*w);} if(tw<=0) return invalidate("w1","La suma de los pesos debe ser mayor que 0."); const result=weighted/tw; setText("mainResult",formatPercent(result,2)); setText("totalWeight",formatPercent(tw,2)); for(let i=0;i<3;i++) setText(`c${i+1}out`,formatPercent(parts[i]/tw,2));}
+    function calculate(){clearError(); let weighted=0,tw=0, parts=[]; for(let i=1;i<=3;i++){const s=Number(byId(`s${i}`).value),w=Number(byId(`w${i}`).value); if(!finite(s)||s<0||s>100) return invalidate(`s${i}`,"Jede Teilnote muss zwischen 0 und 100 liegen."); if(!finite(w)||w<0) return invalidate(`w${i}`,"Gewichte dürfen nicht negativ sein."); weighted+=s*w; tw+=w; parts.push(s*w);} if(tw<=0) return invalidate("w1","Die Summe der Gewichte muss positiv sein."); const result=weighted/tw; setText("mainResult",formatPercent(result,2)); setText("totalWeight",formatPercent(tw,2)); for(let i=0;i<3;i++) setText(`c${i+1}out`,formatPercent(parts[i]/tw,2));}
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

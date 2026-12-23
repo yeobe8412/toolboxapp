@@ -1,48 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Estima el coste de un sistema RAG con OpenAI separando la indexación inicial mediante embeddings del coste recurrente de consultas y generación." />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/openai_rag_calculator/" />
+  <meta name="description" content="Kalkuliere für eine RAG-Anwendung die einmalige Indexierung und die Modellkosten des ersten Monats." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/openai_rag_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/openai_rag_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/openai_rag_calculator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/openai_rag_calculator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/openai_rag_calculator/" />
-  <title>Calculadora RAG con OpenAI | toolbox</title>
+  <title>OpenAI-RAG-Kosten im ersten Monat | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Calculadora RAG con OpenAI | toolbox" />
-  <meta property="og:description" content="Estima el coste de un sistema RAG con OpenAI separando la indexación inicial mediante embeddings del coste recurrente de consultas y generación." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/openai_rag_calculator/" />
+  <meta property="og:title" content="OpenAI-RAG-Kosten im ersten Monat" />
+  <meta property="og:description" content="Kalkuliere für eine RAG-Anwendung die einmalige Indexierung und die Modellkosten des ersten Monats." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/openai_rag_calculator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Calculadora RAG con OpenAI | toolbox" />
-  <meta name="twitter:description" content="Estima el coste de un sistema RAG con OpenAI separando la indexación inicial mediante embeddings del coste recurrente de consultas y generación." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "IA, datos y tecnología", "item": "https://www.toolboxapp.cc/es/calculator/categories/ai-data-technology/" },
-          { "@type": "ListItem", "position": 3, "name": "Calculadora RAG con OpenAI", "item": "https://www.toolboxapp.cc/es/calculator/openai_rag_calculator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Calculadora RAG con OpenAI",
-        "url": "https://www.toolboxapp.cc/es/calculator/openai_rag_calculator/",
-        "description": "Estima el coste de un sistema RAG con OpenAI separando la indexación inicial mediante embeddings del coste recurrente de consultas y generación.",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Por qué la indexación puede ser pequeña frente a las consultas?", "acceptedAnswer": {"@type": "Answer", "text": "La indexación se realiza una o varias veces, mientras que la inferencia ocurre en cada consulta. Con tráfico alto, el coste recurrente puede dominar rápidamente."}}, {"@type": "Question", "name": "¿Los fragmentos recuperados cuentan como tokens de entrada?", "acceptedAnswer": {"@type": "Answer", "text": "Sí cuando se insertan en el contexto enviado al modelo. El número de fragmentos y su longitud afectan directamente al coste y al uso de contexto."}}, {"@type": "Question", "name": "¿Incluye la base de datos vectorial?", "acceptedAnswer": {"@type": "Answer", "text": "No. Almacenamiento, operaciones de búsqueda, transferencia o un servicio vectorial administrado deben presupuestarse aparte."}}, {"@type": "Question", "name": "¿Cómo añado reindexaciones periódicas?", "acceptedAnswer": {"@type": "Answer", "text": "Multiplica el coste de indexación por el número de pasadas previstas o usa la calculadora de embeddings para un escenario más detallado."}}, {"@type": "Question", "name": "¿Cómo puedo reducir el coste sin degradar RAG?", "acceptedAnswer": {"@type": "Answer", "text": "Empieza midiendo tokens de contexto por consulta, tasa de acierto de recuperación y longitud de salida. Reducir fragmentos irrelevantes suele ahorrar contexto sin recortar información útil."}}]}</script>
-
+  <meta name="twitter:title" content="OpenAI-RAG-Kosten im ersten Monat" />
+  <meta name="twitter:description" content="Kalkuliere für eine RAG-Anwendung die einmalige Indexierung und die Modellkosten des ersten Monats." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"KI, Daten & Technologie","item":"https://www.toolboxapp.cc/de/calculator/categories/ai-data-technology/"},{"@type":"ListItem","position":3,"name":"OpenAI-RAG-Kosten im ersten Monat","item":"https://www.toolboxapp.cc/de/calculator/openai_rag_calculator/"}]},{"@type":"WebApplication","name":"OpenAI-RAG-Kosten im ersten Monat","description":"Kalkuliere für eine RAG-Anwendung die einmalige Indexierung und die Modellkosten des ersten Monats.","url":"https://www.toolboxapp.cc/de/calculator/openai_rag_calculator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Welche Kosten bleiben im Folgemonat?","acceptedAnswer":{"@type":"Answer","text":"Bei unverändertem Index und gleichem Volumen bleibt der angezeigte Betrag für die monatlichen Abfragen. Speichergebühren sind separat zu kalkulieren."}},{"@type":"Question","name":"Warum können Abfragen teurer sein als die Indexierung?","acceptedAnswer":{"@type":"Answer","text":"Die Abfragekosten fallen bei jeder Nutzung erneut an."}},{"@type":"Question","name":"Zählen gefundene Textstellen mit?","acceptedAnswer":{"@type":"Answer","text":"Ja, als Teil der Eingabe je Abfrage."}},{"@type":"Question","name":"Ist die Vektordatenbank enthalten?","acceptedAnswer":{"@type":"Answer","text":"Ihre Speicher- und Suchkosten kommen hinzu."}},{"@type":"Question","name":"Wie plane ich Neuindexierungen ein?","acceptedAnswer":{"@type":"Answer","text":"Addiere den Indexbetrag für jeden vollständigen weiteren Durchlauf."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -747,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -771,163 +754,123 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> / <a href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a> / Calculadora RAG con OpenAI
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Calculadora RAG con OpenAI</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Calculadora RAG con OpenAI a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Estima el coste de un sistema RAG con OpenAI separando la indexación inicial mediante embeddings del coste recurrente de consultas y generación.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Calculadora RAG con OpenAI">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a> / OpenAI-RAG-Kosten im ersten Monat</div>
+    <div class="title-row"><h1 class="page-title">OpenAI-RAG-Kosten im ersten Monat</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="OpenAI-RAG-Kosten im ersten Monat zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Kalkuliere für eine RAG-Anwendung die einmalige Indexierung und die Modellkosten des ersten Monats.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="OpenAI-RAG-Kosten im ersten Monat">
       <div class="panel input-panel">
-        <h2 class="panel-title">Datos de cálculo</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="corpusTokens">Tokens del corpus</label><div class="input-wrap"><input class="input-control" id="corpusTokens" type="number" value="50000000" min="1" max="1000000000000" step="1" /><span class="suffix">tokens</span></div></div><div class="field"><label for="embedRate">Tarifa embeddings por 1 M</label><div class="input-wrap"><input class="input-control" id="embedRate" type="number" value="0.02" min="0" max="100000" step="0.000001" /><span class="suffix">USD</span></div></div><div class="field"><label for="queries">Consultas al mes</label><div class="input-wrap"><input class="input-control" id="queries" type="number" value="100000" min="1" max="1000000000" step="1" /><span class="suffix">consultas</span></div></div><div class="field"><label for="queryInput">Tokens de entrada por consulta</label><div class="input-wrap"><input class="input-control" id="queryInput" type="number" value="3500" min="0" max="10000000" step="1" /><span class="suffix">tokens</span></div></div><div class="field"><label for="queryOutput">Tokens de salida por consulta</label><div class="input-wrap"><input class="input-control" id="queryOutput" type="number" value="400" min="0" max="10000000" step="1" /><span class="suffix">tokens</span></div></div><div class="field"><label for="inputRate">Tarifa generación entrada/M</label><div class="input-wrap"><input class="input-control" id="inputRate" type="number" value="2" min="0" max="100000" step="0.0001" /><span class="suffix">USD</span></div></div><div class="field"><label for="outputRate">Tarifa generación salida/M</label><div class="input-wrap"><input class="input-control" id="outputRate" type="number" value="12" min="0" max="100000" step="0.0001" /><span class="suffix">USD</span></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="corpusTokens">Tokens im Dokumentenbestand</label><div class="input-wrap"><input class="input-control" id="corpusTokens" type="number" value="50000000" min="1" max="1000000000000" step="1" /><span class="suffix">Tokens</span></div></div><div class="field"><label for="embedRate">Embedding-Preis je Mio. Tokens</label><div class="input-wrap"><input class="input-control" id="embedRate" type="number" value="0.02" min="0" max="100000" step="0.000001" /><span class="suffix">USD</span></div></div><div class="field"><label for="queries">Abfragen im Monat</label><div class="input-wrap"><input class="input-control" id="queries" type="number" value="100000" min="1" max="1000000000" step="1" /></div></div><div class="field"><label for="queryInput">Eingabetokens je Abfrage</label><div class="input-wrap"><input class="input-control" id="queryInput" type="number" value="3500" min="0" max="10000000" step="1" /><span class="suffix">Tokens</span></div></div><div class="field"><label for="queryOutput">Ausgabetokens je Abfrage</label><div class="input-wrap"><input class="input-control" id="queryOutput" type="number" value="400" min="0" max="10000000" step="1" /><span class="suffix">Tokens</span></div></div><div class="field"><label for="inputRate">Eingabepreis je Mio. Tokens</label><div class="input-wrap"><input class="input-control" id="inputRate" type="number" value="2" min="0" max="100000" step="0.0001" /><span class="suffix">USD</span></div></div><div class="field"><label for="outputRate">Ausgabepreis je Mio. Tokens</label><div class="input-wrap"><input class="input-control" id="outputRate" type="number" value="12" min="0" max="100000" step="0.0001" /><span class="suffix">USD</span></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
-        <div class="ad-slot"><!-- Espacio reservado para publicidad --></div>
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
+        <div class="ad-slot"></div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Resultado estimado</div>
-            
+          <div class="result-label" id="resultLabel">Erstindexierung und erster Monat</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Coste de indexación</span><strong id="indexCost">—</strong></div><div class="result-row"><span>Coste mensual de generación</span><strong id="queryCost">—</strong></div><div class="result-row"><span>Coste medio por consulta</span><strong id="costQuery">—</strong></div><div class="result-row"><span>Tokens de generación al mes</span><strong id="monthlyTokens">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Indexierung</span><strong id="indexCost">—</strong></div><div class="result-row"><span>Monatliche Abfragen</span><strong id="queryCost">—</strong></div><div class="result-row"><span>Kosten je Abfrage</span><strong id="costQuery">—</strong></div><div class="result-row"><span>Tokens für Abfragen im Monat</span><strong id="monthlyTokens">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
-        <div class="ad-slot"><!-- Espacio reservado para publicidad --></div>
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
+        <div class="ad-slot"></div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>1. Dimensiona el corpus</strong><br>Introduce los tokens que realmente se enviarán a embeddings tras limpieza, fragmentación y solapamiento.</p><p><strong>2. Añade la tarifa de embeddings</strong><br>Usa el precio actual del modelo de embeddings elegido.</p><p><strong>3. Estima el tráfico mensual</strong><br>Indica el número de preguntas o búsquedas que activarán generación de respuesta.</p><p><strong>4. Mide el contexto por consulta</strong><br>Incluye en los tokens de entrada la pregunta, instrucciones y fragmentos recuperados que se insertan en el prompt.</p><p><strong>5. Separa indexación y operación</strong><br>El desglose evita confundir un gasto inicial relativamente pequeño con un coste de inferencia que se repite en cada consulta.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Erfasse den gesamten Dokumentenbestand einmal. Zähle bei jeder Abfrage die abgerufenen Textstellen zur Eingabe hinzu. Die voreingestellten Preise sind Beispielwerte. Prüfe die Abrechnungseinheit und verwende den für dich geltenden Tarif.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><span class="formula">coste indexación = tokens corpus ÷ 1.000.000 × tarifa embeddings</span></p><p><span class="formula">coste consultas = consultas × (tokens entrada/M × tarifa entrada + tokens salida/M × tarifa salida)</span></p><p><span class="formula">primer periodo = coste indexación + coste consultas</span></p>
-            <h3>Qué significa el resultado</h3>
-            <p>El resultado suma una indexación completa del corpus y un mes de generación con el tráfico indicado.</p>
-            <p>No incluye base vectorial, búsqueda, reranking, almacenamiento ni reindexaciones futuras. Si existen, presupuestalos como componentes adicionales.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">Startkosten = (Bestandstokens × Embedding-Preis + Abfragen × (Eingabetokens × Eingabepreis + Ausgabetokens × Ausgabepreis)) ÷ 10⁶</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> corpus de 50 M tokens a 0,02 USD/M; 100.000 consultas/mes con 3.500 tokens de entrada y 400 de salida; tarifas de 2 y 12 USD/M.</p><p><strong>Cálculo:</strong> indexación = 50×0,02 = 1 USD. Consultas = 100.000×(3.500/1M×2 + 400/1M×12) = 1.180 USD.</p><p><strong>Resultado:</strong> 1.181 USD en el primer periodo: 1 USD de indexación y 1.180 USD de generación.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Tokens im Dokumentenbestand <strong>50.000.000 Tokens</strong></li><li>Embedding-Preis je Mio. Tokens <strong>0,02 USD</strong></li><li>Abfragen im Monat <strong>100.000</strong></li><li>Eingabetokens je Abfrage <strong>3.500 Tokens</strong></li><li>Ausgabetokens je Abfrage <strong>400 Tokens</strong></li><li>Eingabepreis je Mio. Tokens <strong>2 USD</strong></li><li>Ausgabepreis je Mio. Tokens <strong>12 USD</strong></li></ul><p>Erstindexierung und erster Monat <strong>1.181,00 $</strong></p><ul><li>Indexierung <strong>1,00 $</strong></li><li>Monatliche Abfragen <strong>1.180,00 $</strong></li><li>Kosten je Abfrage <strong>0,0118 $</strong></li><li>Tokens für Abfragen im Monat <strong>390.000.000</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿Por qué la indexación puede ser pequeña frente a las consultas?</h3><p>La indexación se realiza una o varias veces, mientras que la inferencia ocurre en cada consulta. Con tráfico alto, el coste recurrente puede dominar rápidamente.</p></div><div class="faq-item"><h3 class="faq-question">¿Los fragmentos recuperados cuentan como tokens de entrada?</h3><p>Sí cuando se insertan en el contexto enviado al modelo. El número de fragmentos y su longitud afectan directamente al coste y al uso de contexto.</p></div><div class="faq-item"><h3 class="faq-question">¿Incluye la base de datos vectorial?</h3><p>No. Almacenamiento, operaciones de búsqueda, transferencia o un servicio vectorial administrado deben presupuestarse aparte.</p></div><div class="faq-item"><h3 class="faq-question">¿Cómo añado reindexaciones periódicas?</h3><p>Multiplica el coste de indexación por el número de pasadas previstas o usa la calculadora de embeddings para un escenario más detallado.</p></div><div class="faq-item"><h3 class="faq-question">¿Cómo puedo reducir el coste sin degradar RAG?</h3><p>Empieza midiendo tokens de contexto por consulta, tasa de acierto de recuperación y longitud de salida. Reducir fragmentos irrelevantes suele ahorrar contexto sin recortar información útil.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Welche Kosten bleiben im Folgemonat?</h3><p>Bei unverändertem Index und gleichem Volumen bleibt der angezeigte Betrag für die monatlichen Abfragen. Speichergebühren sind separat zu kalkulieren.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Warum können Abfragen teurer sein als die Indexierung?</h3><p>Die Abfragekosten fallen bei jeder Nutzung erneut an.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Zählen gefundene Textstellen mit?</h3><p>Ja, als Teil der Eingabe je Abfrage.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Ist die Vektordatenbank enthalten?</h3><p>Ihre Speicher- und Suchkosten kommen hinzu.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie plane ich Neuindexierungen ein?</h3><p>Addiere den Indexbetrag für jeden vollständigen weiteren Durchlauf.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/rag_storage_calculator/"><span>RAG Storage Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/openai_embedding_calculator/"><span>OpenAI Embedding Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/openai_context_calculator/"><span>OpenAI Context Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/openai_model_calculator/"><span>OpenAI Model Calculator</span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/rag_storage_calculator/"><span>Speicherbedarf für RAG berechnen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/openai_embedding_calculator/"><span>Kosten für OpenAI-Embeddings</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/openai_context_calculator/"><span>OpenAI-Kontextfenster prüfen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/openai_model_calculator/"><span>OpenAI-Modellkosten vergleichen</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Los resultados son estimaciones orientativas. Comprueba las tarifas, límites y condiciones vigentes del servicio antes de tomar decisiones de presupuesto o arquitectura.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Calculadora RAG con OpenAI",
+      name: "OpenAI-RAG-Kosten im ersten Monat",
       url: window.location.pathname
     };
 
@@ -945,7 +888,7 @@
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Calculadora RAG con OpenAI ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -970,16 +913,16 @@
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    
-function calculate(){clearError();const c=Number(byId("corpusTokens").value),er=Number(byId("embedRate").value),q=Number(byId("queries").value),i=Number(byId("queryInput").value),o=Number(byId("queryOutput").value),ir=Number(byId("inputRate").value),or=Number(byId("outputRate").value);if(!Number.isFinite(c)||c<1||!Number.isFinite(q)||q<1||[er,i,o,ir,or].some(v=>!Number.isFinite(v)||v<0))return showError("Introduce valores válidos.");const idx=c/1e6*er,run=q*(i/1e6*ir+o/1e6*or),total=idx+run;setText("mainResult",formatMoney(total,"USD",2));setText("resultLabel","indexación inicial + un mes de consultas");setText("indexCost",formatMoney(idx,"USD",2));setText("queryCost",formatMoney(run,"USD",2));setText("costQuery",formatMoney(run/q,"USD",5));setText("monthlyTokens",formatNumber(q*(i+o),0));}
+
+function calculate(){clearError();const c=Number(byId("corpusTokens").value),er=Number(byId("embedRate").value),q=Number(byId("queries").value),i=Number(byId("queryInput").value),o=Number(byId("queryOutput").value),ir=Number(byId("inputRate").value),or=Number(byId("outputRate").value);if(!Number.isFinite(c)||c<1||!Number.isFinite(q)||q<1||[er,i,o,ir,or].some(v=>!Number.isFinite(v)||v<0))return showError("Prüfe die eingegebenen Werte.");const idx=c/1e6*er,run=q*(i/1e6*ir+o/1e6*or),total=idx+run;setText("mainResult",formatMoney(total,"USD",2));setText("resultLabel","Erstindexierung und erster Monat");setText("indexCost",formatMoney(idx,"USD",2));setText("queryCost",formatMoney(run,"USD",2));setText("costQuery",formatMoney(run/q,"USD",5));setText("monthlyTokens",formatNumber(q*(i+o),0));}
 
 
     resetButton.addEventListener("click", () => {

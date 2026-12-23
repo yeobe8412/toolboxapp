@@ -1,95 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Calcula el presupuesto de generación de imágenes con IA usando cantidad, coste por imagen y cargos adicionales configurables." />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/ai_image_generation_cost_estimator/" />
+  <meta name="description" content="Kalkuliere eine Bildserie mit Kosten für Erzeugung, Nachbearbeitung und einmalige Einrichtung." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/ai_image_generation_cost_estimator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/ai_image_generation_cost_estimator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/ai_image_generation_cost_estimator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/ai_image_generation_cost_estimator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/ai_image_generation_cost_estimator/" />
-  <title>Estimador de coste de generación de imágenes con IA | toolbox</title>
+  <title>Kosten der KI-Bilderzeugung | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Estimador de coste de generación de imágenes con IA | toolbox" />
-  <meta property="og:description" content="Calcula el presupuesto de generación de imágenes con IA usando cantidad, coste por imagen y cargos adicionales configurables." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/ai_image_generation_cost_estimator/" />
+  <meta property="og:title" content="Kosten der KI-Bilderzeugung" />
+  <meta property="og:description" content="Kalkuliere eine Bildserie mit Kosten für Erzeugung, Nachbearbeitung und einmalige Einrichtung." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/ai_image_generation_cost_estimator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Estimador de coste de generación de imágenes con IA | toolbox" />
-  <meta name="twitter:description" content="Calcula el presupuesto de generación de imágenes con IA usando cantidad, coste por imagen y cargos adicionales configurables." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "IA, datos y tecnología", "item": "https://www.toolboxapp.cc/es/calculator/categories/ai-data-technology/" },
-          { "@type": "ListItem", "position": 3, "name": "Estimador de coste de generación de imágenes con IA", "item": "https://www.toolboxapp.cc/es/calculator/ai_image_generation_cost_estimator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Estimador de coste de generación de imágenes con IA",
-        "url": "https://www.toolboxapp.cc/es/calculator/ai_image_generation_cost_estimator/",
-        "description": "Calcula el presupuesto de generación de imágenes con IA usando cantidad, coste por imagen y cargos adicionales configurables.",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "¿Debo contar las imágenes descartadas?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí, si el servicio las factura. Para presupuestar una producción creativa, conviene estimar el número de intentos necesarios para obtener las piezas finales."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Cómo comparo planes por créditos?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Convierte el coste del paquete y los créditos consumidos en un coste efectivo por imagen. Usa el mismo nivel de calidad al comparar."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Qué pongo como coste adicional?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Puede representar ediciones, reescalado u otra operación variable que se aplique de media a cada imagen. Déjalo en cero si no corresponde."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿El coste fijo se reparte en el resultado?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí. El coste efectivo por imagen divide el total, incluido el coste fijo, entre el número de imágenes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Puedo mezclar resoluciones?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Es posible usar un promedio, pero para mayor precisión calcula cada resolución o calidad por separado y suma los resultados."
-      }
-    }
-  ]
-}
-</script>
-
+  <meta name="twitter:title" content="Kosten der KI-Bilderzeugung" />
+  <meta name="twitter:description" content="Kalkuliere eine Bildserie mit Kosten für Erzeugung, Nachbearbeitung und einmalige Einrichtung." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"KI, Daten & Technologie","item":"https://www.toolboxapp.cc/de/calculator/categories/ai-data-technology/"},{"@type":"ListItem","position":3,"name":"Kosten der KI-Bilderzeugung","item":"https://www.toolboxapp.cc/de/calculator/ai_image_generation_cost_estimator/"}]},{"@type":"WebApplication","name":"Kosten der KI-Bilderzeugung","description":"Kalkuliere eine Bildserie mit Kosten für Erzeugung, Nachbearbeitung und einmalige Einrichtung.","url":"https://www.toolboxapp.cc/de/calculator/ai_image_generation_cost_estimator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Wie berechne ich den Preis je ausgewähltem Bild?","acceptedAnswer":{"@type":"Answer","text":"Teile die Gesamtkosten aller Varianten durch die Zahl der tatsächlich verwendeten Bilder."}},{"@type":"Question","name":"Zählen verworfene Bilder mit?","acceptedAnswer":{"@type":"Answer","text":"Ja, soweit sie berechnet werden."}},{"@type":"Question","name":"Wie rechne ich Credits um?","acceptedAnswer":{"@type":"Answer","text":"Multipliziere Credits je Bild mit dem Preis je Credit."}},{"@type":"Question","name":"Welche Zuschläge sind denkbar?","acceptedAnswer":{"@type":"Answer","text":"Etwa eine separat berechnete Vergrößerung."}},{"@type":"Question","name":"Wo erscheinen Fixkosten?","acceptedAnswer":{"@type":"Answer","text":"Der effektive Bildpreis verteilt sie auf die gesamte Serie."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -794,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -818,163 +754,123 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> / <a href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a> / Estimador de coste de generación de imágenes con IA
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Estimador de coste de generación de imágenes con IA</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Estimador de coste de generación de imágenes con IA a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Este estimador calcula el presupuesto de una producción de imágenes con IA a partir del número de imágenes finales, el coste unitario que quieras aplicar y posibles cargos adicionales por imagen. Puede utilizarse para una campaña, un catálogo, pruebas creativas o contenido editorial.<br><br>Como los servicios pueden facturar por imagen, resolución, calidad, créditos o transformaciones, la calculadora no impone una tarifa concreta. Convierte primero el plan que uses a un coste efectivo por imagen y, si procede, añade un coste extra por edición, reescalado o procesamiento.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Estimador de coste de generación de imágenes con IA">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a> / Kosten der KI-Bilderzeugung</div>
+    <div class="title-row"><h1 class="page-title">Kosten der KI-Bilderzeugung</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Kosten der KI-Bilderzeugung zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Kalkuliere eine Bildserie mit Kosten für Erzeugung, Nachbearbeitung und einmalige Einrichtung.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="Kosten der KI-Bilderzeugung">
       <div class="panel input-panel">
-        <h2 class="panel-title">Datos de cálculo</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="images">Imágenes a generar</label><div class="input-wrap"><input class="input-control" id="images" type="number" value="500" min="0" max="100000000" step="1" inputmode="decimal" /><span class="suffix">imágenes</span></div></div><div class="field"><label for="costPerImage">Coste por imagen</label><div class="input-wrap"><input class="input-control" id="costPerImage" type="number" value="0.04" min="0" max="1000000" step="0.0001" inputmode="decimal" /><span class="suffix">USD</span></div></div><div class="field"><label for="extraPerImage">Coste adicional por imagen</label><div class="input-wrap"><input class="input-control" id="extraPerImage" type="number" value="0.01" min="0" max="1000000" step="0.0001" inputmode="decimal" /><span class="suffix">USD</span></div></div><div class="field"><label for="fixedCost">Coste fijo del proyecto</label><div class="input-wrap"><input class="input-control" id="fixedCost" type="number" value="20" min="0" max="1000000000" step="0.01" inputmode="decimal" /><span class="suffix">USD</span></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="images">Anzahl der Bilder</label><div class="input-wrap"><input class="input-control" id="images" type="number" value="500" min="0" max="100000000" step="1" inputmode="decimal" /></div></div><div class="field"><label for="costPerImage">Generierung je Bild</label><div class="input-wrap"><input class="input-control" id="costPerImage" type="number" value="0.04" min="0" max="1000000" step="0.0001" inputmode="decimal" /><span class="suffix">USD</span></div></div><div class="field"><label for="extraPerImage">Zusatzkosten je Bild</label><div class="input-wrap"><input class="input-control" id="extraPerImage" type="number" value="0.01" min="0" max="1000000" step="0.0001" inputmode="decimal" /><span class="suffix">USD</span></div></div><div class="field"><label for="fixedCost">Einmalige Fixkosten</label><div class="input-wrap"><input class="input-control" id="fixedCost" type="number" value="20" min="0" max="1000000000" step="0.01" inputmode="decimal" /><span class="suffix">USD</span></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
         <div class="ad-slot">Espacio publicitario</div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Presupuesto estimado</div>
-            
+          <div class="result-label" id="resultLabel">Gesamtbudget</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Coste de generación</span><strong id="generationCost">—</strong></div><div class="result-row"><span>Costes variables extra</span><strong id="extraCost">—</strong></div><div class="result-row"><span>Coste fijo</span><strong id="fixedCostOut">—</strong></div><div class="result-row"><span>Coste efectivo por imagen</span><strong id="effective">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Generierung</span><strong id="generationCost">—</strong></div><div class="result-row"><span>Zusatzkosten</span><strong id="extraCost">—</strong></div><div class="result-row"><span>Fixkosten</span><strong id="fixedCostOut">—</strong></div><div class="result-row"><span>Effektiver Bildpreis</span><strong id="effective">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
         <div class="ad-slot">Espacio publicitario</div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <ol><li><strong>Indica cuántas imágenes necesitas.</strong> Cuenta las generaciones que esperas facturar, no solo las piezas finalmente publicadas si hay descartes cobrados.</li><li><strong>Introduce el coste unitario.</strong> Usa el coste efectivo por imagen de la calidad y resolución elegidas.</li><li><strong>Añade procesos variables.</strong> Si cada imagen suele requerir una operación adicional facturable, refleja su coste medio.</li><li><strong>Incluye costes fijos.</strong> Puedes incorporar una cuota, preparación o presupuesto fijo del proyecto.</li><li><strong>Revisa el coste efectivo por imagen.</strong> Esta cifra facilita comparar alternativas con distinta estructura de precios.</li></ol>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Zähle alle kostenpflichtigen Varianten. Erfasse variable Zuschläge je Bild und feste Ausgaben für das gesamte Projekt getrennt. Die voreingestellten Preise sind Beispielwerte. Prüfe die Abrechnungseinheit und verwende den für dich geltenden Tarif.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <span class="formula">Coste total = imágenes × (coste de generación + coste adicional) + coste fijo</span><p>El coste unitario debe representar la unidad que realmente facture tu proveedor. Si el precio depende de resolución, calidad o número de variantes, crea un cálculo separado para cada grupo.</p>
-            <h3>Qué significa el resultado</h3>
-            <p>El resultado estima el presupuesto completo para el lote definido.</p>
-            <p>No incluye trabajo humano de selección, diseño o retoque salvo que lo incorpores al coste fijo.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">Gesamt = Bilder × (Generierung + Zuschlag je Bild) + Fixkosten</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> 500 imágenes, 0,04 USD de generación, 0,01 USD adicional por imagen y 20 USD fijos.</p><p><strong>Cálculo:</strong> 500 × 0,04 = 20 USD; extras = 5 USD; total = 20 + 5 + 20.</p><p><strong>Resultado:</strong> 45 USD, equivalente a 0,09 USD por imagen.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Anzahl der Bilder <strong>500</strong></li><li>Generierung je Bild <strong>0,04 USD</strong></li><li>Zusatzkosten je Bild <strong>0,01 USD</strong></li><li>Einmalige Fixkosten <strong>20 USD</strong></li></ul><p>Gesamtbudget <strong>45,00 $</strong></p><ul><li>Generierung <strong>20,00 $</strong></li><li>Zusatzkosten <strong>5,00 $</strong></li><li>Fixkosten <strong>20,00 $</strong></li><li>Effektiver Bildpreis <strong>0,09 $</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿Debo contar las imágenes descartadas?</h3><p>Sí, si el servicio las factura. Para presupuestar una producción creativa, conviene estimar el número de intentos necesarios para obtener las piezas finales.</p></div><div class="faq-item"><h3 class="faq-question">¿Cómo comparo planes por créditos?</h3><p>Convierte el coste del paquete y los créditos consumidos en un coste efectivo por imagen. Usa el mismo nivel de calidad al comparar.</p></div><div class="faq-item"><h3 class="faq-question">¿Qué pongo como coste adicional?</h3><p>Puede representar ediciones, reescalado u otra operación variable que se aplique de media a cada imagen. Déjalo en cero si no corresponde.</p></div><div class="faq-item"><h3 class="faq-question">¿El coste fijo se reparte en el resultado?</h3><p>Sí. El coste efectivo por imagen divide el total, incluido el coste fijo, entre el número de imágenes.</p></div><div class="faq-item"><h3 class="faq-question">¿Puedo mezclar resoluciones?</h3><p>Es posible usar un promedio, pero para mayor precisión calcula cada resolución o calidad por separado y suma los resultados.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Wie berechne ich den Preis je ausgewähltem Bild?</h3><p>Teile die Gesamtkosten aller Varianten durch die Zahl der tatsächlich verwendeten Bilder.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Zählen verworfene Bilder mit?</h3><p>Ja, soweit sie berechnet werden.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie rechne ich Credits um?</h3><p>Multipliziere Credits je Bild mit dem Preis je Credit.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Welche Zuschläge sind denkbar?</h3><p>Etwa eine separat berechnete Vergrößerung.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wo erscheinen Fixkosten?</h3><p>Der effektive Bildpreis verteilt sie auf die gesamte Serie.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/openai_image_calculator/"><span>OpenAI Image Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/ai_content_cost_estimator/"><span>AI Content Cost Estimator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/ai_token_cost_estimator/"><span>AI Token Cost Estimator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/ai_model_comparison_calculator/"><span>AI Model Comparison Calculator</span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/openai_image_calculator/"><span>OpenAI-Bildkosten nach Varianten</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/ai_content_cost_estimator/"><span>Kosten für KI-Inhalte</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/ai_token_cost_estimator/"><span>KI-Tokenkosten berechnen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/ai_model_comparison_calculator/"><span>KI-Modelle nach Kosten, Tempo und Qualität vergleichen</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Las estimaciones dependen de los datos y tarifas introducidos.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Estimador de coste de generación de imágenes con IA",
+      name: "Kosten der KI-Bilderzeugung",
       url: window.location.pathname
     };
 
@@ -992,7 +888,7 @@
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Estimador de coste de generación de imágenes con IA ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -1017,15 +913,15 @@
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError(); const n=optionalNumber("images"),u=optionalNumber("costPerImage"),e=optionalNumber("extraPerImage"),f=optionalNumber("fixedCost"); if([n,u,e,f].some(v=>!Number.isFinite(v)||v<0)) return showError("Los valores deben ser iguales o mayores que cero."); const g=n*u,x=n*e,total=g+x+f; setText("mainResult",formatMoney(total)); setText("generationCost",formatMoney(g)); setText("extraCost",formatMoney(x)); setText("fixedCostOut",formatMoney(f)); setText("effective",formatMoney(n?total/n:0));}
+    function calculate(){clearError(); const n=optionalNumber("images"),u=optionalNumber("costPerImage"),e=optionalNumber("extraPerImage"),f=optionalNumber("fixedCost"); if([n,u,e,f].some(v=>!Number.isFinite(v)||v<0)) return showError("Alle Werte müssen mindestens null betragen."); const g=n*u,x=n*e,total=g+x+f; setText("mainResult",formatMoney(total)); setText("generationCost",formatMoney(g)); setText("extraCost",formatMoney(x)); setText("fixedCostOut",formatMoney(f)); setText("effective",formatMoney(n?total/n:0));}
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

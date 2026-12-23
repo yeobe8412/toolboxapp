@@ -1,95 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Estima la capacidad neta de un equipo, su utilización prevista y el margen disponible frente a una carga de trabajo planificada." />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/workload_capacity_estimator/" />
+  <meta name="description" content="Vergleiche den geplanten Aufwand mit den verfügbaren Teamstunden nach Abzug von Besprechungen und anderen Nebenaufgaben." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/workload_capacity_estimator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/workload_capacity_estimator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/workload_capacity_estimator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/workload_capacity_estimator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/workload_capacity_estimator/" />
-  <title>Estimador de capacidad de carga de trabajo | toolbox</title>
+  <title>Teamkapazität und Auslastung | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Estimador de capacidad de carga de trabajo | toolbox" />
-  <meta property="og:description" content="Estima la capacidad neta de un equipo, su utilización prevista y el margen disponible frente a una carga de trabajo planificada." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/workload_capacity_estimator/" />
+  <meta property="og:title" content="Teamkapazität und Auslastung" />
+  <meta property="og:description" content="Vergleiche den geplanten Aufwand mit den verfügbaren Teamstunden nach Abzug von Besprechungen und anderen Nebenaufgaben." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/workload_capacity_estimator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Estimador de capacidad de carga de trabajo | toolbox" />
-  <meta name="twitter:description" content="Estima la capacidad neta de un equipo, su utilización prevista y el margen disponible frente a una carga de trabajo planificada." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "Tiempo y productividad", "item": "https://www.toolboxapp.cc/es/calculator/categories/time-productivity/" },
-          { "@type": "ListItem", "position": 3, "name": "Estimador de capacidad de carga de trabajo", "item": "https://www.toolboxapp.cc/es/calculator/workload_capacity_estimator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Estimador de capacidad de carga de trabajo",
-        "url": "https://www.toolboxapp.cc/es/calculator/workload_capacity_estimator/",
-        "description": "Estima la capacidad neta de un equipo, su utilización prevista y el margen disponible frente a una carga de trabajo planificada.",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "¿Qué periodo debo utilizar?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "El que te resulte útil, siempre que horas por persona y carga planificada correspondan exactamente al mismo periodo."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Qué incluyo en la reserva no productiva?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Tiempo previsible que reduce la capacidad asignable, como reuniones, coordinación, administración o soporte interno."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Una utilización superior al 100 % es un error?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Significa que la carga planificada supera la capacidad neta calculada y existe una sobreasignación."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Puedo usar personas con jornadas distintas?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí, pero es mejor convertir primero sus disponibilidades a una suma total de horas; este modelo simple usa un promedio de horas por persona."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿La capacidad equivale a productividad?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. La capacidad mide tiempo disponible; la productividad relaciona ese tiempo con resultados y puede variar por complejidad, experiencia y proceso."
-      }
-    }
-  ]
-}
-</script>
-
+  <meta name="twitter:title" content="Teamkapazität und Auslastung" />
+  <meta name="twitter:description" content="Vergleiche den geplanten Aufwand mit den verfügbaren Teamstunden nach Abzug von Besprechungen und anderen Nebenaufgaben." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Zeit & Produktivität","item":"https://www.toolboxapp.cc/de/calculator/categories/time-productivity/"},{"@type":"ListItem","position":3,"name":"Teamkapazität und Auslastung","item":"https://www.toolboxapp.cc/de/calculator/workload_capacity_estimator/"}]},{"@type":"WebApplication","name":"Teamkapazität und Auslastung","description":"Vergleiche den geplanten Aufwand mit den verfügbaren Teamstunden nach Abzug von Besprechungen und anderen Nebenaufgaben.","url":"https://www.toolboxapp.cc/de/calculator/workload_capacity_estimator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Was bedeutet eine Auslastung über 100 %?","acceptedAnswer":{"@type":"Answer","text":"Der Aufwand übersteigt die verfügbare Nettokapazität. Die fehlenden Stunden erscheinen als negativer Saldo."}},{"@type":"Question","name":"Welcher Zeitraum passt?","acceptedAnswer":{"@type":"Answer","text":"Woche, Monat oder Sprint sind möglich, sofern alle Angaben zusammenpassen."}},{"@type":"Question","name":"Welche Zeiten ziehe ich ab?","acceptedAnswer":{"@type":"Answer","text":"Etwa interne Abstimmungen, die im Projektaufwand fehlen."}},{"@type":"Question","name":"Wie plane ich Teilzeit ein?","acceptedAnswer":{"@type":"Answer","text":"Teile die Summe der Stunden durch die Personenzahl."}},{"@type":"Question","name":"Misst die Kapazität die Produktivität?","acceptedAnswer":{"@type":"Answer","text":"Sie beschreibt das verfügbare Zeitbudget."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -794,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -818,166 +754,123 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> / <a href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a> / Estimador de capacidad de carga de trabajo
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Estimador de capacidad de carga de trabajo</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Estimador de capacidad de carga de trabajo a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Este estimador compara la capacidad de trabajo disponible de un equipo con las horas que ya están previstas para tareas y proyectos. Parte del tamaño del equipo, las horas disponibles por persona y una reserva para reuniones, administración u otras actividades que reducen el tiempo realmente utilizable. El objetivo es obtener una medida práctica de capacidad neta antes de comprometer más trabajo.<br><br>La salida principal indica el margen de capacidad: horas libres si es positivo o sobrecarga si es negativo. También muestra la capacidad neta y el porcentaje de utilización. El cálculo no pretende representar diferencias de habilidades, dependencias ni variabilidad entre tareas; funciona mejor como primera comprobación de planificación y debe complementarse con información sobre prioridades, especialidades y fechas límite.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Estimador de capacidad de carga de trabajo">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a> / Teamkapazität und Auslastung</div>
+    <div class="title-row"><h1 class="page-title">Teamkapazität und Auslastung</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Teamkapazität und Auslastung zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Vergleiche den geplanten Aufwand mit den verfügbaren Teamstunden nach Abzug von Besprechungen und anderen Nebenaufgaben.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="Teamkapazität und Auslastung">
       <div class="panel input-panel">
-        <h2 class="panel-title">Capacidad del equipo</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="teamSize">Personas en el equipo</label><div class="input-wrap"><input class="input-control" id="teamSize" type="number" value="5" min="1" max="10000" step="1" inputmode="decimal" /></div></div><div class="field"><label for="hoursPerPerson">Horas disponibles por persona</label><div class="input-wrap"><input class="input-control" id="hoursPerPerson" type="number" value="40" min="0" max="168" step="0.5" inputmode="decimal" /><span class="suffix">h</span></div></div><div class="field"><label for="overheadPercent">Reserva no productiva</label><div class="input-wrap"><input class="input-control" id="overheadPercent" type="number" value="20" min="0" max="100" step="1" inputmode="decimal" /><span class="suffix">%</span></div></div><div class="field"><label for="plannedHours">Carga planificada</label><div class="input-wrap"><input class="input-control" id="plannedHours" type="number" value="150" min="0" max="10000000" step="0.5" inputmode="decimal" /><span class="suffix">h</span></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="teamSize">Teamgröße</label><div class="input-wrap"><input class="input-control" id="teamSize" type="number" value="5" min="1" max="10000" step="1" inputmode="decimal" /></div></div><div class="field"><label for="hoursPerPerson">Stunden je Person</label><div class="input-wrap"><input class="input-control" id="hoursPerPerson" type="number" value="40" min="0" max="168" step="0.5" inputmode="decimal" /><span class="suffix">h</span></div></div><div class="field"><label for="overheadPercent">Anteil für sonstige Aufgaben</label><div class="input-wrap"><input class="input-control" id="overheadPercent" type="number" value="20" min="0" max="100" step="1" inputmode="decimal" /><span class="suffix">%</span></div></div><div class="field"><label for="plannedHours">Geplanter Aufwand</label><div class="input-wrap"><input class="input-control" id="plannedHours" type="number" value="150" min="0" max="10000000" step="0.5" inputmode="decimal" /><span class="suffix">h</span></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
-        <div class="ad-slot"><!-- AdSense slot --></div>
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
+        <div class="ad-slot"></div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Margen de capacidad</div>
-            
+          <div class="result-label" id="resultLabel">Freie Kapazität</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Capacidad bruta</span><strong id="grossCapacity">—</strong></div><div class="result-row"><span>Capacidad neta</span><strong id="netCapacity">—</strong></div><div class="result-row"><span>Utilización prevista</span><strong id="utilization">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Bruttokapazität</span><strong id="grossCapacity">—</strong></div><div class="result-row"><span>Nettokapazität</span><strong id="netCapacity">—</strong></div><div class="result-row"><span>Auslastung</span><strong id="utilization">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
-        <div class="ad-slot"><!-- AdSense slot --></div>
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
+        <div class="ad-slot"></div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <ol><li><strong>Indica el tamaño del equipo.</strong> Cuenta solo a las personas disponibles en el periodo analizado.</li><li><strong>Define las horas por persona.</strong> Usa la disponibilidad del mismo periodo: semana, sprint o mes.</li><li><strong>Reserva tiempo no asignable.</strong> Introduce el porcentaje destinado a reuniones, soporte, administración u otras interrupciones previsibles.</li><li><strong>Añade la carga planificada.</strong> Suma las horas de trabajo que ya esperas ejecutar.</li><li><strong>Revisa el margen y la utilización.</strong> Un margen negativo señala que la carga supera la capacidad neta estimada.</li></ol>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Wähle einen gemeinsamen Zeitraum. Gib die durchschnittlichen Stunden je Person und den gesamten geplanten Aufwand des Teams ein.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <span class="formula">Capacidad bruta = Personas × Horas por persona
-Capacidad neta = Capacidad bruta × (1 − Reserva / 100)
-Margen = Capacidad neta − Carga planificada
-Utilización = Carga planificada / Capacidad neta × 100</span>
-            <h3>Qué significa el resultado</h3>
-            <p>Un margen positivo son horas aún disponibles; uno negativo representa horas de sobrecarga respecto a la capacidad neta estimada.</p>
-            <p>Mantén todos los datos en el mismo periodo y ajusta la reserva a la realidad del equipo.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">Nettokapazität = Teamgröße × Stunden je Person × (1 − Abzug ÷ 100). Freie Kapazität = Nettokapazität − Aufwand</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> 5 personas, 40 h por persona, reserva del 20 % y 150 h planificadas.</p><p><strong>Cálculo:</strong> 5 × 40 = 200 h brutas; 200 × 0,80 = 160 h netas; 160 − 150 = 10 h de margen; 150 / 160 × 100 = 93,75 %.</p><p><strong>Resultado:</strong> quedan 10 h de capacidad y la utilización prevista es del 93,8 %.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Teamgröße <strong>5</strong></li><li>Stunden je Person <strong>40 h</strong></li><li>Anteil für sonstige Aufgaben <strong>20 %</strong></li><li>Geplanter Aufwand <strong>150 h</strong></li></ul><p>Freie Kapazität <strong>+10 h</strong></p><ul><li>Bruttokapazität <strong>200 h</strong></li><li>Nettokapazität <strong>160 h</strong></li><li>Auslastung <strong>93,8 %</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿Qué periodo debo utilizar?</h3><p>El que te resulte útil, siempre que horas por persona y carga planificada correspondan exactamente al mismo periodo.</p></div><div class="faq-item"><h3 class="faq-question">¿Qué incluyo en la reserva no productiva?</h3><p>Tiempo previsible que reduce la capacidad asignable, como reuniones, coordinación, administración o soporte interno.</p></div><div class="faq-item"><h3 class="faq-question">¿Una utilización superior al 100 % es un error?</h3><p>No. Significa que la carga planificada supera la capacidad neta calculada y existe una sobreasignación.</p></div><div class="faq-item"><h3 class="faq-question">¿Puedo usar personas con jornadas distintas?</h3><p>Sí, pero es mejor convertir primero sus disponibilidades a una suma total de horas; este modelo simple usa un promedio de horas por persona.</p></div><div class="faq-item"><h3 class="faq-question">¿La capacidad equivale a productividad?</h3><p>No. La capacidad mide tiempo disponible; la productividad relaciona ese tiempo con resultados y puede variar por complejidad, experiencia y proceso.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Was bedeutet eine Auslastung über 100 %?</h3><p>Der Aufwand übersteigt die verfügbare Nettokapazität. Die fehlenden Stunden erscheinen als negativer Saldo.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Welcher Zeitraum passt?</h3><p>Woche, Monat oder Sprint sind möglich, sofern alle Angaben zusammenpassen.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Welche Zeiten ziehe ich ab?</h3><p>Etwa interne Abstimmungen, die im Projektaufwand fehlen.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie plane ich Teilzeit ein?</h3><p>Teile die Summe der Stunden durch die Personenzahl.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Misst die Kapazität die Produktivität?</h3><p>Sie beschreibt das verfügbare Zeitbudget.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/time_blocking_capacity_estimator/"><span>Time Blocking Capacity Estimator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/weekly_planning_calculator/"><span>Weekly Planning Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/task_estimate_calculator/"><span>Task Estimate Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/time_audit_calculator/"><span>Time Audit Calculator</span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/time_blocking_capacity_estimator/"><span>Zeitblöcke und Puffer planen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/weekly_planning_calculator/"><span>Wochenplanung mit Zeitpuffer</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/task_estimate_calculator/"><span>Aufwand einer Aufgabe schätzen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/time_audit_calculator/"><span>Zeitanalyse für den Arbeitstag</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Resultados orientativos; verifica los datos relevantes antes de tomar decisiones.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Estimador de capacidad de carga de trabajo",
+      name: "Teamkapazität und Auslastung",
       url: window.location.pathname
     };
 
@@ -995,7 +888,7 @@ Utilización = Carga planificada / Capacidad neta × 100</span>
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Estimador de capacidad de carga de trabajo ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -1020,15 +913,15 @@ Utilización = Carga planificada / Capacidad neta × 100</span>
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError();const n=Number(byId("teamSize").value),h=Number(byId("hoursPerPerson").value),o=Number(byId("overheadPercent").value),p=Number(byId("plannedHours").value);if(!finite(n)||n<=0)return invalidate("teamSize","El equipo debe tener al menos una persona.");if(!finite(h)||h<0)return invalidate("hoursPerPerson","Las horas no pueden ser negativas.");if(!finite(o)||o<0||o>100)return invalidate("overheadPercent","La reserva debe estar entre 0 y 100 %.");if(!finite(p)||p<0)return invalidate("plannedHours","La carga no puede ser negativa.");const gross=n*h,net=gross*(1-o/100),margin=net-p;setText("mainResult",(margin>=0?"+":"")+formatNumber(margin,1)+" h");setText("grossCapacity",formatNumber(gross,1)+" h");setText("netCapacity",formatNumber(net,1)+" h");setText("utilization",net===0?(p===0?"0 %":"No definida"):formatPercent(p/net*100,1));}
+    function calculate(){clearError();const n=Number(byId("teamSize").value),h=Number(byId("hoursPerPerson").value),o=Number(byId("overheadPercent").value),p=Number(byId("plannedHours").value);if(!finite(n)||n<=0)return invalidate("teamSize","Das Team braucht mindestens eine Person.");if(!finite(h)||h<0)return invalidate("hoursPerPerson","Stunden dürfen nicht negativ sein.");if(!finite(o)||o<0||o>100)return invalidate("overheadPercent","Der Anteil muss zwischen 0 und 100 % liegen.");if(!finite(p)||p<0)return invalidate("plannedHours","Der Aufwand darf nicht negativ sein.");const gross=n*h,net=gross*(1-o/100),margin=net-p;setText("mainResult",(margin>=0?"+":"")+formatNumber(margin,1)+" h");setText("grossCapacity",formatNumber(gross,1)+" h");setText("netCapacity",formatNumber(net,1)+" h");setText("utilization",net===0?(p===0?"0 %":"Nicht definiert"):formatPercent(p/net*100,1));}
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

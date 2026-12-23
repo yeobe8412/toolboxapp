@@ -1,95 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Estima las impresiones de YouTube necesarias a partir de vistas procedentes de impresiones y del CTR de miniaturas." />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/youtube_impression_calculator/" />
+  <meta name="description" content="Rechne aus der Klickrate eines Thumbnails und den zugehörigen Aufrufen auf die Anzahl der Einblendungen zurück." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/youtube_impression_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/youtube_impression_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/youtube_impression_calculator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/youtube_impression_calculator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/youtube_impression_calculator/" />
-  <title>Calculadora de impresiones de YouTube | toolbox</title>
+  <title>YouTube-Impressionen schätzen | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Calculadora de impresiones de YouTube | toolbox" />
-  <meta property="og:description" content="Estima las impresiones de YouTube necesarias a partir de vistas procedentes de impresiones y del CTR de miniaturas." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/youtube_impression_calculator/" />
+  <meta property="og:title" content="YouTube-Impressionen schätzen" />
+  <meta property="og:description" content="Rechne aus der Klickrate eines Thumbnails und den zugehörigen Aufrufen auf die Anzahl der Einblendungen zurück." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/youtube_impression_calculator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Calculadora de impresiones de YouTube | toolbox" />
-  <meta name="twitter:description" content="Estima las impresiones de YouTube necesarias a partir de vistas procedentes de impresiones y del CTR de miniaturas." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "Ventas, marketing y audiencia", "item": "https://www.toolboxapp.cc/es/calculator/categories/sales-marketing-audience/" },
-          { "@type": "ListItem", "position": 3, "name": "Calculadora de impresiones de YouTube", "item": "https://www.toolboxapp.cc/es/calculator/youtube_impression_calculator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Calculadora de impresiones de YouTube",
-        "url": "https://www.toolboxapp.cc/es/calculator/youtube_impression_calculator/",
-        "description": "Estima las impresiones de YouTube necesarias a partir de vistas procedentes de impresiones y del CTR de miniaturas.",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "¿Puedo usar todas las vistas del vídeo?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Solo si todas pertenecen al mismo universo de impresiones y CTR. En la práctica, distintas fuentes de tráfico pueden no ser equivalentes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Cómo introduzco un CTR del 6 %?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Escribe 6, no 0,06. La calculadora realiza internamente la conversión a decimal."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Qué ocurre con un CTR muy bajo?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Para conseguir las mismas vistas se requieren muchas más impresiones, por lo que el resultado aumenta rápidamente."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Puede el CTR ser cero?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No para este cálculo inverso, porque implicaría dividir entre cero. Debe ser mayor que 0 %."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿En qué se diferencia de la calculadora de alcance?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Las impresiones cuentan exposiciones totales; el alcance intenta estimar personas únicas y necesita una frecuencia media."
-      }
-    }
-  ]
-}
-</script>
-
+  <meta name="twitter:title" content="YouTube-Impressionen schätzen" />
+  <meta name="twitter:description" content="Rechne aus der Klickrate eines Thumbnails und den zugehörigen Aufrufen auf die Anzahl der Einblendungen zurück." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Vertrieb, Marketing & Zielgruppen","item":"https://www.toolboxapp.cc/de/calculator/categories/sales-marketing-audience/"},{"@type":"ListItem","position":3,"name":"YouTube-Impressionen schätzen","item":"https://www.toolboxapp.cc/de/calculator/youtube_impression_calculator/"}]},{"@type":"WebApplication","name":"YouTube-Impressionen schätzen","description":"Rechne aus der Klickrate eines Thumbnails und den zugehörigen Aufrufen auf die Anzahl der Einblendungen zurück.","url":"https://www.toolboxapp.cc/de/calculator/youtube_impression_calculator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Warum weicht das Ergebnis vom Bericht ab?","acceptedAnswer":{"@type":"Answer","text":"Schon eine gerundete Klickrate kann bei vielen Aufrufen eine merkliche Abweichung verursachen."}},{"@type":"Question","name":"Welche Aufrufe zählen?","acceptedAnswer":{"@type":"Answer","text":"Nur solche, die aus den betrachteten Impressionen hervorgegangen sind."}},{"@type":"Question","name":"Wie gebe ich sechs Prozent ein?","acceptedAnswer":{"@type":"Answer","text":"Trage 6 in das CTR-Feld ein."}},{"@type":"Question","name":"Was passiert bei niedriger CTR?","acceptedAnswer":{"@type":"Answer","text":"Dieselbe Aufrufzahl setzt mehr Impressionen voraus."}},{"@type":"Question","name":"Warum ist null ausgeschlossen?","acceptedAnswer":{"@type":"Answer","text":"Bei einer CTR von null ist die Rückrechnung unmöglich."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -794,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -818,163 +754,123 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/es/">Inicio</a> / <a href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a> / Calculadora de impresiones de YouTube
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Calculadora de impresiones de YouTube</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Calculadora de impresiones de YouTube a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Esta calculadora estima cuántas impresiones fueron necesarias para generar un determinado número de vistas cuando conoces la tasa de clics de impresiones (CTR). Es la operación inversa a aplicar un CTR sobre un volumen de impresiones: divide las vistas atribuibles a impresiones entre el porcentaje de clics.<br><br>Puede ser útil para reconstruir escenarios, planificar objetivos o comprobar la coherencia entre vistas y CTR. Debes usar vistas que realmente procedan de impresiones medibles y un CTR expresado para el mismo conjunto de tráfico. No todas las reproducciones de YouTube necesariamente parten de una impresión contabilizada, de modo que el resultado es una estimación condicionada por los datos introducidos.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Calculadora de impresiones de YouTube">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a> / YouTube-Impressionen schätzen</div>
+    <div class="title-row"><h1 class="page-title">YouTube-Impressionen schätzen</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="YouTube-Impressionen schätzen zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Rechne aus der Klickrate eines Thumbnails und den zugehörigen Aufrufen auf die Anzahl der Einblendungen zurück.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="YouTube-Impressionen schätzen">
       <div class="panel input-panel">
-        <h2 class="panel-title">Vistas y CTR</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="views">Vistas procedentes de impresiones</label><div class="input-wrap"><input class="input-control" id="views" type="number" value="25000" min="0" max="100000000000" step="1" inputmode="decimal" /></div></div><div class="field"><label for="ctr">CTR de impresiones</label><div class="input-wrap"><input class="input-control" id="ctr" type="number" value="5.2" min="0.01" max="100" step="0.01" inputmode="decimal" /><span class="suffix">%</span></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="views">Aufrufe aus Impressionen</label><div class="input-wrap"><input class="input-control" id="views" type="number" value="25000" min="0" max="100000000000" step="1" inputmode="decimal" /></div></div><div class="field"><label for="ctr">Klickrate (CTR)</label><div class="input-wrap"><input class="input-control" id="ctr" type="number" value="5.2" min="0.01" max="100" step="0.01" inputmode="decimal" /><span class="suffix">%</span></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Impresiones estimadas</div>
-            
+          <div class="result-label" id="resultLabel">Geschätzte Impressionen</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>CTR aplicado</span><strong id="ctrOut">—</strong></div><div class="result-row"><span>Vistas introducidas</span><strong id="viewsOut">—</strong></div><div class="result-row"><span>Impresiones por vista</span><strong id="impPerView">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Eingesetzte Klickrate</span><strong id="ctrOut">—</strong></div><div class="result-row"><span>Zugeordnete Aufrufe</span><strong id="viewsOut">—</strong></div><div class="result-row"><span>Impressionen je Aufruf</span><strong id="impPerView">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>1. Introduce las vistas atribuibles</strong><br>Usa solo las vistas que correspondan al tráfico asociado a impresiones.</p><p><strong>2. Añade el CTR</strong><br>Escribe la tasa de clics como porcentaje, por ejemplo 5,2 para un 5,2 %.</p><p><strong>3. Comprueba que los datos coincidan</strong><br>Vistas y CTR deben pertenecer al mismo periodo y conjunto de contenido.</p><p><strong>4. Consulta las impresiones</strong><br>La herramienta divide las vistas entre el CTR convertido a decimal.</p><p><strong>5. Interpreta la estimación</strong><br>Recuerda que otras fuentes de vistas pueden no estar representadas en este cálculo.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Nimm nur die Aufrufe, die den erfassten Impressionen zugeordnet sind. Für eine Klickrate von fünf Prozent gibst du 5 ein.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <span class="formula">Impresiones estimadas = Vistas desde impresiones ÷ (CTR ÷ 100)</span><p>El CTR se convierte de porcentaje a decimal antes de dividir. Por ejemplo, 5 % se utiliza como 0,05. El modelo supone que las vistas introducidas son las generadas por esas impresiones.</p>
-            <h3>Qué significa el resultado</h3>
-            <p>El resultado representa el volumen aproximado de impresiones necesario para producir las vistas indicadas al CTR especificado.</p>
-            <p>Si incluyes vistas procedentes de fuentes que no generan impresiones comparables, la estimación puede resultar inflada.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">Impressionen ≈ zugeordnete Aufrufe ÷ (CTR ÷ 100)</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> 31.500 vistas procedentes de impresiones y un CTR del 4,5 %.</p><p><strong>Cálculo:</strong> 4,5 % = 0,045. Impresiones = 31.500 ÷ 0,045 = 700.000.</p><p><strong>Resultado:</strong> se estiman unas 700.000 impresiones para generar esas vistas con un CTR del 4,5 %.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Aufrufe aus Impressionen <strong>25.000</strong></li><li>Klickrate (CTR) <strong>5,2 %</strong></li></ul><p>Geschätzte Impressionen <strong>480.769</strong></p><ul><li>Eingesetzte Klickrate <strong>5,20 %</strong></li><li>Zugeordnete Aufrufe <strong>25.000</strong></li><li>Impressionen je Aufruf <strong>19,23×</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿Puedo usar todas las vistas del vídeo?</h3><p>Solo si todas pertenecen al mismo universo de impresiones y CTR. En la práctica, distintas fuentes de tráfico pueden no ser equivalentes.</p></div><div class="faq-item"><h3 class="faq-question">¿Cómo introduzco un CTR del 6 %?</h3><p>Escribe 6, no 0,06. La calculadora realiza internamente la conversión a decimal.</p></div><div class="faq-item"><h3 class="faq-question">¿Qué ocurre con un CTR muy bajo?</h3><p>Para conseguir las mismas vistas se requieren muchas más impresiones, por lo que el resultado aumenta rápidamente.</p></div><div class="faq-item"><h3 class="faq-question">¿Puede el CTR ser cero?</h3><p>No para este cálculo inverso, porque implicaría dividir entre cero. Debe ser mayor que 0 %.</p></div><div class="faq-item"><h3 class="faq-question">¿En qué se diferencia de la calculadora de alcance?</h3><p>Las impresiones cuentan exposiciones totales; el alcance intenta estimar personas únicas y necesita una frecuencia media.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Warum weicht das Ergebnis vom Bericht ab?</h3><p>Schon eine gerundete Klickrate kann bei vielen Aufrufen eine merkliche Abweichung verursachen.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Welche Aufrufe zählen?</h3><p>Nur solche, die aus den betrachteten Impressionen hervorgegangen sind.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie gebe ich sechs Prozent ein?</h3><p>Trage 6 in das CTR-Feld ein.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Was passiert bei niedriger CTR?</h3><p>Dieselbe Aufrufzahl setzt mehr Impressionen voraus.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Warum ist null ausgeschlossen?</h3><p>Bei einer CTR von null ist die Rückrechnung unmöglich.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/youtube_cpm_calculator/"><span><strong>YouTube CPM Calculator</strong><br><small style="color:#888">Usa impresiones como base para estimar costes por mil.</small></span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/youtube_reach_calculator/"><span><strong>YouTube Reach Calculator</strong><br><small style="color:#888">Convierte el volumen de impresiones en alcance único estimado.</small></span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/youtube_frequency_calculator/"><span><strong>YouTube Frequency Calculator</strong><br><small style="color:#888">Calcula cuántas veces, de media, se expone cada persona.</small></span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/youtube_conversion_calculator/"><span><strong>YouTube Conversion Calculator</strong><br><small style="color:#888">Permite enlazar vistas derivadas de impresiones con acciones posteriores.</small></span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/youtube_cpm_calculator/"><span>YouTube-CPM berechnen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/youtube_reach_calculator/"><span>YouTube-Reichweite schätzen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/youtube_frequency_calculator/"><span>YouTube-Kontakthäufigkeit berechnen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/youtube_conversion_calculator/"><span>YouTube-Conversion-Rate berechnen</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Los resultados son estimaciones basadas en los datos introducidos y no constituyen una garantía de rendimiento.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Calculadora de impresiones de YouTube",
+      name: "YouTube-Impressionen schätzen",
       url: window.location.pathname
     };
 
@@ -992,7 +888,7 @@
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Calculadora de impresiones de YouTube ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -1017,15 +913,15 @@
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError();const v=optionalNumber("views"),c=optionalNumber("ctr");if(!finite(v)||v<0)return invalidate("views","Introduce vistas válidas.");if(!finite(c)||c<=0||c>100)return invalidate("ctr","El CTR debe estar entre 0 y 100 %.");const imp=v/(c/100);setText("mainResult",formatNumber(imp,0));setText("ctrOut",formatPercent(c,2));setText("viewsOut",formatNumber(v,0));setText("impPerView",v>0?`${formatNumber(imp/v,2)}×`:"—");}
+    function calculate(){clearError();const v=optionalNumber("views"),c=optionalNumber("ctr");if(!finite(v)||v<0)return invalidate("views","Gib eine gültige Aufrufzahl ein.");if(!finite(c)||c<=0||c>100)return invalidate("ctr","Die Klickrate muss über 0 % liegen und darf 100 % nicht überschreiten.");const imp=v/(c/100);setText("mainResult",formatNumber(imp,0));setText("ctrOut",formatPercent(c,2));setText("viewsOut",formatNumber(v,0));setText("impPerView",v>0?`${formatNumber(imp/v,2)}×`:"—");}
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

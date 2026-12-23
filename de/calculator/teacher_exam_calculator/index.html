@@ -1,95 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Calcula la nota porcentual de un examen a partir de los puntos obtenidos, los puntos posibles y una bonificación opcional." />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/teacher_exam_calculator/" />
+  <meta name="description" content="Wie viel Prozent der möglichen Punkte hat ein Prüfling erreicht? Bonuspunkte erhöhen die Wertung, während die Höchstpunktzahl gleich bleibt." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/teacher_exam_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/teacher_exam_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/teacher_exam_calculator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/teacher_exam_calculator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/teacher_exam_calculator/" />
-  <title>Calculadora de examen para profesores | toolbox</title>
+  <title>Prüfungspunkte in Prozent umrechnen | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Calculadora de examen para profesores | toolbox" />
-  <meta property="og:description" content="Calcula la nota porcentual de un examen a partir de los puntos obtenidos, los puntos posibles y una bonificación opcional." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/teacher_exam_calculator/" />
+  <meta property="og:title" content="Prüfungspunkte in Prozent umrechnen" />
+  <meta property="og:description" content="Wie viel Prozent der möglichen Punkte hat ein Prüfling erreicht? Bonuspunkte erhöhen die Wertung, während die Höchstpunktzahl gleich bleibt." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/teacher_exam_calculator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Calculadora de examen para profesores | toolbox" />
-  <meta name="twitter:description" content="Calcula la nota porcentual de un examen a partir de los puntos obtenidos, los puntos posibles y una bonificación opcional." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "Aprendizaje y calificaciones", "item": "https://www.toolboxapp.cc/es/calculator/categories/learning-grades/" },
-          { "@type": "ListItem", "position": 3, "name": "Calculadora de examen para profesores", "item": "https://www.toolboxapp.cc/es/calculator/teacher_exam_calculator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Calculadora de examen para profesores",
-        "url": "https://www.toolboxapp.cc/es/calculator/teacher_exam_calculator/",
-        "description": "Calcula la nota porcentual de un examen a partir de los puntos obtenidos, los puntos posibles y una bonificación opcional.",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "¿Puede salir una nota superior al 100 %?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí. Si la bonificación hace que los puntos computados superen la puntuación máxima, el porcentaje será superior al 100 %. Puedes limitarlo según tu política de evaluación."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Debo cambiar los puntos posibles cuando hay puntos extra?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No necesariamente. En este modelo la bonificación se suma a los puntos obtenidos y el máximo original se mantiene, de modo que el extra realmente puede elevar la nota por encima del 100 %."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Sirve para exámenes con preguntas de distinto valor?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí, siempre que primero conviertas cada pregunta a puntos y uses la suma de esos puntos como puntuación máxima."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Qué ocurre si un alumno obtiene 0 puntos?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "El resultado será 0 % si no hay bonificación. La puntuación máxima debe ser mayor que cero para poder calcular el porcentaje."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿En qué se diferencia de una calculadora de nota ponderada?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Esta herramienta convierte puntos de una sola prueba en porcentaje. Una calculadora ponderada combina varias actividades o categorías con pesos distintos."
-      }
-    }
-  ]
-}
-  </script>
-
+  <meta name="twitter:title" content="Prüfungspunkte in Prozent umrechnen" />
+  <meta name="twitter:description" content="Wie viel Prozent der möglichen Punkte hat ein Prüfling erreicht? Bonuspunkte erhöhen die Wertung, während die Höchstpunktzahl gleich bleibt." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Lernen & Noten","item":"https://www.toolboxapp.cc/de/calculator/categories/learning-grades/"},{"@type":"ListItem","position":3,"name":"Prüfungspunkte in Prozent umrechnen","item":"https://www.toolboxapp.cc/de/calculator/teacher_exam_calculator/"}]},{"@type":"WebApplication","name":"Prüfungspunkte in Prozent umrechnen","description":"Wie viel Prozent der möglichen Punkte hat ein Prüfling erreicht? Bonuspunkte erhöhen die Wertung, während die Höchstpunktzahl gleich bleibt.","url":"https://www.toolboxapp.cc/de/calculator/teacher_exam_calculator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Warum ist die Differenz negativ?","acceptedAnswer":{"@type":"Answer","text":"Die gewertete Punktzahl übersteigt das Maximum. Das Ergebnis wird nicht bei 100 % gekappt."}},{"@type":"Question","name":"Ändert ein Bonus das Maximum?","acceptedAnswer":{"@type":"Answer","text":"Die reguläre Höchstpunktzahl bleibt gleich."}},{"@type":"Question","name":"Sind unterschiedlich bewertete Aufgaben möglich?","acceptedAnswer":{"@type":"Answer","text":"Ja, addiere erst die Punkte der einzelnen Aufgaben."}},{"@type":"Question","name":"Was ergibt null Punkte ohne Bonus?","acceptedAnswer":{"@type":"Answer","text":"Das Ergebnis ist 0 %."}},{"@type":"Question","name":"Wann brauche ich eine gewichtete Note?","acceptedAnswer":{"@type":"Answer","text":"Wenn Teilnoten feste Anteile an der Gesamtnote haben."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -794,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -818,163 +754,123 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> / <a href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a> / Calculadora de examen para profesores
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Calculadora de examen para profesores</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Calculadora de examen para profesores a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Calcula de forma rápida la nota porcentual de un examen a partir de los puntos que ha obtenido un alumno y la puntuación máxima de la prueba. La calculadora permite añadir una bonificación opcional, útil cuando el examen incluye puntos extra que se suman al resultado sin alterar la puntuación máxima original.<br><br>Puede servir a docentes que necesitan revisar resultados individuales, comprobar conversiones de puntos a porcentajes o mantener un criterio consistente al corregir varias pruebas. El resultado principal muestra el porcentaje final y, como apoyo, presenta los puntos computados, los puntos posibles y la diferencia respecto al máximo.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Calculadora de examen para profesores">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a> / Prüfungspunkte in Prozent umrechnen</div>
+    <div class="title-row"><h1 class="page-title">Prüfungspunkte in Prozent umrechnen</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Prüfungspunkte in Prozent umrechnen zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Wie viel Prozent der möglichen Punkte hat ein Prüfling erreicht? Bonuspunkte erhöhen die Wertung, während die Höchstpunktzahl gleich bleibt.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="Prüfungspunkte in Prozent umrechnen">
       <div class="panel input-panel">
-        <h2 class="panel-title">Datos del examen</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="total">Puntos posibles</label><div class="input-wrap"><input class="input-control" id="total" type="number" value="100" min="1" max="10000" step="0.5" /><span class="suffix">pts</span></div></div><div class="field"><label for="earned">Puntos obtenidos</label><div class="input-wrap"><input class="input-control" id="earned" type="number" value="82" min="0" max="10000" step="0.5" /><span class="suffix">pts</span></div></div><div class="field"><label for="bonus">Bonificación opcional</label><div class="input-wrap"><input class="input-control" id="bonus" type="number" value="3" min="0" max="1000" step="0.5" /><span class="suffix">pts</span></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="total">Maximalpunktzahl</label><div class="input-wrap"><input class="input-control" id="total" type="number" value="100" min="1" max="10000" step="0.5" /><span class="suffix">Pkt.</span></div></div><div class="field"><label for="earned">Erreichte Punkte</label><div class="input-wrap"><input class="input-control" id="earned" type="number" value="82" min="0" max="10000" step="0.5" /><span class="suffix">Pkt.</span></div></div><div class="field"><label for="bonus">Bonuspunkte</label><div class="input-wrap"><input class="input-control" id="bonus" type="number" value="3" min="0" max="1000" step="0.5" /><span class="suffix">Pkt.</span></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Nota del examen</div>
-            
+          <div class="result-label" id="resultLabel">Prüfungsergebnis</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Puntos computados</span><strong id="usedPoints">—</strong></div><div class="result-row"><span>Puntos posibles</span><strong id="possiblePoints">—</strong></div><div class="result-row"><span>Diferencia frente al máximo</span><strong id="gapPoints">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Punkte mit Bonus</span><strong id="usedPoints">—</strong></div><div class="result-row"><span>Maximalpunktzahl</span><strong id="possiblePoints">—</strong></div><div class="result-row"><span>Fehlende Punkte bis zum Maximum</span><strong id="gapPoints">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>1. Indica la puntuación máxima</strong><br>Introduce los puntos totales que se pueden obtener en el examen.</p><p><strong>2. Añade los puntos obtenidos</strong><br>Escribe la puntuación conseguida por el alumno antes de aplicar cualquier bonificación.</p><p><strong>3. Incluye puntos extra si procede</strong><br>Si existe una bonificación, introdúcela como puntos adicionales. Déjala en 0 si no se aplica.</p><p><strong>4. Revisa el porcentaje final</strong><br>La nota se actualiza automáticamente al cambiar cualquier dato.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Trage zuerst die regulär erreichbaren Punkte ein. Erfasse Zusatzpunkte getrennt und lasse das Bonusfeld bei Bedarf leer.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <span class="formula">Nota (%) = ((Puntos obtenidos + Bonificación) / Puntos posibles) × 100</span><p>Los puntos obtenidos y la bonificación se expresan en la misma unidad que la puntuación máxima. La fórmula puede producir un valor superior al 100 % si se conceden puntos extra; corresponde al docente decidir si limita la calificación final a 100 %.</p>
-            <h3>Qué significa el resultado</h3>
-            <p>El resultado representa la proporción de puntos computados respecto al máximo original del examen.</p>
-            <p>La calculadora no asigna automáticamente letras o niveles de logro porque esas escalas dependen del centro, del curso o del sistema de evaluación.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">Ergebnis in % = (erreichte Punkte + Bonus) ÷ Maximalpunktzahl × 100</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> un examen vale 80 puntos, el alumno obtiene 68 y recibe 2 puntos extra.</p><p><strong>Cálculo:</strong> (68 + 2) / 80 × 100 = 87,5 %.</p><p><strong>Resultado:</strong> la nota porcentual es <strong>87,5 %</strong>.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Maximalpunktzahl <strong>100 Pkt.</strong></li><li>Erreichte Punkte <strong>82 Pkt.</strong></li><li>Bonuspunkte <strong>3 Pkt.</strong></li></ul><p>Prüfungsergebnis <strong>85,00 %</strong></p><ul><li>Punkte mit Bonus <strong>85 Pkt.</strong></li><li>Maximalpunktzahl <strong>100 Pkt.</strong></li><li>Fehlende Punkte bis zum Maximum <strong>15 Pkt.</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿Puede salir una nota superior al 100 %?</h3><p>Sí. Si la bonificación hace que los puntos computados superen la puntuación máxima, el porcentaje será superior al 100 %. Puedes limitarlo según tu política de evaluación.</p></div><div class="faq-item"><h3 class="faq-question">¿Debo cambiar los puntos posibles cuando hay puntos extra?</h3><p>No necesariamente. En este modelo la bonificación se suma a los puntos obtenidos y el máximo original se mantiene, de modo que el extra realmente puede elevar la nota por encima del 100 %.</p></div><div class="faq-item"><h3 class="faq-question">¿Sirve para exámenes con preguntas de distinto valor?</h3><p>Sí, siempre que primero conviertas cada pregunta a puntos y uses la suma de esos puntos como puntuación máxima.</p></div><div class="faq-item"><h3 class="faq-question">¿Qué ocurre si un alumno obtiene 0 puntos?</h3><p>El resultado será 0 % si no hay bonificación. La puntuación máxima debe ser mayor que cero para poder calcular el porcentaje.</p></div><div class="faq-item"><h3 class="faq-question">¿En qué se diferencia de una calculadora de nota ponderada?</h3><p>Esta herramienta convierte puntos de una sola prueba en porcentaje. Una calculadora ponderada combina varias actividades o categorías con pesos distintos.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Warum ist die Differenz negativ?</h3><p>Die gewertete Punktzahl übersteigt das Maximum. Das Ergebnis wird nicht bei 100 % gekappt.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Ändert ein Bonus das Maximum?</h3><p>Die reguläre Höchstpunktzahl bleibt gleich.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Sind unterschiedlich bewertete Aufgaben möglich?</h3><p>Ja, addiere erst die Punkte der einzelnen Aufgaben.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Was ergibt null Punkte ohne Bonus?</h3><p>Das Ergebnis ist 0 %.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wann brauche ich eine gewichtete Note?</h3><p>Wenn Teilnoten feste Anteile an der Gesamtnote haben.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/exam_grade_calculator/"><span>Exam Grade Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/quiz_grade_calculator/"><span>Quiz Grade Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/weighted_grade_calculator/"><span>Weighted Grade Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/class_average_calculator/"><span>Class Average Calculator</span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/exam_grade_calculator/"><span>Prüfungsnote berechnen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/quiz_grade_calculator/"><span>Quiznote berechnen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/weighted_grade_calculator/"><span>Gewichteter Notendurchschnitt</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/class_average_calculator/"><span>Klassendurchschnitt</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Los resultados son orientativos y dependen de los datos introducidos.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Calculadora de examen para profesores",
+      name: "Prüfungspunkte in Prozent umrechnen",
       url: window.location.pathname
     };
 
@@ -992,7 +888,7 @@
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Calculadora de examen para profesores ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -1017,15 +913,15 @@
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError(); const total=Number(byId("total").value), earned=Number(byId("earned").value), bonus=optionalNumber("bonus",0); if(!finite(total)||total<=0) return invalidate("total","Los puntos posibles deben ser mayores que 0."); if(!finite(earned)||earned<0) return invalidate("earned","Los puntos obtenidos no pueden ser negativos."); if(!finite(bonus)||bonus<0) return invalidate("bonus","La bonificación no puede ser negativa."); const used=earned+bonus, pct=used/total*100, gap=total-used; setText("mainResult",formatPercent(pct,2)); setText("usedPoints",`${formatNumber(used,2)} pts`); setText("possiblePoints",`${formatNumber(total,2)} pts`); setText("gapPoints",`${formatNumber(gap,2)} pts`);}
+    function calculate(){clearError(); const total=Number(byId("total").value), earned=Number(byId("earned").value), bonus=optionalNumber("bonus",0); if(!finite(total)||total<=0) return invalidate("total","Die Maximalpunktzahl muss größer als null sein."); if(!finite(earned)||earned<0) return invalidate("earned","Die erreichte Punktzahl darf nicht negativ sein."); if(!finite(bonus)||bonus<0) return invalidate("bonus","Der Bonus darf nicht negativ sein."); const used=earned+bonus, pct=used/total*100, gap=total-used; setText("mainResult",formatPercent(pct,2)); setText("usedPoints",`${formatNumber(used,2)} Pkt.`); setText("possiblePoints",`${formatNumber(total,2)} Pkt.`); setText("gapPoints",`${formatNumber(gap,2)} Pkt.`);}
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

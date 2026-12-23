@@ -1,95 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Calcula el coste estimado de tokens de entrada y salida en servicios de IA a partir del volumen de uso y las tarifas que indiques." />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/ai_token_cost_estimator/" />
+  <meta name="description" content="Schätze die Kosten eines Sprachmodells bei getrennten Tarifen für Ein- und Ausgabe." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/ai_token_cost_estimator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/ai_token_cost_estimator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/ai_token_cost_estimator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/ai_token_cost_estimator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/ai_token_cost_estimator/" />
-  <title>Estimador de coste de tokens de IA | toolbox</title>
+  <title>KI-Tokenkosten berechnen | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Estimador de coste de tokens de IA | toolbox" />
-  <meta property="og:description" content="Calcula el coste estimado de tokens de entrada y salida en servicios de IA a partir del volumen de uso y las tarifas que indiques." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/ai_token_cost_estimator/" />
+  <meta property="og:title" content="KI-Tokenkosten berechnen" />
+  <meta property="og:description" content="Schätze die Kosten eines Sprachmodells bei getrennten Tarifen für Ein- und Ausgabe." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/ai_token_cost_estimator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Estimador de coste de tokens de IA | toolbox" />
-  <meta name="twitter:description" content="Calcula el coste estimado de tokens de entrada y salida en servicios de IA a partir del volumen de uso y las tarifas que indiques." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "IA, datos y tecnología", "item": "https://www.toolboxapp.cc/es/calculator/categories/ai-data-technology/" },
-          { "@type": "ListItem", "position": 3, "name": "Estimador de coste de tokens de IA", "item": "https://www.toolboxapp.cc/es/calculator/ai_token_cost_estimator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Estimador de coste de tokens de IA",
-        "url": "https://www.toolboxapp.cc/es/calculator/ai_token_cost_estimator/",
-        "description": "Calcula el coste estimado de tokens de entrada y salida en servicios de IA a partir del volumen de uso y las tarifas que indiques.",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "¿Por qué se separan los tokens de entrada y de salida?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Muchos modelos asignan precios distintos a los tokens que reciben y a los que generan. Separarlos evita aplicar una tarifa incorrecta al volumen total."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Qué ocurre si solo conozco el total de tokens?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Reparte el total entre entrada y salida usando una estimación basada en tus registros. Si no puedes hacerlo, el resultado será menos preciso cuando las dos tarifas sean diferentes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Debo incluir tokens de contexto e historial?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí, si el proveedor los factura como parte de la entrada. En una conversación larga, el historial reenviado puede representar una parte importante del consumo."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Sirve para precios con caché?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí, pero debes reflejar la tarifa efectiva correspondiente. Si una parte de los tokens tiene un precio de caché distinto, conviene calcular ese bloque por separado."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Cómo puedo usar el resultado para presupuestar?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Multiplica o ajusta el volumen de tokens hasta representar un día, un mes o una campaña. Mantén el mismo periodo para todos los valores que compares."
-      }
-    }
-  ]
-}
-</script>
-
+  <meta name="twitter:title" content="KI-Tokenkosten berechnen" />
+  <meta name="twitter:description" content="Schätze die Kosten eines Sprachmodells bei getrennten Tarifen für Ein- und Ausgabe." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"KI, Daten & Technologie","item":"https://www.toolboxapp.cc/de/calculator/categories/ai-data-technology/"},{"@type":"ListItem","position":3,"name":"KI-Tokenkosten berechnen","item":"https://www.toolboxapp.cc/de/calculator/ai_token_cost_estimator/"}]},{"@type":"WebApplication","name":"KI-Tokenkosten berechnen","description":"Schätze die Kosten eines Sprachmodells bei getrennten Tarifen für Ein- und Ausgabe.","url":"https://www.toolboxapp.cc/de/calculator/ai_token_cost_estimator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Warum ändert sich der Mischpreis?","acceptedAnswer":{"@type":"Answer","text":"Bei unterschiedlichen Tarifen hängt er vom Verhältnis zwischen Eingabe und Ausgabe ab."}},{"@type":"Question","name":"Warum getrennte Tarife?","acceptedAnswer":{"@type":"Answer","text":"Eingabe und Ausgabe können unterschiedlich viel kosten."}},{"@type":"Question","name":"Was mache ich bei unbekannter Aufteilung?","acceptedAnswer":{"@type":"Answer","text":"Vergleiche mehrere plausible Verhältnisse bei unveränderter Gesamtmenge."}},{"@type":"Question","name":"Zählt der Verlauf dazu?","acceptedAnswer":{"@type":"Answer","text":"Nimm alle als Eingabe abgerechneten Kontexttokens auf."}},{"@type":"Question","name":"Wie behandle ich Cache-Tarife?","acceptedAnswer":{"@type":"Answer","text":"Rechne die betroffenen Tokens zu ihrem eigenen Preis ab."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -794,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -818,163 +754,123 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> / <a href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a> / Estimador de coste de tokens de IA
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Estimador de coste de tokens de IA</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Estimador de coste de tokens de IA a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Este estimador calcula cuánto puede costar un volumen determinado de tokens de entrada y salida en un servicio de inteligencia artificial. Es útil para comparar escenarios de uso antes de lanzar una función, revisar el gasto de una carga de trabajo existente o traducir una previsión de tokens a una cifra monetaria.<br><br>Las tarifas por token varían entre proveedores, modelos y modalidades, por lo que la calculadora no presupone un precio fijo. Introduce el precio vigente por millón de tokens para cada tipo de tráfico. El resultado separa el coste de entrada y el de salida y muestra también el coste medio por cada mil tokens procesados.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Estimador de coste de tokens de IA">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a> / KI-Tokenkosten berechnen</div>
+    <div class="title-row"><h1 class="page-title">KI-Tokenkosten berechnen</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="KI-Tokenkosten berechnen zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Schätze die Kosten eines Sprachmodells bei getrennten Tarifen für Ein- und Ausgabe.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="KI-Tokenkosten berechnen">
       <div class="panel input-panel">
-        <h2 class="panel-title">Datos de cálculo</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="inputTokens">Tokens de entrada</label><div class="input-wrap"><input class="input-control" id="inputTokens" type="number" value="250000" min="0" max="1000000000000" step="1" inputmode="decimal" /><span class="suffix">tokens</span></div></div><div class="field"><label for="outputTokens">Tokens de salida</label><div class="input-wrap"><input class="input-control" id="outputTokens" type="number" value="75000" min="0" max="1000000000000" step="1" inputmode="decimal" /><span class="suffix">tokens</span></div></div><div class="field"><label for="inputRate">Precio de entrada por 1 M de tokens</label><div class="input-wrap"><input class="input-control" id="inputRate" type="number" value="2.5" min="0" max="1000000" step="0.0001" inputmode="decimal" /><span class="suffix">USD</span></div></div><div class="field"><label for="outputRate">Precio de salida por 1 M de tokens</label><div class="input-wrap"><input class="input-control" id="outputRate" type="number" value="10" min="0" max="1000000" step="0.0001" inputmode="decimal" /><span class="suffix">USD</span></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="inputTokens">Eingabetokens</label><div class="input-wrap"><input class="input-control" id="inputTokens" type="number" value="250000" min="0" max="1000000000000" step="1" inputmode="decimal" /><span class="suffix">Tokens</span></div></div><div class="field"><label for="outputTokens">Ausgabetokens</label><div class="input-wrap"><input class="input-control" id="outputTokens" type="number" value="75000" min="0" max="1000000000000" step="1" inputmode="decimal" /><span class="suffix">Tokens</span></div></div><div class="field"><label for="inputRate">Preis je Mio. Eingabetokens</label><div class="input-wrap"><input class="input-control" id="inputRate" type="number" value="2.5" min="0" max="1000000" step="0.0001" inputmode="decimal" /><span class="suffix">USD</span></div></div><div class="field"><label for="outputRate">Preis je Mio. Ausgabetokens</label><div class="input-wrap"><input class="input-control" id="outputRate" type="number" value="10" min="0" max="1000000" step="0.0001" inputmode="decimal" /><span class="suffix">USD</span></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
         <div class="ad-slot">Espacio publicitario</div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Coste total estimado</div>
-            
+          <div class="result-label" id="resultLabel">Tokenkosten insgesamt</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Coste de entrada</span><strong id="inputCost">—</strong></div><div class="result-row"><span>Coste de salida</span><strong id="outputCost">—</strong></div><div class="result-row"><span>Tokens totales</span><strong id="totalTokens">—</strong></div><div class="result-row"><span>Coste por 1.000 tokens</span><strong id="costPerK">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Eingabekosten</span><strong id="inputCost">—</strong></div><div class="result-row"><span>Ausgabekosten</span><strong id="outputCost">—</strong></div><div class="result-row"><span>Tokens insgesamt</span><strong id="totalTokens">—</strong></div><div class="result-row"><span>Mischpreis je 1.000 Tokens</span><strong id="costPerK">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
         <div class="ad-slot">Espacio publicitario</div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <ol><li><strong>Indica los tokens de entrada.</strong> Incluye el texto enviado al modelo: instrucciones, contexto, historial y mensaje del usuario.</li><li><strong>Añade los tokens de salida.</strong> Usa la cantidad de tokens generados por el modelo en el mismo periodo.</li><li><strong>Introduce las tarifas vigentes.</strong> Escribe el precio por un millón de tokens de entrada y de salida según tu proveedor o modelo.</li><li><strong>Revisa el desglose.</strong> La calculadora separa ambos costes y suma el gasto estimado total.</li><li><strong>Compara escenarios.</strong> Cambia volumen o tarifas para evaluar modelos, límites de respuesta o niveles de tráfico distintos.</li></ol>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Übernimm die Tokenmengen aus der Verbrauchsstatistik und gib beide Preise pro Million Tokens an. Die voreingestellten Preise sind Beispielwerte. Prüfe die Abrechnungseinheit und verwende den für dich geltenden Tarif.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <span class="formula">Coste total = (tokens de entrada / 1.000.000 × tarifa de entrada) + (tokens de salida / 1.000.000 × tarifa de salida)</span><p>Las tarifas se expresan por millón de tokens y el resultado monetario utiliza la misma divisa que hayas tomado como referencia al introducirlas. Si tu proveedor aplica descuentos por caché, procesamiento por lotes u otros conceptos, introduce una tarifa efectiva equivalente o calcula esos componentes por separado.</p>
-            <h3>Qué significa el resultado</h3>
-            <p>El resultado aproxima el gasto correspondiente al volumen de tokens indicado con las tarifas introducidas.</p>
-            <p>No incluye impuestos, créditos promocionales ni cargos adicionales que no estén reflejados en las tarifas.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">Kosten = (Eingabetokens × Eingabepreis + Ausgabetokens × Ausgabepreis) ÷ 1.000.000</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> 250.000 tokens de entrada, 75.000 de salida, 2,50 USD por millón de entrada y 10 USD por millón de salida.</p><p><strong>Cálculo:</strong> entrada = 250.000 / 1.000.000 × 2,50 = 0,625 USD; salida = 75.000 / 1.000.000 × 10 = 0,75 USD; total = 1,375 USD.</p><p><strong>Resultado:</strong> aproximadamente 1,38 USD.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Eingabetokens <strong>250.000 Tokens</strong></li><li>Ausgabetokens <strong>75.000 Tokens</strong></li><li>Preis je Mio. Eingabetokens <strong>2,5 USD</strong></li><li>Preis je Mio. Ausgabetokens <strong>10 USD</strong></li></ul><p>Tokenkosten insgesamt <strong>1,38 $</strong></p><ul><li>Eingabekosten <strong>0,63 $</strong></li><li>Ausgabekosten <strong>0,75 $</strong></li><li>Tokens insgesamt <strong>325.000</strong></li><li>Mischpreis je 1.000 Tokens <strong>0,00 $</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿Por qué se separan los tokens de entrada y de salida?</h3><p>Muchos modelos asignan precios distintos a los tokens que reciben y a los que generan. Separarlos evita aplicar una tarifa incorrecta al volumen total.</p></div><div class="faq-item"><h3 class="faq-question">¿Qué ocurre si solo conozco el total de tokens?</h3><p>Reparte el total entre entrada y salida usando una estimación basada en tus registros. Si no puedes hacerlo, el resultado será menos preciso cuando las dos tarifas sean diferentes.</p></div><div class="faq-item"><h3 class="faq-question">¿Debo incluir tokens de contexto e historial?</h3><p>Sí, si el proveedor los factura como parte de la entrada. En una conversación larga, el historial reenviado puede representar una parte importante del consumo.</p></div><div class="faq-item"><h3 class="faq-question">¿Sirve para precios con caché?</h3><p>Sí, pero debes reflejar la tarifa efectiva correspondiente. Si una parte de los tokens tiene un precio de caché distinto, conviene calcular ese bloque por separado.</p></div><div class="faq-item"><h3 class="faq-question">¿Cómo puedo usar el resultado para presupuestar?</h3><p>Multiplica o ajusta el volumen de tokens hasta representar un día, un mes o una campaña. Mantén el mismo periodo para todos los valores que compares.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Warum ändert sich der Mischpreis?</h3><p>Bei unterschiedlichen Tarifen hängt er vom Verhältnis zwischen Eingabe und Ausgabe ab.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Warum getrennte Tarife?</h3><p>Eingabe und Ausgabe können unterschiedlich viel kosten.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Was mache ich bei unbekannter Aufteilung?</h3><p>Vergleiche mehrere plausible Verhältnisse bei unveränderter Gesamtmenge.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Zählt der Verlauf dazu?</h3><p>Nimm alle als Eingabe abgerechneten Kontexttokens auf.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie behandle ich Cache-Tarife?</h3><p>Rechne die betroffenen Tokens zu ihrem eigenen Preis ab.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/openai_api_cost_estimator/"><span>OpenAI API Cost Estimator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/llm_prompt_cost_estimator/"><span>LLM Prompt Cost Estimator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/embedding_cost_estimator/"><span>Embedding Cost Estimator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/ai_chatbot_cost_estimator/"><span>AI Chatbot Cost Estimator</span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/openai_api_cost_estimator/"><span>OpenAI-API-Kosten schätzen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/llm_prompt_cost_estimator/"><span>Kosten eines LLM-Prompts</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/embedding_cost_estimator/"><span>Embedding-Kosten berechnen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/ai_chatbot_cost_estimator/"><span>Monatskosten eines KI-Chatbots</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Las estimaciones dependen de los datos y tarifas introducidos.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Estimador de coste de tokens de IA",
+      name: "KI-Tokenkosten berechnen",
       url: window.location.pathname
     };
 
@@ -992,7 +888,7 @@
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Estimador de coste de tokens de IA ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -1017,15 +913,15 @@
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError(); const i=optionalNumber("inputTokens"),o=optionalNumber("outputTokens"),ri=optionalNumber("inputRate"),ro=optionalNumber("outputRate"); if([i,o,ri,ro].some(v=>!Number.isFinite(v)||v<0)) return showError("Introduce valores numéricos iguales o mayores que cero."); const ci=i/1e6*ri, co=o/1e6*ro, t=i+o, total=ci+co; setText("mainResult",formatMoney(total)); setText("inputCost",formatMoney(ci)); setText("outputCost",formatMoney(co)); setText("totalTokens",formatNumber(t,0)); setText("costPerK",t?formatMoney(total/t*1000):formatMoney(0));}
+    function calculate(){clearError(); const i=optionalNumber("inputTokens"),o=optionalNumber("outputTokens"),ri=optionalNumber("inputRate"),ro=optionalNumber("outputRate"); if([i,o,ri,ro].some(v=>!Number.isFinite(v)||v<0)) return showError("Gib nur Zahlen ab null ein."); const ci=i/1e6*ri, co=o/1e6*ro, t=i+o, total=ci+co; setText("mainResult",formatMoney(total)); setText("inputCost",formatMoney(ci)); setText("outputCost",formatMoney(co)); setText("totalTokens",formatNumber(t,0)); setText("costPerK",t?formatMoney(total/t*1000):formatMoney(0));}
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

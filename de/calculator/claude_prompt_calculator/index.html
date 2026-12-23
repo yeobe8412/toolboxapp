@@ -1,48 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Suma los componentes de un prompt de Claude y estima su coste por solicitud y por volumen mensual con tarifa de entrada configurable." />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/claude_prompt_calculator/" />
+  <meta name="description" content="Ermittle, welcher Teil eines Claude-Prompts die meisten Tokens belegt und wie hoch die monatlichen Eingabekosten sind." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/claude_prompt_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/claude_prompt_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/claude_prompt_calculator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/claude_prompt_calculator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/claude_prompt_calculator/" />
-  <title>Calculadora de prompts de Claude | toolbox</title>
+  <title>Claude-Prompt analysieren | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Calculadora de prompts de Claude | toolbox" />
-  <meta property="og:description" content="Suma los componentes de un prompt de Claude y estima su coste por solicitud y por volumen mensual con tarifa de entrada configurable." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/claude_prompt_calculator/" />
+  <meta property="og:title" content="Claude-Prompt analysieren" />
+  <meta property="og:description" content="Ermittle, welcher Teil eines Claude-Prompts die meisten Tokens belegt und wie hoch die monatlichen Eingabekosten sind." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/claude_prompt_calculator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Calculadora de prompts de Claude | toolbox" />
-  <meta name="twitter:description" content="Suma los componentes de un prompt de Claude y estima su coste por solicitud y por volumen mensual con tarifa de entrada configurable." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "AI, datos y tecnología", "item": "https://www.toolboxapp.cc/es/calculator/categories/ai-data-technology/" },
-          { "@type": "ListItem", "position": 3, "name": "Calculadora de prompts de Claude", "item": "https://www.toolboxapp.cc/es/calculator/claude_prompt_calculator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Calculadora de prompts de Claude",
-        "url": "https://www.toolboxapp.cc/es/calculator/claude_prompt_calculator/",
-        "description": "Suma los componentes de un prompt de Claude y estima su coste por solicitud y por volumen mensual con tarifa de entrada configurable.",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Las definiciones de herramientas cuentan como entrada?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, el uso de herramientas puede añadir tokens de entrada, incluidas definiciones y bloques relacionados. Inclúyelos si forman parte de tu solicitud."}}, {"@type": "Question", "name": "¿Debo sumar la respuesta del asistente?", "acceptedAnswer": {"@type": "Answer", "text": "No en esta calculadora. Está centrada en el prompt de entrada; el coste de salida se puede modelar con la calculadora de chatbot o una calculadora de inferencia."}}, {"@type": "Question", "name": "¿Qué hago con un documento recuperado por RAG?", "acceptedAnswer": {"@type": "Answer", "text": "Añade solo los tokens que realmente se insertan en el contexto de cada solicitud, no necesariamente el tamaño completo de tu base documental."}}, {"@type": "Question", "name": "¿La caché de prompts cambia el número de tokens?", "acceptedAnswer": {"@type": "Answer", "text": "El contenido sigue ocupando contexto, pero la facturación de lecturas y escrituras de caché puede usar tarifas distintas. Modela esos tramos por separado si necesitas un presupuesto de facturación exacto."}}, {"@type": "Question", "name": "¿Cómo sé qué parte recortar primero?", "acceptedAnswer": {"@type": "Answer", "text": "Mira el componente mayor y evalúa si puede resumirse o cargarse bajo demanda sin perder información necesaria para la tarea."}}]}</script>
-
+  <meta name="twitter:title" content="Claude-Prompt analysieren" />
+  <meta name="twitter:description" content="Ermittle, welcher Teil eines Claude-Prompts die meisten Tokens belegt und wie hoch die monatlichen Eingabekosten sind." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"KI, Daten & Technologie","item":"https://www.toolboxapp.cc/de/calculator/categories/ai-data-technology/"},{"@type":"ListItem","position":3,"name":"Claude-Prompt analysieren","item":"https://www.toolboxapp.cc/de/calculator/claude_prompt_calculator/"}]},{"@type":"WebApplication","name":"Claude-Prompt analysieren","description":"Ermittle, welcher Teil eines Claude-Prompts die meisten Tokens belegt und wie hoch die monatlichen Eingabekosten sind.","url":"https://www.toolboxapp.cc/de/calculator/claude_prompt_calculator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Sind Antworttokens enthalten?","acceptedAnswer":{"@type":"Answer","text":"Hier wird nur die Eingabe betrachtet. Die Antwortlänge beeinflusst diese Aufschlüsselung nicht."}},{"@type":"Question","name":"Wo zählen Werkzeugdefinitionen?","acceptedAnswer":{"@type":"Answer","text":"Dafür gibt es ein eigenes Eingabefeld."}},{"@type":"Question","name":"Wo gehören abgerufene Dokumente hin?","acceptedAnswer":{"@type":"Answer","text":"Zu den Kontexttokens des jeweiligen Prompts."}},{"@type":"Question","name":"Was bewirkt ein Cache?","acceptedAnswer":{"@type":"Answer","text":"Eine abweichende Abrechnung erfordert einen gesonderten Tarifansatz."}},{"@type":"Question","name":"Wo beginne ich mit dem Kürzen?","acceptedAnswer":{"@type":"Answer","text":"Prüfe den größten Bestandteil zuerst auf unnötige Wiederholungen."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -747,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -771,165 +754,123 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> / <a href="/es/calculator/categories/ai-data-technology/">AI, datos y tecnología</a> / Calculadora de prompts de Claude
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Calculadora de prompts de Claude</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Calculadora de prompts de Claude a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Calcula el tamaño total de un prompt de Claude sumando sus componentes: instrucciones del sistema, mensaje del usuario, ejemplos, contexto adicional y definiciones de herramientas. Esto ayuda a detectar qué parte del prompt domina el consumo de entrada.
-
-También puedes introducir una tarifa de entrada por millón de tokens y un volumen mensual para estimar el coste asociado al prompt antes de contar la salida del modelo. El resultado es especialmente útil para comparar versiones de un prompt largo o decidir qué contenido conviene resumir, recuperar bajo demanda o almacenar en caché.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Calculadora de prompts de Claude">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a> / Claude-Prompt analysieren</div>
+    <div class="title-row"><h1 class="page-title">Claude-Prompt analysieren</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Claude-Prompt analysieren zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Ermittle, welcher Teil eines Claude-Prompts die meisten Tokens belegt und wie hoch die monatlichen Eingabekosten sind.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="Claude-Prompt analysieren">
       <div class="panel input-panel">
-        <h2 class="panel-title">Datos de cálculo</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="sys">Tokens de sistema</label><div class="input-wrap"><input class="input-control" id="sys" type="number" value="600" min="0" max="10000000" step="1" /></div></div><div class="field"><label for="user">Tokens del usuario</label><div class="input-wrap"><input class="input-control" id="user" type="number" value="300" min="0" max="10000000" step="1" /></div></div><div class="field"><label for="examples">Tokens de ejemplos</label><div class="input-wrap"><input class="input-control" id="examples" type="number" value="1200" min="0" max="10000000" step="1" /></div></div><div class="field"><label for="context">Tokens de contexto/documentos</label><div class="input-wrap"><input class="input-control" id="context" type="number" value="4000" min="0" max="100000000" step="1" /></div></div><div class="field"><label for="tools">Tokens de herramientas</label><div class="input-wrap"><input class="input-control" id="tools" type="number" value="500" min="0" max="10000000" step="1" /></div></div><div class="field"><label for="req">Solicitudes al mes</label><div class="input-wrap"><input class="input-control" id="req" type="number" value="10000" min="0" max="1000000000" step="1" /></div></div><div class="field"><label for="price">Precio entrada por 1 M tokens</label><div class="input-wrap"><input class="input-control" id="price" type="number" value="3" min="0" max="100000" step="0.01" /><span class="suffix">USD</span></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="sys">Systemtokens</label><div class="input-wrap"><input class="input-control" id="sys" type="number" value="600" min="0" max="10000000" step="1" /></div></div><div class="field"><label for="user">Nutzernachricht in Tokens</label><div class="input-wrap"><input class="input-control" id="user" type="number" value="300" min="0" max="10000000" step="1" /></div></div><div class="field"><label for="examples">Beispieltokens</label><div class="input-wrap"><input class="input-control" id="examples" type="number" value="1200" min="0" max="10000000" step="1" /></div></div><div class="field"><label for="context">Kontexttokens</label><div class="input-wrap"><input class="input-control" id="context" type="number" value="4000" min="0" max="100000000" step="1" /></div></div><div class="field"><label for="tools">Werkzeugdefinitionen in Tokens</label><div class="input-wrap"><input class="input-control" id="tools" type="number" value="500" min="0" max="10000000" step="1" /></div></div><div class="field"><label for="req">Anfragen pro Monat</label><div class="input-wrap"><input class="input-control" id="req" type="number" value="10000" min="0" max="1000000000" step="1" /></div></div><div class="field"><label for="price">Eingabepreis je Mio. Tokens</label><div class="input-wrap"><input class="input-control" id="price" type="number" value="3" min="0" max="100000" step="0.01" /><span class="suffix">USD</span></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">tokens de entrada por solicitud</div>
-            
+          <div class="result-label" id="resultLabel">Tokens je Prompt</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Tokens de entrada/mes</span><strong id="monthly">—</strong></div><div class="result-row"><span>Coste de entrada/solicitud</span><strong id="costReq">—</strong></div><div class="result-row"><span>Coste de entrada/mes</span><strong id="costMonth">—</strong></div><div class="result-row"><span>Componente mayor</span><strong id="largest">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Eingabetokens im Monat</span><strong id="monthly">—</strong></div><div class="result-row"><span>Eingabekosten je Anfrage</span><strong id="costReq">—</strong></div><div class="result-row"><span>Eingabekosten im Monat</span><strong id="costMonth">—</strong></div><div class="result-row"><span>Größter Bestandteil</span><strong id="largest">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>1. Separa el prompt</strong><br>Mide sistema, usuario, ejemplos, documentos y herramientas por separado.</p><p><strong>2. Introduce tokens</strong><br>Usa conteos reales siempre que puedas.</p><p><strong>3. Añade el tráfico</strong><br>Indica cuántas solicitudes reutilizarán esa estructura al mes.</p><p><strong>4. Configura la tarifa</strong><br>Introduce el precio vigente de entrada del modelo.</p><p><strong>5. Optimiza</strong><br>Observa qué componente aporta más tokens y prueba versiones más compactas.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Teile den Prompt in Systemanweisung, Nutzernachricht, Beispiele, Kontext und Werkzeugbeschreibungen auf. Erfasse jeden Teil einmal. Die voreingestellten Preise sind Beispielwerte. Prüfe die Abrechnungseinheit und verwende den für dich geltenden Tarif.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <span class="formula">tokens del prompt = sistema + usuario + ejemplos + contexto + herramientas<br>coste mensual de entrada = tokens del prompt × solicitudes / 1.000.000 × tarifa</span>
-            <h3>Qué significa el resultado</h3>
-            <p>El valor principal es el tamaño de entrada de una solicitud antes de que Claude genere la respuesta.</p>
-            <p>El coste mostrado no incluye tokens de salida ni posibles precios específicos de caché, contexto largo o herramientas del servidor.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">Prompt-Tokens = Summe der fünf Bestandteile. Monatskosten = Prompt-Tokens × Anfragen × Eingabepreis ÷ 10⁶</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> 500 sistema + 250 usuario + 1.000 ejemplos + 3.000 contexto + 250 herramientas = 5.000 tokens; 8.000 solicitudes; 3 USD/M.</p><p><strong>Cálculo:</strong> 40 M tokens de entrada × 3 USD/M.</p><p><strong>Resultado:</strong> 120 USD/mes de entrada.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Systemtokens <strong>600</strong></li><li>Nutzernachricht in Tokens <strong>300</strong></li><li>Beispieltokens <strong>1.200</strong></li><li>Kontexttokens <strong>4.000</strong></li><li>Werkzeugdefinitionen in Tokens <strong>500</strong></li><li>Anfragen pro Monat <strong>10.000</strong></li><li>Eingabepreis je Mio. Tokens <strong>3 USD</strong></li></ul><p>Tokens je Prompt <strong>6.600</strong></p><ul><li>Eingabetokens im Monat <strong>66.000.000</strong></li><li>Eingabekosten je Anfrage <strong>0,0198 $</strong></li><li>Eingabekosten im Monat <strong>198,00 $</strong></li><li>Größter Bestandteil <strong>Kontext (4.000)</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿Las definiciones de herramientas cuentan como entrada?</h3><p>Sí, el uso de herramientas puede añadir tokens de entrada, incluidas definiciones y bloques relacionados. Inclúyelos si forman parte de tu solicitud.</p></div><div class="faq-item"><h3 class="faq-question">¿Debo sumar la respuesta del asistente?</h3><p>No en esta calculadora. Está centrada en el prompt de entrada; el coste de salida se puede modelar con la calculadora de chatbot o una calculadora de inferencia.</p></div><div class="faq-item"><h3 class="faq-question">¿Qué hago con un documento recuperado por RAG?</h3><p>Añade solo los tokens que realmente se insertan en el contexto de cada solicitud, no necesariamente el tamaño completo de tu base documental.</p></div><div class="faq-item"><h3 class="faq-question">¿La caché de prompts cambia el número de tokens?</h3><p>El contenido sigue ocupando contexto, pero la facturación de lecturas y escrituras de caché puede usar tarifas distintas. Modela esos tramos por separado si necesitas un presupuesto de facturación exacto.</p></div><div class="faq-item"><h3 class="faq-question">¿Cómo sé qué parte recortar primero?</h3><p>Mira el componente mayor y evalúa si puede resumirse o cargarse bajo demanda sin perder información necesaria para la tarea.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Sind Antworttokens enthalten?</h3><p>Hier wird nur die Eingabe betrachtet. Die Antwortlänge beeinflusst diese Aufschlüsselung nicht.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wo zählen Werkzeugdefinitionen?</h3><p>Dafür gibt es ein eigenes Eingabefeld.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wo gehören abgerufene Dokumente hin?</h3><p>Zu den Kontexttokens des jeweiligen Prompts.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Was bewirkt ein Cache?</h3><p>Eine abweichende Abrechnung erfordert einen gesonderten Tarifansatz.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wo beginne ich mit dem Kürzen?</h3><p>Prüfe den größten Bestandteil zuerst auf unnötige Wiederholungen.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/claude_token_calculator/"><span>Claude Token Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/claude_context_calculator/"><span>Claude Context Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/claude_chatbot_calculator/"><span>Claude Chatbot Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/claude_image_calculator/"><span>Claude Image Calculator</span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/claude_token_calculator/"><span>Claude-Tokens mit Reserve schätzen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/claude_context_calculator/"><span>Claude-Kontextfenster berechnen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/claude_chatbot_calculator/"><span>Claude-Chatbot-Kosten schätzen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/claude_image_calculator/"><span>Claude-Bildtokens schätzen</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Estimación orientativa; verifica tarifas, límites y condiciones vigentes del proveedor.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Calculadora de prompts de Claude",
+      name: "Claude-Prompt analysieren",
       url: window.location.pathname
     };
 
@@ -947,7 +888,7 @@ También puedes introducir una tarifa de entrada por millón de tokens y un volu
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Calculadora de prompts de Claude ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -972,15 +913,15 @@ También puedes introducir una tarifa de entrada por millón de tokens y un volu
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError();const ids=["sys","user","examples","context","tools"];const v=ids.map(x=>+byId(x).value),q=+byId("req").value,p=+byId("price").value;if([...v,q,p].some(x=>!Number.isFinite(x)||x<0))return invalidate("sys","Introduce valores numéricos no negativos.");const total=v.reduce((a,b)=>a+b,0),monthly=total*q,c=monthly/1e6*p;const labels=["Sistema","Usuario","Ejemplos","Contexto","Herramientas"];let idx=v.indexOf(Math.max(...v));setText("mainResult",formatNumber(total,0));setText("monthly",formatNumber(monthly,0));setText("costReq",formatMoney(q?c/q:0,'USD',6));setText("costMonth",formatMoney(c));setText("largest",labels[idx]+" ("+formatNumber(v[idx],0)+")");}
+    function calculate(){clearError();const ids=["sys","user","examples","context","tools"];const v=ids.map(x=>+byId(x).value),q=+byId("req").value,p=+byId("price").value;if([...v,q,p].some(x=>!Number.isFinite(x)||x<0))return invalidate("sys","Gib nur Zahlen ab null ein.");const total=v.reduce((a,b)=>a+b,0),monthly=total*q,c=monthly/1e6*p;const labels=["System","Nutzernachricht","Beispiele","Kontext","Werkzeuge"];let idx=v.indexOf(Math.max(...v));setText("mainResult",formatNumber(total,0));setText("monthly",formatNumber(monthly,0));setText("costReq",formatMoney(q?c/q:0,'USD',6));setText("costMonth",formatMoney(c));setText("largest",labels[idx]+" ("+formatNumber(v[idx],0)+")");}
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

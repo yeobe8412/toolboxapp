@@ -1,48 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Estima el coste variable total y unitario a partir del volumen producido y de los costes variables por unidad." />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/variable_cost_estimator/" />
+  <meta name="description" content="Verteile zusätzliche mengenabhängige Ausgaben auf eine Produktionsmenge und ermittle die effektiven Stückkosten." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/variable_cost_estimator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/variable_cost_estimator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/variable_cost_estimator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/variable_cost_estimator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/variable_cost_estimator/" />
-  <title>Estimador de costes variables | toolbox</title>
+  <title>Variable Kosten berechnen | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Estimador de costes variables | toolbox" />
-  <meta property="og:description" content="Estima el coste variable total y unitario a partir del volumen producido y de los costes variables por unidad." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/variable_cost_estimator/" />
+  <meta property="og:title" content="Variable Kosten berechnen" />
+  <meta property="og:description" content="Verteile zusätzliche mengenabhängige Ausgaben auf eine Produktionsmenge und ermittle die effektiven Stückkosten." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/variable_cost_estimator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Estimador de costes variables | toolbox" />
-  <meta name="twitter:description" content="Estima el coste variable total y unitario a partir del volumen producido y de los costes variables por unidad." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "Negocios y operaciones", "item": "https://www.toolboxapp.cc/es/calculator/categories/business-operations/" },
-          { "@type": "ListItem", "position": 3, "name": "Estimador de costes variables", "item": "https://www.toolboxapp.cc/es/calculator/variable_cost_estimator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Estimador de costes variables",
-        "url": "https://www.toolboxapp.cc/es/calculator/variable_cost_estimator/",
-        "description": "Estima el coste variable total y unitario a partir del volumen producido y de los costes variables por unidad.",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué costes debería incluir como variables?", "acceptedAnswer": {"@type": "Answer", "text": "Incluye los que cambian con el volumen, como materiales por unidad, comisiones por venta o embalaje vinculado a cada pedido."}}, {"@type": "Question", "name": "¿Los salarios son siempre costes fijos?", "acceptedAnswer": {"@type": "Answer", "text": "No necesariamente. Parte de la mano de obra puede variar con horas, turnos o producción."}}, {"@type": "Question", "name": "¿Qué pasa si produzco cero unidades?", "acceptedAnswer": {"@type": "Answer", "text": "El coste basado en unidades será cero, pero pueden permanecer otros costes variables del lote si los introduces."}}, {"@type": "Question", "name": "¿Es lo mismo coste variable que coste de ventas?", "acceptedAnswer": {"@type": "Answer", "text": "No. El coste de ventas puede incluir partidas fijas o asignadas además de costes variables."}}, {"@type": "Question", "name": "¿Cómo uso este resultado para fijar precios?", "acceptedAnswer": {"@type": "Answer", "text": "Puedes compararlo con el precio de venta y con los costes fijos para estudiar margen de contribución y punto de equilibrio."}}]}</script>
-
+  <meta name="twitter:title" content="Variable Kosten berechnen" />
+  <meta name="twitter:description" content="Verteile zusätzliche mengenabhängige Ausgaben auf eine Produktionsmenge und ermittle die effektiven Stückkosten." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Unternehmen & Betrieb","item":"https://www.toolboxapp.cc/de/calculator/categories/business-operations/"},{"@type":"ListItem","position":3,"name":"Variable Kosten berechnen","item":"https://www.toolboxapp.cc/de/calculator/variable_cost_estimator/"}]},{"@type":"WebApplication","name":"Variable Kosten berechnen","description":"Verteile zusätzliche mengenabhängige Ausgaben auf eine Produktionsmenge und ermittle die effektiven Stückkosten.","url":"https://www.toolboxapp.cc/de/calculator/variable_cost_estimator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Gehören feste Mietkosten dazu?","acceptedAnswer":{"@type":"Answer","text":"Laufende Kosten, die unabhängig von der Stückzahl anfallen, bleiben hier außen vor."}},{"@type":"Question","name":"Welche Posten passen hierher?","acceptedAnswer":{"@type":"Answer","text":"Zum Beispiel Rohstoffe und Verpackungen je Stück."}},{"@type":"Question","name":"Wann sind Löhne variabel?","acceptedAnswer":{"@type":"Answer","text":"Wenn der jeweilige Betrag unmittelbar von der Produktionsmenge abhängt."}},{"@type":"Question","name":"Warum brauche ich eine positive Stückzahl?","acceptedAnswer":{"@type":"Answer","text":"Nur dann lässt sich der Betrag je Stück ermitteln."}},{"@type":"Question","name":"Wie nutze ich die Kosten für die Preisplanung?","acceptedAnswer":{"@type":"Answer","text":"Berücksichtige zusätzlich Fixkosten und gewünschten Gewinn."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -747,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -771,163 +754,123 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> / <a href="/es/calculator/categories/business-operations/">Negocios y operaciones</a> / Estimador de costes variables
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Estimador de costes variables</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Estimador de costes variables a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Este estimador calcula cuánto aumentan los costes al producir o vender un volumen determinado de unidades. Separa el coste variable por unidad de otros costes variables vinculados al lote.</p><p class="intro">Resulta útil para presupuestos, análisis de margen y escenarios de producción. Permite ver tanto el desembolso variable total como el coste variable efectivo por unidad.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Estimador de costes variables">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a> / Variable Kosten berechnen</div>
+    <div class="title-row"><h1 class="page-title">Variable Kosten berechnen</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Variable Kosten berechnen zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Verteile zusätzliche mengenabhängige Ausgaben auf eine Produktionsmenge und ermittle die effektiven Stückkosten.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="Variable Kosten berechnen">
       <div class="panel input-panel">
-        <h2 class="panel-title">Datos de entrada</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="units">Unidades previstas</label><div class="input-wrap"><input class="input-control" id="units" type="number" value="1000" min="0" max="1000000000" step="1" inputmode="decimal" /><span class="suffix">uds.</span></div></div><div class="field"><label for="unitCost">Coste variable por unidad</label><div class="input-wrap"><input class="input-control" id="unitCost" type="number" value="4.5" min="0" max="1000000000" step="0.01" inputmode="decimal" /><span class="suffix">€</span></div></div><div class="field"><label for="otherVariable">Otros costes variables del lote</label><div class="input-wrap"><input class="input-control" id="otherVariable" type="number" value="250" min="0" max="1000000000" step="0.01" inputmode="decimal" /><span class="suffix">€</span></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="units">Produktionsmenge</label><div class="input-wrap"><input class="input-control" id="units" type="number" value="1000" min="0" max="1000000000" step="1" inputmode="decimal" /><span class="suffix">Stk.</span></div></div><div class="field"><label for="unitCost">Variable Stückkosten</label><div class="input-wrap"><input class="input-control" id="unitCost" type="number" value="4.5" min="0" max="1000000000" step="0.01" inputmode="decimal" /><span class="suffix">€</span></div></div><div class="field"><label for="otherVariable">Weitere variable Kosten</label><div class="input-wrap"><input class="input-control" id="otherVariable" type="number" value="250" min="0" max="1000000000" step="0.01" inputmode="decimal" /><span class="suffix">€</span></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Coste variable total</div>
-            
+          <div class="result-label" id="resultLabel">Variable Gesamtkosten</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Coste base de las unidades</span><strong id="baseVariable">—</strong></div><div class="result-row"><span>Otros costes variables</span><strong id="otherOut">—</strong></div><div class="result-row"><span>Coste variable efectivo por unidad</span><strong id="effectiveUnit">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Mengenabhängige Grundkosten</span><strong id="baseVariable">—</strong></div><div class="result-row"><span>Weitere variable Kosten</span><strong id="otherOut">—</strong></div><div class="result-row"><span>Effektive Kosten je Stück</span><strong id="effectiveUnit">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>1. Define el volumen</strong><br>Introduce las unidades que esperas producir, vender o atender.</p><p><strong>2. Añade el coste unitario</strong><br>Incluye solo los costes que varían con cada unidad.</p><p><strong>3. Incorpora costes del lote</strong><br>Añade otros costes variables que dependan de ejecutar ese volumen.</p><p><strong>4. Compara escenarios</strong><br>Cambia el volumen o los costes para observar cómo se mueve el total.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Trage die Stückzahl und den variablen Betrag je Einheit ein. Erfasse weitere variable Ausgaben für die gesamte Charge nur einmal.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <span class="formula">Coste variable total = unidades × coste variable por unidad + otros costes variables</span><span class="formula">Coste variable efectivo por unidad = coste variable total ÷ unidades</span><p>Los costes fijos quedan fuera del cálculo y deben analizarse por separado.</p>
-            <h3>Qué significa el resultado</h3>
-            <p>El resultado principal representa el coste que cambia con el nivel de actividad definido.</p>
-            <p>La clasificación entre coste fijo y variable depende del horizonte temporal y del modelo operativo.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">Gesamtkosten = Stückzahl × variable Stückkosten + weitere variable Ausgaben</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> 1.000 unidades, 4,50 € por unidad y 250 € de otros costes variables.</p><p><strong>Cálculo:</strong> 1.000 × 4,50 = 4.500 €; 4.500 + 250 = 4.750 €; 4.750 ÷ 1.000 = 4,75 € por unidad.</p><p><strong>Resultado:</strong> coste variable total de 4.750 €.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Produktionsmenge <strong>1.000 Stk.</strong></li><li>Variable Stückkosten <strong>4,5 €</strong></li><li>Weitere variable Kosten <strong>250 €</strong></li></ul><p>Variable Gesamtkosten <strong>4.750,00 €</strong></p><ul><li>Mengenabhängige Grundkosten <strong>4.500,00 €</strong></li><li>Weitere variable Kosten <strong>250,00 €</strong></li><li>Effektive Kosten je Stück <strong>4,75 €</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿Qué costes debería incluir como variables?</h3><p>Incluye los que cambian con el volumen, como materiales por unidad, comisiones por venta o embalaje vinculado a cada pedido.</p></div><div class="faq-item"><h3 class="faq-question">¿Los salarios son siempre costes fijos?</h3><p>No necesariamente. Parte de la mano de obra puede variar con horas, turnos o producción.</p></div><div class="faq-item"><h3 class="faq-question">¿Qué pasa si produzco cero unidades?</h3><p>El coste basado en unidades será cero, pero pueden permanecer otros costes variables del lote si los introduces.</p></div><div class="faq-item"><h3 class="faq-question">¿Es lo mismo coste variable que coste de ventas?</h3><p>No. El coste de ventas puede incluir partidas fijas o asignadas además de costes variables.</p></div><div class="faq-item"><h3 class="faq-question">¿Cómo uso este resultado para fijar precios?</h3><p>Puedes compararlo con el precio de venta y con los costes fijos para estudiar margen de contribución y punto de equilibrio.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Gehören feste Mietkosten dazu?</h3><p>Laufende Kosten, die unabhängig von der Stückzahl anfallen, bleiben hier außen vor.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Welche Posten passen hierher?</h3><p>Zum Beispiel Rohstoffe und Verpackungen je Stück.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wann sind Löhne variabel?</h3><p>Wenn der jeweilige Betrag unmittelbar von der Produktionsmenge abhängt.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Warum brauche ich eine positive Stückzahl?</h3><p>Nur dann lässt sich der Betrag je Stück ermitteln.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie nutze ich die Kosten für die Preisplanung?</h3><p>Berücksichtige zusätzlich Fixkosten und gewünschten Gewinn.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/fixed_cost_estimator/"><span>Fixed Cost Estimator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/contribution_margin_estimator/"><span>Contribution Margin Estimator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/break_even_point_calculator/"><span>Break-Even Point Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/unit_economics_calculator/"><span>Unit Economics Calculator</span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/fixed_cost_estimator/"><span>Fixkosten schätzen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/contribution_margin_estimator/"><span>Deckungsbeitrag schätzen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/break_even_point_calculator/"><span>Gewinnschwelle berechnen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/unit_economics_calculator/"><span>Deckungsbeitrag je Kunde berechnen</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Estimación orientativa para planificación y análisis operativo.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Estimador de costes variables",
+      name: "Variable Kosten berechnen",
       url: window.location.pathname
     };
 
@@ -945,7 +888,7 @@
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Estimador de costes variables ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -970,15 +913,15 @@
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError();const u=optionalNumber("units"),c=optionalNumber("unitCost"),o=optionalNumber("otherVariable");if(!finite(u)||u<0)return invalidate("units","Introduce un número de unidades válido.");if(!finite(c)||c<0)return invalidate("unitCost","El coste por unidad no puede ser negativo.");if(!finite(o)||o<0)return invalidate("otherVariable","Los otros costes no pueden ser negativos.");const base=u*c,total=base+o,eff=u>0?total/u:0;setText("mainResult",formatMoney(total,"EUR"));setText("baseVariable",formatMoney(base,"EUR"));setText("otherOut",formatMoney(o,"EUR"));setText("effectiveUnit",formatMoney(eff,"EUR"));}
+    function calculate(){clearError();const u=optionalNumber("units"),c=optionalNumber("unitCost"),o=optionalNumber("otherVariable");if(!finite(u)||u<0)return invalidate("units","Gib eine gültige Stückzahl ein.");if(!finite(c)||c<0)return invalidate("unitCost","Die Stückkosten dürfen nicht negativ sein.");if(!finite(o)||o<0)return invalidate("otherVariable","Die weiteren Kosten dürfen nicht negativ sein.");const base=u*c,total=base+o,eff=u>0?total/u:0;setText("mainResult",formatMoney(total,"EUR"));setText("baseVariable",formatMoney(base,"EUR"));setText("otherOut",formatMoney(o,"EUR"));setText("effectiveUnit",formatMoney(eff,"EUR"));}
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

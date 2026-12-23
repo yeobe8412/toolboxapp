@@ -1,48 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Estima el coste de generar vídeos con OpenAI a partir del número de clips, la duración y una tarifa por segundo que puedes ajustar a la configuración utili" />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/openai_video_calculator/" />
+  <meta name="description" content="Plane das Budget für Videoclips mit mehreren Versionen anhand der insgesamt erzeugten Videosekunden." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/openai_video_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/openai_video_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/openai_video_calculator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/openai_video_calculator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/openai_video_calculator/" />
-  <title>Calculadora de vídeo de OpenAI | toolbox</title>
+  <title>OpenAI-Videokosten nach Dauer | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Calculadora de vídeo de OpenAI | toolbox" />
-  <meta property="og:description" content="Estima el coste de generar vídeos con OpenAI a partir del número de clips, la duración y una tarifa por segundo que puedes ajustar a la configuración utilizada." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/openai_video_calculator/" />
+  <meta property="og:title" content="OpenAI-Videokosten nach Dauer" />
+  <meta property="og:description" content="Plane das Budget für Videoclips mit mehreren Versionen anhand der insgesamt erzeugten Videosekunden." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/openai_video_calculator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Calculadora de vídeo de OpenAI | toolbox" />
-  <meta name="twitter:description" content="Estima el coste de generar vídeos con OpenAI a partir del número de clips, la duración y una tarifa por segundo que puedes ajustar a la configuración utilizada." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "IA, datos y tecnología", "item": "https://www.toolboxapp.cc/es/calculator/categories/ai-data-technology/" },
-          { "@type": "ListItem", "position": 3, "name": "Calculadora de vídeo de OpenAI", "item": "https://www.toolboxapp.cc/es/calculator/openai_video_calculator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Calculadora de vídeo de OpenAI",
-        "url": "https://www.toolboxapp.cc/es/calculator/openai_video_calculator/",
-        "description": "Estima el coste de generar vídeos con OpenAI a partir del número de clips, la duración y una tarifa por segundo que puedes ajustar a la configuración utili",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿La duración de vídeo puede ser cualquier número?", "acceptedAnswer": {"@type": "Answer", "text": "No necesariamente. La API puede limitar la duración a valores concretos según el modelo; usa en la calculadora la duración de una opción admitida o una media para planificación."}}, {"@type": "Question", "name": "¿La resolución afecta al precio?", "acceptedAnswer": {"@type": "Answer", "text": "Puede hacerlo. Introduce la tarifa por segundo correspondiente a la resolución y modelo que vayas a usar."}}, {"@type": "Question", "name": "¿Debo contar los reintentos fallidos?", "acceptedAnswer": {"@type": "Answer", "text": "Para un presupuesto conservador, incluye las generaciones que esperas ejecutar y facturar, no solo los vídeos finales aceptados."}}, {"@type": "Question", "name": "¿Incluye almacenamiento o descarga?", "acceptedAnswer": {"@type": "Answer", "text": "No. Solo modela el coste de generación definido por segundos y tarifa; otros costes de infraestructura deben añadirse aparte."}}, {"@type": "Question", "name": "¿En qué se diferencia de la calculadora de imágenes?", "acceptedAnswer": {"@type": "Answer", "text": "El vídeo se modela por duración total generada, mientras que una imagen suele presupuestarse por generación o por consumo equivalente de tokens/configuración."}}]}</script>
-
+  <meta name="twitter:title" content="OpenAI-Videokosten nach Dauer" />
+  <meta name="twitter:description" content="Plane das Budget für Videoclips mit mehreren Versionen anhand der insgesamt erzeugten Videosekunden." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"KI, Daten & Technologie","item":"https://www.toolboxapp.cc/de/calculator/categories/ai-data-technology/"},{"@type":"ListItem","position":3,"name":"OpenAI-Videokosten nach Dauer","item":"https://www.toolboxapp.cc/de/calculator/openai_video_calculator/"}]},{"@type":"WebApplication","name":"OpenAI-Videokosten nach Dauer","description":"Plane das Budget für Videoclips mit mehreren Versionen anhand der insgesamt erzeugten Videosekunden.","url":"https://www.toolboxapp.cc/de/calculator/openai_video_calculator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Sind verworfene Versionen berücksichtigt?","acceptedAnswer":{"@type":"Answer","text":"Ja, wenn sie in der Zahl der berechneten Varianten enthalten sind."}},{"@type":"Question","name":"Welche Dauer soll ich eintragen?","acceptedAnswer":{"@type":"Answer","text":"Verwende die berechneten Sekunden pro Version."}},{"@type":"Question","name":"Wie berücksichtige ich die Auflösung?","acceptedAnswer":{"@type":"Answer","text":"Trage den dafür geltenden Sekundenpreis ein."}},{"@type":"Question","name":"Zählen Wiederholungen mit?","acceptedAnswer":{"@type":"Answer","text":"Erfasse alle kostenpflichtigen Versuche."}},{"@type":"Question","name":"Sind Speichergebühren enthalten?","acceptedAnswer":{"@type":"Answer","text":"Die Formel umfasst nur den angegebenen Sekundenpreis."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -747,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -771,163 +754,123 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> / <a href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a> / Calculadora de vídeo de OpenAI
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Calculadora de vídeo de OpenAI</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Calculadora de vídeo de OpenAI a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Estima el coste de generar vídeos con OpenAI a partir del número de clips, la duración y una tarifa por segundo que puedes ajustar a la configuración utilizada.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Calculadora de vídeo de OpenAI">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a> / OpenAI-Videokosten nach Dauer</div>
+    <div class="title-row"><h1 class="page-title">OpenAI-Videokosten nach Dauer</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="OpenAI-Videokosten nach Dauer zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Plane das Budget für Videoclips mit mehreren Versionen anhand der insgesamt erzeugten Videosekunden.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="OpenAI-Videokosten nach Dauer">
       <div class="panel input-panel">
-        <h2 class="panel-title">Datos de cálculo</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="clips">Número de clips</label><div class="input-wrap"><input class="input-control" id="clips" type="number" value="20" min="1" max="1000000" step="1" /><span class="suffix">clips</span></div></div><div class="field"><label for="seconds">Duración por clip</label><div class="input-wrap"><input class="input-control" id="seconds" type="number" value="8" min="1" max="3600" step="1" /><span class="suffix">s</span></div></div><div class="field"><label for="variants">Variantes por clip</label><div class="input-wrap"><input class="input-control" id="variants" type="number" value="1" min="1" max="100" step="1" /><span class="suffix">variantes</span></div></div><div class="field"><label for="rateSecond">Coste por segundo</label><div class="input-wrap"><input class="input-control" id="rateSecond" type="number" value="0.10" min="0" max="10000" step="0.0001" /><span class="suffix">USD/s</span></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="clips">Geplante Clips</label><div class="input-wrap"><input class="input-control" id="clips" type="number" value="20" min="1" max="1000000" step="1" /></div></div><div class="field"><label for="seconds">Dauer je Clip</label><div class="input-wrap"><input class="input-control" id="seconds" type="number" value="8" min="1" max="3600" step="1" /><span class="suffix">s</span></div></div><div class="field"><label for="variants">Varianten je Clip</label><div class="input-wrap"><input class="input-control" id="variants" type="number" value="1" min="1" max="100" step="1" /></div></div><div class="field"><label for="rateSecond">Sekundenpreis</label><div class="input-wrap"><input class="input-control" id="rateSecond" type="number" value="0.10" min="0" max="10000" step="0.0001" /><span class="suffix">USD/s</span></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
-        <div class="ad-slot"><!-- Espacio reservado para publicidad --></div>
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
+        <div class="ad-slot"></div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Resultado estimado</div>
-            
+          <div class="result-label" id="resultLabel">Geschätzte Videokosten</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Segundos generados</span><strong id="totalSeconds">—</strong></div><div class="result-row"><span>Generaciones de vídeo</span><strong id="totalClips">—</strong></div><div class="result-row"><span>Coste por clip base</span><strong id="costClip">—</strong></div><div class="result-row"><span>Coste por generación</span><strong id="costVariant">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Generierte Dauer</span><strong id="totalSeconds">—</strong></div><div class="result-row"><span>Erzeugte Clips</span><strong id="totalClips">—</strong></div><div class="result-row"><span>Kosten je Clip mit Varianten</span><strong id="costClip">—</strong></div><div class="result-row"><span>Kosten je Variante</span><strong id="costVariant">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
-        <div class="ad-slot"><!-- Espacio reservado para publicidad --></div>
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
+        <div class="ad-slot"></div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>1. Cuenta los clips</strong><br>Introduce cuántas piezas base quieres obtener.</p><p><strong>2. Indica la duración</strong><br>Usa una duración admitida por el modelo o la duración media de tu escenario de planificación.</p><p><strong>3. Añade variantes</strong><br>Incluye reintentos creativos o versiones alternativas que también consumirán generación.</p><p><strong>4. Introduce la tarifa por segundo</strong><br>Escribe el coste vigente correspondiente al modelo y resolución que vayas a utilizar.</p><p><strong>5. Revisa segundos y coste</strong><br>El total de segundos generados permite comprobar rápidamente qué variable está impulsando el presupuesto.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Gib die Dauer einer einzelnen Variante und die Zahl der Versionen je Clip ein. Wähle den Tarif pro Sekunde. Die voreingestellten Preise sind Beispielwerte. Prüfe die Abrechnungseinheit und verwende den für dich geltenden Tarif.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><span class="formula">segundos generados = clips × variantes × segundos por clip</span></p><p><span class="formula">coste total = segundos generados × tarifa por segundo</span></p><p>La API de vídeo admite duraciones y tamaños concretos según el modelo; esta calculadora presupone que la combinación introducida es válida para tu configuración.</p>
-            <h3>Qué significa el resultado</h3>
-            <p>El resultado es el coste estimado de todas las generaciones de vídeo, incluyendo las variantes indicadas.</p>
-            <p>Confirma en la documentación vigente qué duraciones, resoluciones, modelos y precios están disponibles antes de ejecutar el trabajo.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">Kosten = Clips × Varianten × Sekunden je Clip × Sekundenpreis</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> 20 clips de 8 segundos, 2 variantes por clip y 0,10 USD por segundo.</p><p><strong>Cálculo:</strong> 20 × 2 × 8 = 320 segundos generados. 320 × 0,10 = 32,00 USD.</p><p><strong>Resultado:</strong> 32,00 USD para 40 generaciones de vídeo.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Geplante Clips <strong>20</strong></li><li>Dauer je Clip <strong>8 s</strong></li><li>Varianten je Clip <strong>1</strong></li><li>Sekundenpreis <strong>0,1 USD/s</strong></li></ul><p>Geschätzte Videokosten <strong>16,00 $</strong></p><ul><li>Generierte Dauer <strong>160 s</strong></li><li>Erzeugte Clips <strong>20</strong></li><li>Kosten je Clip mit Varianten <strong>0,80 $</strong></li><li>Kosten je Variante <strong>0,80 $</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿La duración de vídeo puede ser cualquier número?</h3><p>No necesariamente. La API puede limitar la duración a valores concretos según el modelo; usa en la calculadora la duración de una opción admitida o una media para planificación.</p></div><div class="faq-item"><h3 class="faq-question">¿La resolución afecta al precio?</h3><p>Puede hacerlo. Introduce la tarifa por segundo correspondiente a la resolución y modelo que vayas a usar.</p></div><div class="faq-item"><h3 class="faq-question">¿Debo contar los reintentos fallidos?</h3><p>Para un presupuesto conservador, incluye las generaciones que esperas ejecutar y facturar, no solo los vídeos finales aceptados.</p></div><div class="faq-item"><h3 class="faq-question">¿Incluye almacenamiento o descarga?</h3><p>No. Solo modela el coste de generación definido por segundos y tarifa; otros costes de infraestructura deben añadirse aparte.</p></div><div class="faq-item"><h3 class="faq-question">¿En qué se diferencia de la calculadora de imágenes?</h3><p>El vídeo se modela por duración total generada, mientras que una imagen suele presupuestarse por generación o por consumo equivalente de tokens/configuración.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Sind verworfene Versionen berücksichtigt?</h3><p>Ja, wenn sie in der Zahl der berechneten Varianten enthalten sind.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Welche Dauer soll ich eintragen?</h3><p>Verwende die berechneten Sekunden pro Version.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie berücksichtige ich die Auflösung?</h3><p>Trage den dafür geltenden Sekundenpreis ein.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Zählen Wiederholungen mit?</h3><p>Erfasse alle kostenpflichtigen Versuche.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Sind Speichergebühren enthalten?</h3><p>Die Formel umfasst nur den angegebenen Sekundenpreis.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/openai_image_calculator/"><span>OpenAI Image Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/ai_content_cost_estimator/"><span>AI Content Cost Estimator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/openai_model_calculator/"><span>OpenAI Model Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/openai_agent_calculator/"><span>OpenAI Agent Calculator</span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/openai_image_calculator/"><span>OpenAI-Bildkosten nach Varianten</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/ai_content_cost_estimator/"><span>Kosten für KI-Inhalte</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/openai_model_calculator/"><span>OpenAI-Modellkosten vergleichen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/openai_agent_calculator/"><span>OpenAI-Agentenkosten berechnen</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Los resultados son estimaciones orientativas. Comprueba las tarifas, límites y condiciones vigentes del servicio antes de tomar decisiones de presupuesto o arquitectura.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Calculadora de vídeo de OpenAI",
+      name: "OpenAI-Videokosten nach Dauer",
       url: window.location.pathname
     };
 
@@ -945,7 +888,7 @@
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Calculadora de vídeo de OpenAI ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -970,16 +913,16 @@
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    
-function calculate(){clearError();const c=Number(byId("clips").value),s=Number(byId("seconds").value),v=Number(byId("variants").value),r=Number(byId("rateSecond").value);if([c,s,v].some(x=>!Number.isFinite(x)||x<1)||!Number.isFinite(r)||r<0)return showError("Introduce valores positivos y una tarifa válida.");const gens=c*v,secs=gens*s,total=secs*r;setText("mainResult",formatMoney(total,"USD",2));setText("resultLabel","coste estimado de vídeo");setText("totalSeconds",`${formatNumber(secs,0)} s`);setText("totalClips",formatNumber(gens,0));setText("costClip",formatMoney(s*r*v,"USD",4));setText("costVariant",formatMoney(s*r,"USD",4));}
+
+function calculate(){clearError();const c=Number(byId("clips").value),s=Number(byId("seconds").value),v=Number(byId("variants").value),r=Number(byId("rateSecond").value);if([c,s,v].some(x=>!Number.isFinite(x)||x<1)||!Number.isFinite(r)||r<0)return showError("Gib positive Werte und einen gültigen Tarif ein.");const gens=c*v,secs=gens*s,total=secs*r;setText("mainResult",formatMoney(total,"USD",2));setText("resultLabel","Geschätzte Videokosten");setText("totalSeconds",`${formatNumber(secs,0)} s`);setText("totalClips",formatNumber(gens,0));setText("costClip",formatMoney(s*r*v,"USD",4));setText("costVariant",formatMoney(s*r,"USD",4));}
 
 
     resetButton.addEventListener("click", () => {

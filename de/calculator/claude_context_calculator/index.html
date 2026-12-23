@@ -1,48 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Calcula la ocupación de una ventana de contexto de Claude y el margen restante para entrada y salida con un límite configurable." />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/claude_context_calculator/" />
+  <meta name="description" content="Prüfe die Auslastung des Claude-Kontextfensters und erkenne, wie viel Platz für weitere Dokumente bleibt." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/claude_context_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/claude_context_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/claude_context_calculator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/claude_context_calculator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/claude_context_calculator/" />
-  <title>Calculadora de contexto de Claude | toolbox</title>
+  <title>Claude-Kontextfenster berechnen | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Calculadora de contexto de Claude | toolbox" />
-  <meta property="og:description" content="Calcula la ocupación de una ventana de contexto de Claude y el margen restante para entrada y salida con un límite configurable." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/claude_context_calculator/" />
+  <meta property="og:title" content="Claude-Kontextfenster berechnen" />
+  <meta property="og:description" content="Prüfe die Auslastung des Claude-Kontextfensters und erkenne, wie viel Platz für weitere Dokumente bleibt." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/claude_context_calculator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Calculadora de contexto de Claude | toolbox" />
-  <meta name="twitter:description" content="Calcula la ocupación de una ventana de contexto de Claude y el margen restante para entrada y salida con un límite configurable." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "AI, datos y tecnología", "item": "https://www.toolboxapp.cc/es/calculator/categories/ai-data-technology/" },
-          { "@type": "ListItem", "position": 3, "name": "Calculadora de contexto de Claude", "item": "https://www.toolboxapp.cc/es/calculator/claude_context_calculator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Calculadora de contexto de Claude",
-        "url": "https://www.toolboxapp.cc/es/calculator/claude_context_calculator/",
-        "description": "Calcula la ocupación de una ventana de contexto de Claude y el margen restante para entrada y salida con un límite configurable.",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿La salida cuenta dentro del contexto?", "acceptedAnswer": {"@type": "Answer", "text": "Debes reservar capacidad para la salida cuando planificas la solicitud. Esta calculadora la incluye para mostrar el espacio total comprometido."}}, {"@type": "Question", "name": "¿Qué límite de contexto debo usar?", "acceptedAnswer": {"@type": "Answer", "text": "El que indique la documentación vigente para tu modelo, proveedor y modalidad. No presupongas que todos los modelos tienen el mismo límite."}}, {"@type": "Question", "name": "¿Qué ocurre si el resultado supera el 100 %?", "acceptedAnswer": {"@type": "Answer", "text": "La solicitud planificada no cabe con esos supuestos. Reduce historial, documentos, mensaje o salida máxima."}}, {"@type": "Question", "name": "¿La caché de prompts libera espacio de contexto?", "acceptedAnswer": {"@type": "Answer", "text": "No necesariamente. El contenido cacheado puede tener un tratamiento de facturación distinto, pero sigue siendo relevante para las reglas de contexto aplicables."}}, {"@type": "Question", "name": "¿Cómo reduzco un historial largo?", "acceptedAnswer": {"@type": "Answer", "text": "Puedes resumir turnos antiguos, conservar solo hechos necesarios o recuperar información bajo demanda, siempre comprobando que no pierdes contexto crítico."}}]}</script>
-
+  <meta name="twitter:title" content="Claude-Kontextfenster berechnen" />
+  <meta name="twitter:description" content="Prüfe die Auslastung des Claude-Kontextfensters und erkenne, wie viel Platz für weitere Dokumente bleibt." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"KI, Daten & Technologie","item":"https://www.toolboxapp.cc/de/calculator/categories/ai-data-technology/"},{"@type":"ListItem","position":3,"name":"Claude-Kontextfenster berechnen","item":"https://www.toolboxapp.cc/de/calculator/claude_context_calculator/"}]},{"@type":"WebApplication","name":"Claude-Kontextfenster berechnen","description":"Prüfe die Auslastung des Claude-Kontextfensters und erkenne, wie viel Platz für weitere Dokumente bleibt.","url":"https://www.toolboxapp.cc/de/calculator/claude_context_calculator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Was zeigt ein negativer Restwert?","acceptedAnswer":{"@type":"Answer","text":"Der geplante Umfang liegt um diesen Betrag über dem eingetragenen Limit."}},{"@type":"Question","name":"Zählt die Antwort mit?","acceptedAnswer":{"@type":"Answer","text":"Die reservierten Tokens sind Teil der Auslastung."}},{"@type":"Question","name":"Welches Limit gilt?","acceptedAnswer":{"@type":"Answer","text":"Verwende die Fenstergröße des gewählten Modells."}},{"@type":"Question","name":"Schafft ein Preisnachlass für zwischengespeicherte Tokens Platz?","acceptedAnswer":{"@type":"Answer","text":"Die Rechnung unterscheidet Tokenmenge und Preis."}},{"@type":"Question","name":"Wie kürze ich den Verlauf?","acceptedAnswer":{"@type":"Answer","text":"Ersetze ältere Passagen durch eine Zusammenfassung und prüfe die neue Tokenzahl."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -747,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -771,165 +754,123 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> / <a href="/es/calculator/categories/ai-data-technology/">AI, datos y tecnología</a> / Calculadora de contexto de Claude
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Calculadora de contexto de Claude</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Calculadora de contexto de Claude a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Comprueba cuánto espacio de contexto consume una solicitud de Claude antes de enviarla. Suma sistema, historial, documentos, mensaje actual y la salida máxima que quieres reservar, y compáralos con el límite de contexto que corresponda a tu modelo y configuración.
-
-El límite es configurable porque la capacidad puede variar entre modelos, proveedores y modalidades. La herramienta ayuda a evitar diseños que se acercan demasiado al máximo y a decidir si conviene resumir conversaciones, reducir documentos o bajar la reserva de salida.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Calculadora de contexto de Claude">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a> / Claude-Kontextfenster berechnen</div>
+    <div class="title-row"><h1 class="page-title">Claude-Kontextfenster berechnen</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Claude-Kontextfenster berechnen zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Prüfe die Auslastung des Claude-Kontextfensters und erkenne, wie viel Platz für weitere Dokumente bleibt.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="Claude-Kontextfenster berechnen">
       <div class="panel input-panel">
-        <h2 class="panel-title">Datos de cálculo</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="limit">Límite de contexto</label><div class="input-wrap"><input class="input-control" id="limit" type="number" value="200000" min="1" max="5000000" step="1" /><span class="suffix">tokens</span></div></div><div class="field"><label for="sys">Sistema</label><div class="input-wrap"><input class="input-control" id="sys" type="number" value="1000" min="0" max="5000000" step="1" /></div></div><div class="field"><label for="history">Historial</label><div class="input-wrap"><input class="input-control" id="history" type="number" value="30000" min="0" max="5000000" step="1" /></div></div><div class="field"><label for="docs">Documentos/contexto</label><div class="input-wrap"><input class="input-control" id="docs" type="number" value="80000" min="0" max="5000000" step="1" /></div></div><div class="field"><label for="current">Mensaje actual</label><div class="input-wrap"><input class="input-control" id="current" type="number" value="2000" min="0" max="5000000" step="1" /></div></div><div class="field"><label for="output">Salida máxima reservada</label><div class="input-wrap"><input class="input-control" id="output" type="number" value="8000" min="0" max="5000000" step="1" /></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="limit">Kontextlimit</label><div class="input-wrap"><input class="input-control" id="limit" type="number" value="200000" min="1" max="5000000" step="1" /><span class="suffix">Tokens</span></div></div><div class="field"><label for="sys">Systemtokens</label><div class="input-wrap"><input class="input-control" id="sys" type="number" value="1000" min="0" max="5000000" step="1" /></div></div><div class="field"><label for="history">Verlauf in Tokens</label><div class="input-wrap"><input class="input-control" id="history" type="number" value="30000" min="0" max="5000000" step="1" /></div></div><div class="field"><label for="docs">Dokumente in Tokens</label><div class="input-wrap"><input class="input-control" id="docs" type="number" value="80000" min="0" max="5000000" step="1" /></div></div><div class="field"><label for="current">Aktuelle Nachricht in Tokens</label><div class="input-wrap"><input class="input-control" id="current" type="number" value="2000" min="0" max="5000000" step="1" /></div></div><div class="field"><label for="output">Reservierte Antworttokens</label><div class="input-wrap"><input class="input-control" id="output" type="number" value="8000" min="0" max="5000000" step="1" /></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">ocupación del contexto</div>
-            
+          <div class="result-label" id="resultLabel">Auslastung des Kontextfensters</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Tokens reservados</span><strong id="used">—</strong></div><div class="result-row"><span>Margen restante</span><strong id="remaining">—</strong></div><div class="result-row"><span>Entrada antes de salida</span><strong id="inputOnly">—</strong></div><div class="result-row"><span>Estado</span><strong id="status">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Belegte und reservierte Tokens</span><strong id="used">—</strong></div><div class="result-row"><span>Verbleibende Tokens</span><strong id="remaining">—</strong></div><div class="result-row"><span>Reine Eingabetokens</span><strong id="inputOnly">—</strong></div><div class="result-row"><span>Status</span><strong id="status">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>1. Introduce el límite</strong><br>Usa la ventana de contexto vigente para el modelo y acceso que tengas.</p><p><strong>2. Suma la conversación</strong><br>Añade sistema e historial ya acumulado.</p><p><strong>3. Añade documentos</strong><br>Incluye el contenido adicional que realmente se enviará.</p><p><strong>4. Reserva salida</strong><br>Deja espacio para la respuesta máxima que necesitas.</p><p><strong>5. Comprueba el margen</strong><br>Si superas el 100 %, reduce entrada o salida antes de enviar la solicitud.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Erfasse Verlauf und Dokumente getrennt. Zähle die aktuelle Nachricht nur einmal und reserviere die gewünschte Antwortlänge.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <span class="formula">entrada = sistema + historial + documentos + mensaje actual<br>ocupación = (entrada + salida reservada) / límite × 100<br>margen = límite − entrada − salida reservada</span>
-            <h3>Qué significa el resultado</h3>
-            <p>El porcentaje muestra qué parte de la ventana has comprometido si la respuesta llega hasta la salida máxima reservada.</p>
-            <p>Los límites y posibles reglas de contexto largo dependen del modelo y del acceso. Introduce el límite aplicable a tu caso.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">Auslastung = (System + Verlauf + Dokumente + Nachricht + Antwortreserve) ÷ Kontextlimit × 100 %</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> límite 200.000; sistema 1.000, historial 25.000, documentos 70.000, mensaje 2.000 y salida 8.000.</p><p><strong>Cálculo:</strong> 106.000 / 200.000 = 53 %.</p><p><strong>Resultado:</strong> 94.000 tokens de margen.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Kontextlimit <strong>200.000 Tokens</strong></li><li>Systemtokens <strong>1.000</strong></li><li>Verlauf in Tokens <strong>30.000</strong></li><li>Dokumente in Tokens <strong>80.000</strong></li><li>Aktuelle Nachricht in Tokens <strong>2.000</strong></li><li>Reservierte Antworttokens <strong>8.000</strong></li></ul><p>Auslastung des Kontextfensters <strong>60,5 %</strong></p><ul><li>Belegte und reservierte Tokens <strong>121.000</strong></li><li>Verbleibende Tokens <strong>79.000</strong></li><li>Reine Eingabetokens <strong>113.000</strong></li><li>Status <strong>Im Rahmen</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿La salida cuenta dentro del contexto?</h3><p>Debes reservar capacidad para la salida cuando planificas la solicitud. Esta calculadora la incluye para mostrar el espacio total comprometido.</p></div><div class="faq-item"><h3 class="faq-question">¿Qué límite de contexto debo usar?</h3><p>El que indique la documentación vigente para tu modelo, proveedor y modalidad. No presupongas que todos los modelos tienen el mismo límite.</p></div><div class="faq-item"><h3 class="faq-question">¿Qué ocurre si el resultado supera el 100 %?</h3><p>La solicitud planificada no cabe con esos supuestos. Reduce historial, documentos, mensaje o salida máxima.</p></div><div class="faq-item"><h3 class="faq-question">¿La caché de prompts libera espacio de contexto?</h3><p>No necesariamente. El contenido cacheado puede tener un tratamiento de facturación distinto, pero sigue siendo relevante para las reglas de contexto aplicables.</p></div><div class="faq-item"><h3 class="faq-question">¿Cómo reduzco un historial largo?</h3><p>Puedes resumir turnos antiguos, conservar solo hechos necesarios o recuperar información bajo demanda, siempre comprobando que no pierdes contexto crítico.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Was zeigt ein negativer Restwert?</h3><p>Der geplante Umfang liegt um diesen Betrag über dem eingetragenen Limit.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Zählt die Antwort mit?</h3><p>Die reservierten Tokens sind Teil der Auslastung.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Welches Limit gilt?</h3><p>Verwende die Fenstergröße des gewählten Modells.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Schafft ein Preisnachlass für zwischengespeicherte Tokens Platz?</h3><p>Die Rechnung unterscheidet Tokenmenge und Preis.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie kürze ich den Verlauf?</h3><p>Ersetze ältere Passagen durch eine Zusammenfassung und prüfe die neue Tokenzahl.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/claude_token_calculator/"><span>Claude Token Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/claude_prompt_calculator/"><span>Claude Prompt Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/claude_chatbot_calculator/"><span>Claude Chatbot Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/claude_image_calculator/"><span>Claude Image Calculator</span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/claude_token_calculator/"><span>Claude-Tokens mit Reserve schätzen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/claude_prompt_calculator/"><span>Claude-Prompt analysieren</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/claude_chatbot_calculator/"><span>Claude-Chatbot-Kosten schätzen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/claude_image_calculator/"><span>Claude-Bildtokens schätzen</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Estimación orientativa; verifica tarifas, límites y condiciones vigentes del proveedor.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Calculadora de contexto de Claude",
+      name: "Claude-Kontextfenster berechnen",
       url: window.location.pathname
     };
 
@@ -947,7 +888,7 @@ El límite es configurable porque la capacidad puede variar entre modelos, prove
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Calculadora de contexto de Claude ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -972,15 +913,15 @@ El límite es configurable porque la capacidad puede variar entre modelos, prove
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError();const l=+byId("limit").value,s=+byId("sys").value,h=+byId("history").value,d=+byId("docs").value,c=+byId("current").value,o=+byId("output").value;if([l,s,h,d,c,o].some(v=>!Number.isFinite(v)||v<0)||l<=0)return invalidate("limit","El límite debe ser mayor que cero y los demás valores no negativos.");const input=s+h+d+c,used=input+o,p=used/l*100,rem=l-used;setText("mainResult",formatPercent(p,1));setText("used",formatNumber(used,0));setText("remaining",formatNumber(rem,0));setText("inputOnly",formatNumber(input,0));setText("status",rem>=0?"Dentro del límite":"Excede el límite");}
+    function calculate(){clearError();const l=+byId("limit").value,s=+byId("sys").value,h=+byId("history").value,d=+byId("docs").value,c=+byId("current").value,o=+byId("output").value;if([l,s,h,d,c,o].some(v=>!Number.isFinite(v)||v<0)||l<=0)return invalidate("limit","Das Limit muss positiv sein. Die übrigen Werte dürfen nicht negativ sein.");const input=s+h+d+c,used=input+o,p=used/l*100,rem=l-used;setText("mainResult",formatPercent(p,1));setText("used",formatNumber(used,0));setText("remaining",formatNumber(rem,0));setText("inputOnly",formatNumber(input,0));setText("status",rem>=0?"Im Rahmen":"Limit überschritten");}
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

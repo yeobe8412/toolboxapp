@@ -1,95 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Estima el consumo y el coste del agua de riego del jardín según caudal, tiempo, frecuencia y tarifa por metro cúbico." />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/garden_water_cost_estimator/" />
+  <meta name="description" content="Schätze Wasserverbrauch und Kosten für die Gartenbewässerung bei konstantem Durchfluss und regelmäßigem Gießen." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/garden_water_cost_estimator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/garden_water_cost_estimator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/garden_water_cost_estimator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/garden_water_cost_estimator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/garden_water_cost_estimator/" />
-  <title>Estimador del coste de agua para el jardín | toolbox</title>
+  <title>Wasserkosten für die Gartenbewässerung | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Estimador del coste de agua para el jardín | toolbox" />
-  <meta property="og:description" content="Estima el consumo y el coste del agua de riego del jardín según caudal, tiempo, frecuencia y tarifa por metro cúbico." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/garden_water_cost_estimator/" />
+  <meta property="og:title" content="Wasserkosten für die Gartenbewässerung" />
+  <meta property="og:description" content="Schätze Wasserverbrauch und Kosten für die Gartenbewässerung bei konstantem Durchfluss und regelmäßigem Gießen." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/garden_water_cost_estimator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Estimador del coste de agua para el jardín | toolbox" />
-  <meta name="twitter:description" content="Estima el consumo y el coste del agua de riego del jardín según caudal, tiempo, frecuencia y tarifa por metro cúbico." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "Hogar y vida cotidiana", "item": "https://www.toolboxapp.cc/es/calculator/categories/home-everyday-life/" },
-          { "@type": "ListItem", "position": 3, "name": "Estimador del coste de agua para el jardín", "item": "https://www.toolboxapp.cc/es/calculator/garden_water_cost_estimator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Estimador del coste de agua para el jardín",
-        "url": "https://www.toolboxapp.cc/es/calculator/garden_water_cost_estimator/",
-        "description": "Estima el consumo y el coste del agua de riego del jardín según caudal, tiempo, frecuencia y tarifa por metro cúbico.",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "¿Cómo averiguo el caudal de mi sistema?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Puedes consultar las especificaciones de los emisores o medir cuántos litros se recogen en un intervalo conocido y dividirlos por los minutos medidos."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿La tarifa debe incluir alcantarillado?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Depende de lo que quieras estimar. Para aproximar solo el agua de riego, usa el coste variable aplicable al volumen de agua; otros cargos pueden tratarse aparte."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Qué pasa si la tarifa tiene bloques de consumo?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "La herramienta usa una tarifa única por m³. Si tu factura aplica tramos, el coste real puede diferir y conviene calcular cada tramo por separado."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Puedo usarla para riego por goteo?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí. Introduce el caudal total combinado de todos los goteros que funcionan al mismo tiempo y la duración de cada sesión."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿El cálculo considera lluvia o cambios estacionales?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No automáticamente. Puedes estimar distintos escenarios de frecuencia para estaciones secas y húmedas y comparar sus resultados."
-      }
-    }
-  ]
-}
-</script>
-
+  <meta name="twitter:title" content="Wasserkosten für die Gartenbewässerung" />
+  <meta name="twitter:description" content="Schätze Wasserverbrauch und Kosten für die Gartenbewässerung bei konstantem Durchfluss und regelmäßigem Gießen." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Haushalt & Alltag","item":"https://www.toolboxapp.cc/de/calculator/categories/home-everyday-life/"},{"@type":"ListItem","position":3,"name":"Wasserkosten für die Gartenbewässerung","item":"https://www.toolboxapp.cc/de/calculator/garden_water_cost_estimator/"}]},{"@type":"WebApplication","name":"Wasserkosten für die Gartenbewässerung","description":"Schätze Wasserverbrauch und Kosten für die Gartenbewässerung bei konstantem Durchfluss und regelmäßigem Gießen.","url":"https://www.toolboxapp.cc/de/calculator/garden_water_cost_estimator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Wie rechne ich nur die Gartensaison ab?","acceptedAnswer":{"@type":"Answer","text":"Multipliziere die Liter pro Woche mit den Bewässerungswochen. Teile durch 1.000 und multipliziere mit dem Kubikmeterpreis."}},{"@type":"Question","name":"Wie messe ich den Durchfluss?","acceptedAnswer":{"@type":"Answer","text":"Teile die aufgefangenen Liter durch die Messdauer in Minuten."}},{"@type":"Question","name":"Welche Gebühren zählen?","acceptedAnswer":{"@type":"Answer","text":"Verwende den tatsächlich berechneten Preis je Kubikmeter."}},{"@type":"Question","name":"Wie behandle ich Preisstufen?","acceptedAnswer":{"@type":"Answer","text":"Berechne die jeweiligen Verbrauchsmengen zu ihren einzelnen Tarifen."}},{"@type":"Question","name":"Geht auch Tropfbewässerung?","acceptedAnswer":{"@type":"Answer","text":"Setze den gesamten Durchfluss aller gleichzeitig betriebenen Tropfer an."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -794,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -818,163 +754,123 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> / <a href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a> / Estimador del coste de agua para el jardín
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Estimador del coste de agua para el jardín</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Estimador del coste de agua para el jardín a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Este estimador calcula cuánta agua utilizas al regar el jardín y cuánto cuesta ese consumo según el caudal del sistema, los minutos de riego, la frecuencia semanal y el precio del agua. Convierte litros en metros cúbicos para aplicar una tarifa por m³ y muestra el consumo y el coste en una semana, un mes medio y un año.</p><p class="intro">Puede utilizarse para comparar tiempos de riego, distintos emisores o cambios de frecuencia. La tarifa real del agua puede incluir bloques de consumo, cuotas fijas, alcantarillado u otros conceptos que esta fórmula simple no modela. Por eso conviene introducir el coste variable por m³ que mejor represente tu factura y considerar el resultado como una aproximación del componente de consumo.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Estimador del coste de agua para el jardín">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a> / Wasserkosten für die Gartenbewässerung</div>
+    <div class="title-row"><h1 class="page-title">Wasserkosten für die Gartenbewässerung</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Wasserkosten für die Gartenbewässerung zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Schätze Wasserverbrauch und Kosten für die Gartenbewässerung bei konstantem Durchfluss und regelmäßigem Gießen.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="Wasserkosten für die Gartenbewässerung">
       <div class="panel input-panel">
-        <h2 class="panel-title">Datos de entrada</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="flow">Caudal total</label><div class="input-wrap"><input class="input-control" id="flow" type="number" value="12" min="0" max="10000" step="0.1" inputmode="decimal" /><span class="suffix">L/min</span></div></div><div class="field"><label for="minutes">Minutos por riego</label><div class="input-wrap"><input class="input-control" id="minutes" type="number" value="30" min="0" max="1440" step="1" inputmode="decimal" /><span class="suffix">min</span></div></div><div class="field"><label for="timesWeek">Riegos por semana</label><div class="input-wrap"><input class="input-control" id="timesWeek" type="number" value="3" min="0" max="50" step="0.1" inputmode="decimal" /></div></div><div class="field"><label for="tariff">Tarifa del agua</label><div class="input-wrap"><input class="input-control" id="tariff" type="number" value="2.20" min="0" max="100" step="0.01" inputmode="decimal" /><span class="suffix">€/m³</span></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="flow">Wasserdurchfluss</label><div class="input-wrap"><input class="input-control" id="flow" type="number" value="12" min="0" max="10000" step="0.1" inputmode="decimal" /><span class="suffix">L/min</span></div></div><div class="field"><label for="minutes">Dauer je Bewässerung</label><div class="input-wrap"><input class="input-control" id="minutes" type="number" value="30" min="0" max="1440" step="1" inputmode="decimal" /><span class="suffix">min</span></div></div><div class="field"><label for="timesWeek">Bewässerungen pro Woche</label><div class="input-wrap"><input class="input-control" id="timesWeek" type="number" value="3" min="0" max="50" step="0.1" inputmode="decimal" /></div></div><div class="field"><label for="tariff">Wasserpreis</label><div class="input-wrap"><input class="input-control" id="tariff" type="number" value="2.20" min="0" max="100" step="0.01" inputmode="decimal" /><span class="suffix">€/m³</span></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">coste anual estimado del riego</div>
-            
+          <div class="result-label" id="resultLabel">Jährliche Wasserkosten</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Litros por semana</span><strong id="litersWeek">—</strong></div><div class="result-row"><span>m³ al mes</span><strong id="m3Month">—</strong></div><div class="result-row"><span>Coste mensual medio</span><strong id="costMonth">—</strong></div><div class="result-row"><span>Coste anual</span><strong id="costYear">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Liter pro Woche</span><strong id="litersWeek">—</strong></div><div class="result-row"><span>Kubikmeter pro Monat</span><strong id="m3Month">—</strong></div><div class="result-row"><span>Monatliche Kosten</span><strong id="costMonth">—</strong></div><div class="result-row"><span>Kosten pro Jahr</span><strong id="costYear">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <h3>1. Determina el caudal</h3><p>Introduce el caudal total de los aspersores, goteros o manguera en litros por minuto.</p><h3>2. Añade la duración</h3><p>Indica cuántos minutos dura cada sesión de riego.</p><h3>3. Define la frecuencia</h3><p>Escribe cuántas veces riegas por semana de media.</p><h3>4. Introduce la tarifa variable</h3><p>Usa el precio por metro cúbico que quieras aplicar al consumo.</p><h3>5. Revisa consumo y coste</h3><p>La calculadora muestra litros semanales, m³ mensuales y costes aproximados.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Miss die Liter pro Minute und gib die Laufzeit sowie die Häufigkeit ein. Verwende den für dich geltenden Preis je Kubikmeter.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <span class="formula">Coste anual = (caudal × minutos × riegos por semana × 52 ÷ 1.000) × tarifa por m³</span><p><strong>Variables:</strong></p><ul><li><strong>Caudal</strong>: litros por minuto del sistema</li><li><strong>Minutos</strong>: duración de cada riego</li><li><strong>Riegos por semana</strong>: frecuencia semanal media</li><li><strong>Tarifa por m³</strong>: precio variable del agua en euros por metro cúbico</li></ul><p><strong>Supuestos:</strong> 1 m³ = 1.000 litros. Se usa un año de 52 semanas y una tarifa lineal; no se incluyen cuotas fijas ni tramos progresivos.</p>
-            <h3>Qué significa el resultado</h3>
-            <p>El resultado se calcula con los valores introducidos y se actualiza automáticamente al cambiar cualquier campo.</p>
-            <p>Utiliza cifras que representen tu situación y revisa los supuestos indicados antes de tomar decisiones basadas en la estimación.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">Jahreskosten = Liter pro Minute × Minuten × Termine pro Woche × 52 ÷ 1.000 × Preis je m³</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong></p><ul><li>Caudal: 12 L/min</li><li>30 minutos por riego</li><li>3 riegos por semana</li><li>Tarifa: 2,20 €/m³</li></ul><p><strong>Cálculo:</strong> 12 × 30 × 3 = 1.080 L/semana; 1.080 × 52 ÷ 1.000 = 56,16 m³/año; 56,16 × 2,20 = 123,55 €.</p><p><strong>Resultado:</strong> 123,55 € al año.</p><p><strong>Interpretación:</strong> El patrón usaría unos 56,16 m³ al año solo para el riego, antes de considerar cuotas u otros cargos de la factura.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Wasserdurchfluss <strong>12 L/min</strong></li><li>Dauer je Bewässerung <strong>30 min</strong></li><li>Bewässerungen pro Woche <strong>3</strong></li><li>Wasserpreis <strong>2,2 €/m³</strong></li></ul><p>Jährliche Wasserkosten <strong>123,55 €</strong></p><ul><li>Liter pro Woche <strong>1.080 L</strong></li><li>Kubikmeter pro Monat <strong>4,68 m³</strong></li><li>Monatliche Kosten <strong>10,30 €</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿Cómo averiguo el caudal de mi sistema?</h3><p>Puedes consultar las especificaciones de los emisores o medir cuántos litros se recogen en un intervalo conocido y dividirlos por los minutos medidos.</p></div><div class="faq-item"><h3 class="faq-question">¿La tarifa debe incluir alcantarillado?</h3><p>Depende de lo que quieras estimar. Para aproximar solo el agua de riego, usa el coste variable aplicable al volumen de agua; otros cargos pueden tratarse aparte.</p></div><div class="faq-item"><h3 class="faq-question">¿Qué pasa si la tarifa tiene bloques de consumo?</h3><p>La herramienta usa una tarifa única por m³. Si tu factura aplica tramos, el coste real puede diferir y conviene calcular cada tramo por separado.</p></div><div class="faq-item"><h3 class="faq-question">¿Puedo usarla para riego por goteo?</h3><p>Sí. Introduce el caudal total combinado de todos los goteros que funcionan al mismo tiempo y la duración de cada sesión.</p></div><div class="faq-item"><h3 class="faq-question">¿El cálculo considera lluvia o cambios estacionales?</h3><p>No automáticamente. Puedes estimar distintos escenarios de frecuencia para estaciones secas y húmedas y comparar sus resultados.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Wie rechne ich nur die Gartensaison ab?</h3><p>Multipliziere die Liter pro Woche mit den Bewässerungswochen. Teile durch 1.000 und multipliziere mit dem Kubikmeterpreis.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie messe ich den Durchfluss?</h3><p>Teile die aufgefangenen Liter durch die Messdauer in Minuten.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Welche Gebühren zählen?</h3><p>Verwende den tatsächlich berechneten Preis je Kubikmeter.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie behandle ich Preisstufen?</h3><p>Berechne die jeweiligen Verbrauchsmengen zu ihren einzelnen Tarifen.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Geht auch Tropfbewässerung?</h3><p>Setze den gesamten Durchfluss aller gleichzeitig betriebenen Tropfer an.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/home_utility_calculator/"><span>Home Utility Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/home_energy_calculator/"><span>Home Energy Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/home_bill_calculator/"><span>Home Bill Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/home_budget_planner/"><span>Home Budget Planner</span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/home_utility_calculator/"><span>Nebenkosten im Haushalt</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/home_energy_calculator/"><span>Energiekosten im Haushalt</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/home_bill_calculator/"><span>Haushaltsrechnungen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/home_budget_planner/"><span>Monatliches Haushaltsbudget planen</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Los resultados son estimaciones orientativas basadas en los datos introducidos.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Estimador del coste de agua para el jardín",
+      name: "Wasserkosten für die Gartenbewässerung",
       url: window.location.pathname
     };
 
@@ -992,7 +888,7 @@
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Estimador del coste de agua para el jardín ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -1017,15 +913,15 @@
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError();const f=Number(byId("flow").value),m=Number(byId("minutes").value),t=Number(byId("timesWeek").value),r=Number(byId("tariff").value);for(const [id,v] of [["flow",f],["minutes",m],["timesWeek",t],["tariff",r]]){if(!finite(v)||v<0)return invalidate(id,"Introduce un valor válido igual o superior a 0.");}const litersWeek=f*m*t,m3Year=litersWeek*52/1000,costYear=m3Year*r;setText("mainResult",formatMoney(costYear,"EUR"));setText("litersWeek",formatNumber(litersWeek,1)+" L");setText("m3Month",formatNumber(m3Year/12,2)+" m³");setText("costMonth",formatMoney(costYear/12,"EUR"));setText("costYear",formatMoney(costYear,"EUR"));}
+    function calculate(){clearError();const f=Number(byId("flow").value),m=Number(byId("minutes").value),t=Number(byId("timesWeek").value),r=Number(byId("tariff").value);for(const [id,v] of [["flow",f],["minutes",m],["timesWeek",t],["tariff",r]]){if(!finite(v)||v<0)return invalidate(id,"Gib einen gültigen Wert ab null ein.");}const litersWeek=f*m*t,m3Year=litersWeek*52/1000,costYear=m3Year*r;setText("mainResult",formatMoney(costYear,"EUR"));setText("litersWeek",formatNumber(litersWeek,1)+" L");setText("m3Month",formatNumber(m3Year/12,2)+" m³");setText("costMonth",formatMoney(costYear/12,"EUR"));setText("costYear",formatMoney(costYear,"EUR"));}
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

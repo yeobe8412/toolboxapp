@@ -1,95 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Calcula un GPA ponderado a partir de calificaciones en puntos y créditos de hasta cuatro asignaturas." />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/teacher_gpa_calculator/" />
+  <meta name="description" content="Berechne den Grade Point Average für vier Kurse. Kurse mit mehr Leistungspunkten beeinflussen den Schnitt stärker." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/teacher_gpa_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/teacher_gpa_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/teacher_gpa_calculator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/teacher_gpa_calculator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/teacher_gpa_calculator/" />
-  <title>Calculadora de GPA para profesores | toolbox</title>
+  <title>GPA nach Leistungspunkten berechnen | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Calculadora de GPA para profesores | toolbox" />
-  <meta property="og:description" content="Calcula un GPA ponderado a partir de calificaciones en puntos y créditos de hasta cuatro asignaturas." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/teacher_gpa_calculator/" />
+  <meta property="og:title" content="GPA nach Leistungspunkten berechnen" />
+  <meta property="og:description" content="Berechne den Grade Point Average für vier Kurse. Kurse mit mehr Leistungspunkten beeinflussen den Schnitt stärker." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/teacher_gpa_calculator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Calculadora de GPA para profesores | toolbox" />
-  <meta name="twitter:description" content="Calcula un GPA ponderado a partir de calificaciones en puntos y créditos de hasta cuatro asignaturas." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "Aprendizaje y calificaciones", "item": "https://www.toolboxapp.cc/es/calculator/categories/learning-grades/" },
-          { "@type": "ListItem", "position": 3, "name": "Calculadora de GPA para profesores", "item": "https://www.toolboxapp.cc/es/calculator/teacher_gpa_calculator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Calculadora de GPA para profesores",
-        "url": "https://www.toolboxapp.cc/es/calculator/teacher_gpa_calculator/",
-        "description": "Calcula un GPA ponderado a partir de calificaciones en puntos y créditos de hasta cuatro asignaturas.",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "¿Qué escala de GPA debo usar?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Usa exactamente la escala oficial de tu institución. La calculadora admite valores numéricos, pero no decide si una A equivale a 4,0, 4,3 u otro valor."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Por qué el GPA ponderado difiere de la media simple?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Porque las asignaturas con más créditos influyen más en el GPA ponderado. La media simple trata todas las asignaturas por igual."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Puedo dejar una asignatura fuera?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí. Pon sus créditos en 0 para que no participe en el cálculo."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Se pueden mezclar créditos semestrales y trimestrales?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Solo si antes los conviertes a una base común. Mezclar unidades de crédito distintas distorsiona los pesos."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿La calculadora sustituye al GPA oficial?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Es una comprobación matemática; el registro oficial puede aplicar reglas institucionales sobre repeticiones, redondeos o cursos excluidos."
-      }
-    }
-  ]
-}
-  </script>
-
+  <meta name="twitter:title" content="GPA nach Leistungspunkten berechnen" />
+  <meta name="twitter:description" content="Berechne den Grade Point Average für vier Kurse. Kurse mit mehr Leistungspunkten beeinflussen den Schnitt stärker." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Lernen & Noten","item":"https://www.toolboxapp.cc/de/calculator/categories/learning-grades/"},{"@type":"ListItem","position":3,"name":"GPA nach Leistungspunkten berechnen","item":"https://www.toolboxapp.cc/de/calculator/teacher_gpa_calculator/"}]},{"@type":"WebApplication","name":"GPA nach Leistungspunkten berechnen","description":"Berechne den Grade Point Average für vier Kurse. Kurse mit mehr Leistungspunkten beeinflussen den Schnitt stärker.","url":"https://www.toolboxapp.cc/de/calculator/teacher_gpa_calculator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Wann stimmen die beiden Durchschnitte überein?","acceptedAnswer":{"@type":"Answer","text":"Bei gleicher Zahl an Credits zählt jeder Kurs gleich viel."}},{"@type":"Question","name":"Welche GPA-Skala gilt?","acceptedAnswer":{"@type":"Answer","text":"Nutze die einheitliche Skala deiner Hochschule."}},{"@type":"Question","name":"Wie lasse ich einen Kurs aus?","acceptedAnswer":{"@type":"Answer","text":"Setze seine Leistungspunkte auf null."}},{"@type":"Question","name":"Kann ich verschiedene Credits kombinieren?","acceptedAnswer":{"@type":"Answer","text":"Rechne sie vorher auf dieselbe Basis um."}},{"@type":"Question","name":"Ist der GPA offiziell?","acceptedAnswer":{"@type":"Answer","text":"Die Prüfungsordnung kann zusätzliche Regeln enthalten."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -794,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -818,163 +754,123 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> / <a href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a> / Calculadora de GPA para profesores
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Calculadora de GPA para profesores</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Calculadora de GPA para profesores a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Calcula un GPA ponderado usando los puntos de calificación y los créditos asociados a varias asignaturas. En lugar de promediar las notas de forma simple, la herramienta da más peso a las materias con mayor número de créditos, que es el enfoque habitual cuando el GPA depende de la carga académica.<br><br>Puede ser útil para docentes, tutores académicos o coordinadores que quieran revisar rápidamente una media ponderada antes de trasladarla a un sistema institucional. El cálculo acepta hasta cuatro asignaturas y muestra también los puntos de calidad acumulados y el total de créditos incluidos.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Calculadora de GPA para profesores">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a> / GPA nach Leistungspunkten berechnen</div>
+    <div class="title-row"><h1 class="page-title">GPA nach Leistungspunkten berechnen</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="GPA nach Leistungspunkten berechnen zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Berechne den Grade Point Average für vier Kurse. Kurse mit mehr Leistungspunkten beeinflussen den Schnitt stärker.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="GPA nach Leistungspunkten berechnen">
       <div class="panel input-panel">
-        <h2 class="panel-title">Calificaciones y créditos</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="g1">Puntos GPA · asignatura 1</label><div class="input-wrap"><input class="input-control" id="g1" type="number" value="3.7" min="0" max="5" step="0.01" /></div></div><div class="field"><label for="c1">Créditos · asignatura 1</label><div class="input-wrap"><input class="input-control" id="c1" type="number" value="3" min="0" max="60" step="0.5" /><span class="suffix">cr</span></div></div><div class="field"><label for="g2">Puntos GPA · asignatura 2</label><div class="input-wrap"><input class="input-control" id="g2" type="number" value="3.2" min="0" max="5" step="0.01" /></div></div><div class="field"><label for="c2">Créditos · asignatura 2</label><div class="input-wrap"><input class="input-control" id="c2" type="number" value="4" min="0" max="60" step="0.5" /><span class="suffix">cr</span></div></div><div class="field"><label for="g3">Puntos GPA · asignatura 3</label><div class="input-wrap"><input class="input-control" id="g3" type="number" value="4.0" min="0" max="5" step="0.01" /></div></div><div class="field"><label for="c3">Créditos · asignatura 3</label><div class="input-wrap"><input class="input-control" id="c3" type="number" value="2" min="0" max="60" step="0.5" /><span class="suffix">cr</span></div></div><div class="field"><label for="g4">Puntos GPA · asignatura 4</label><div class="input-wrap"><input class="input-control" id="g4" type="number" value="2.8" min="0" max="5" step="0.01" /></div></div><div class="field"><label for="c4">Créditos · asignatura 4</label><div class="input-wrap"><input class="input-control" id="c4" type="number" value="3" min="0" max="60" step="0.5" /><span class="suffix">cr</span></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="g1">Kurs 1 – GPA</label><div class="input-wrap"><input class="input-control" id="g1" type="number" value="3.7" min="0" max="5" step="0.01" /></div></div><div class="field"><label for="c1">Kurs 1 – Leistungspunkte</label><div class="input-wrap"><input class="input-control" id="c1" type="number" value="3" min="0" max="60" step="0.5" /><span class="suffix">LP</span></div></div><div class="field"><label for="g2">Kurs 2 – GPA</label><div class="input-wrap"><input class="input-control" id="g2" type="number" value="3.2" min="0" max="5" step="0.01" /></div></div><div class="field"><label for="c2">Kurs 2 – Leistungspunkte</label><div class="input-wrap"><input class="input-control" id="c2" type="number" value="4" min="0" max="60" step="0.5" /><span class="suffix">LP</span></div></div><div class="field"><label for="g3">Kurs 3 – GPA</label><div class="input-wrap"><input class="input-control" id="g3" type="number" value="4.0" min="0" max="5" step="0.01" /></div></div><div class="field"><label for="c3">Kurs 3 – Leistungspunkte</label><div class="input-wrap"><input class="input-control" id="c3" type="number" value="2" min="0" max="60" step="0.5" /><span class="suffix">LP</span></div></div><div class="field"><label for="g4">Kurs 4 – GPA</label><div class="input-wrap"><input class="input-control" id="g4" type="number" value="2.8" min="0" max="5" step="0.01" /></div></div><div class="field"><label for="c4">Kurs 4 – Leistungspunkte</label><div class="input-wrap"><input class="input-control" id="c4" type="number" value="3" min="0" max="60" step="0.5" /><span class="suffix">LP</span></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">GPA ponderado</div>
-            
+          <div class="result-label" id="resultLabel">Gewichteter GPA</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Puntos de calidad</span><strong id="qualityPoints">—</strong></div><div class="result-row"><span>Créditos incluidos</span><strong id="totalCredits">—</strong></div><div class="result-row"><span>Media simple de GPA</span><strong id="simpleAvg">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Summe der gewichteten Notenpunkte</span><strong id="qualityPoints">—</strong></div><div class="result-row"><span>Leistungspunkte insgesamt</span><strong id="totalCredits">—</strong></div><div class="result-row"><span>Einfacher Durchschnitt</span><strong id="simpleAvg">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>1. Introduce los puntos GPA</strong><br>Escribe el valor de GPA de cada asignatura según la escala que utilice tu centro.</p><p><strong>2. Añade los créditos</strong><br>Indica los créditos asociados a cada asignatura. Una fila con 0 créditos no influye en el promedio ponderado.</p><p><strong>3. Mantén la misma escala</strong><br>Todos los valores GPA deben proceder de la misma escala, por ejemplo 0-4 o 0-5.</p><p><strong>4. Compara las medias</strong><br>Revisa el GPA ponderado y la media simple para ver el efecto de los créditos.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Gib die Notenpunkte auf derselben GPA-Skala ein und ordne jedem Kurs die zugehörigen Credits zu.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <span class="formula">GPA ponderado = Σ(GPA de la asignatura × Créditos) / Σ(Créditos)</span><p>El numerador suma los puntos de calidad de todas las asignaturas. Los créditos actúan como peso. La herramienta no convierte automáticamente porcentajes o letras a GPA; esas equivalencias deben obtenerse de la escala académica correspondiente.</p>
-            <h3>Qué significa el resultado</h3>
-            <p>El resultado es la media GPA ponderada por créditos de las asignaturas introducidas.</p>
-            <p>No mezcles valores de escalas distintas. Si tu institución aplica reglas especiales de repetición, redondeo o asignaturas aprobadas/no aprobadas, esas reglas deben incorporarse por separado.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">GPA = Summe aus GPA je Kurs × Credits je Kurs ÷ Gesamtzahl der Credits</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> GPA 3,5 con 3 créditos; GPA 4,0 con 4 créditos; GPA 2,8 con 2 créditos.</p><p><strong>Cálculo:</strong> puntos de calidad = 3,5×3 + 4,0×4 + 2,8×2 = 32,1. Créditos = 9. GPA = 32,1 / 9 = 3,5667.</p><p><strong>Resultado:</strong> GPA ponderado ≈ <strong>3,57</strong>.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Kurs 1 – GPA <strong>3,7</strong></li><li>Kurs 1 – Leistungspunkte <strong>3 LP</strong></li><li>Kurs 2 – GPA <strong>3,2</strong></li><li>Kurs 2 – Leistungspunkte <strong>4 LP</strong></li><li>Kurs 3 – GPA <strong>4</strong></li><li>Kurs 3 – Leistungspunkte <strong>2 LP</strong></li><li>Kurs 4 – GPA <strong>2,8</strong></li><li>Kurs 4 – Leistungspunkte <strong>3 LP</strong></li></ul><p>Gewichteter GPA <strong>3,36</strong></p><ul><li>Summe der gewichteten Notenpunkte <strong>40,3</strong></li><li>Leistungspunkte insgesamt <strong>12</strong></li><li>Einfacher Durchschnitt <strong>3,43</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿Qué escala de GPA debo usar?</h3><p>Usa exactamente la escala oficial de tu institución. La calculadora admite valores numéricos, pero no decide si una A equivale a 4,0, 4,3 u otro valor.</p></div><div class="faq-item"><h3 class="faq-question">¿Por qué el GPA ponderado difiere de la media simple?</h3><p>Porque las asignaturas con más créditos influyen más en el GPA ponderado. La media simple trata todas las asignaturas por igual.</p></div><div class="faq-item"><h3 class="faq-question">¿Puedo dejar una asignatura fuera?</h3><p>Sí. Pon sus créditos en 0 para que no participe en el cálculo.</p></div><div class="faq-item"><h3 class="faq-question">¿Se pueden mezclar créditos semestrales y trimestrales?</h3><p>Solo si antes los conviertes a una base común. Mezclar unidades de crédito distintas distorsiona los pesos.</p></div><div class="faq-item"><h3 class="faq-question">¿La calculadora sustituye al GPA oficial?</h3><p>No. Es una comprobación matemática; el registro oficial puede aplicar reglas institucionales sobre repeticiones, redondeos o cursos excluidos.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Wann stimmen die beiden Durchschnitte überein?</h3><p>Bei gleicher Zahl an Credits zählt jeder Kurs gleich viel.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Welche GPA-Skala gilt?</h3><p>Nutze die einheitliche Skala deiner Hochschule.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie lasse ich einen Kurs aus?</h3><p>Setze seine Leistungspunkte auf null.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Kann ich verschiedene Credits kombinieren?</h3><p>Rechne sie vorher auf dieselbe Basis um.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Ist der GPA offiziell?</h3><p>Die Prüfungsordnung kann zusätzliche Regeln enthalten.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/student_gpa_calculator/"><span>Student GPA Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/class_gpa_calculator/"><span>Class GPA Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/scholarship_gpa_calculator/"><span>Scholarship GPA Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/weighted_grade_calculator/"><span>Weighted Grade Calculator</span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/student_gpa_calculator/"><span>Persönlicher GPA</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/class_gpa_calculator/"><span>GPA der Klasse</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/scholarship_gpa_calculator/"><span>GPA für ein Stipendium</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/weighted_grade_calculator/"><span>Gewichteter Notendurchschnitt</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Los resultados son orientativos y dependen de los datos introducidos.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Calculadora de GPA para profesores",
+      name: "GPA nach Leistungspunkten berechnen",
       url: window.location.pathname
     };
 
@@ -992,7 +888,7 @@
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Calculadora de GPA para profesores ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -1017,15 +913,15 @@
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError(); let q=0,credits=0,sumG=0,count=0; for(let i=1;i<=4;i++){const g=Number(byId(`g${i}`).value), c=Number(byId(`c${i}`).value); if(!finite(g)||g<0) return invalidate(`g${i}`,"Los puntos GPA deben ser valores no negativos."); if(!finite(c)||c<0) return invalidate(`c${i}`,"Los créditos no pueden ser negativos."); if(c>0){q+=g*c; credits+=c; sumG+=g; count++;}} if(credits<=0) return invalidate("c1","Introduce al menos una asignatura con créditos mayores que 0."); const gpa=q/credits; setText("mainResult",formatNumber(gpa,2)); setText("qualityPoints",formatNumber(q,2)); setText("totalCredits",formatNumber(credits,2)); setText("simpleAvg",count?formatNumber(sumG/count,2):"—");}
+    function calculate(){clearError(); let q=0,credits=0,sumG=0,count=0; for(let i=1;i<=4;i++){const g=Number(byId(`g${i}`).value), c=Number(byId(`c${i}`).value); if(!finite(g)||g<0) return invalidate(`g${i}`,"GPA-Werte dürfen nicht negativ sein."); if(!finite(c)||c<0) return invalidate(`c${i}`,"Leistungspunkte dürfen nicht negativ sein."); if(c>0){q+=g*c; credits+=c; sumG+=g; count++;}} if(credits<=0) return invalidate("c1","Gib für mindestens einen Kurs mehr als null Leistungspunkte ein."); const gpa=q/credits; setText("mainResult",formatNumber(gpa,2)); setText("qualityPoints",formatNumber(q,2)); setText("totalCredits",formatNumber(credits,2)); setText("simpleAvg",count?formatNumber(sumG/count,2):"—");}
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

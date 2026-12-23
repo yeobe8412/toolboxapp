@@ -1,95 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Estima el coste de la API de Gemini a partir de solicitudes, tokens de entrada y salida y precios configurables." />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/gemini_api_cost_estimator/" />
+  <meta name="description" content="Schätze den Gemini-Verbrauch für eine geplante Anzahl von Anfragen und vergleiche die Kosten je Aufruf." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/gemini_api_cost_estimator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/gemini_api_cost_estimator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/gemini_api_cost_estimator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/gemini_api_cost_estimator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/gemini_api_cost_estimator/" />
-  <title>Estimador de coste de la API de Gemini | toolbox</title>
+  <title>Gemini-API-Kosten schätzen | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Estimador de coste de la API de Gemini | toolbox" />
-  <meta property="og:description" content="Estima el coste de la API de Gemini a partir de solicitudes, tokens de entrada y salida y precios configurables." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/gemini_api_cost_estimator/" />
+  <meta property="og:title" content="Gemini-API-Kosten schätzen" />
+  <meta property="og:description" content="Schätze den Gemini-Verbrauch für eine geplante Anzahl von Anfragen und vergleiche die Kosten je Aufruf." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/gemini_api_cost_estimator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Estimador de coste de la API de Gemini | toolbox" />
-  <meta name="twitter:description" content="Estima el coste de la API de Gemini a partir de solicitudes, tokens de entrada y salida y precios configurables." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "IA, datos y tecnología", "item": "https://www.toolboxapp.cc/es/calculator/categories/ai-data-technology/" },
-          { "@type": "ListItem", "position": 3, "name": "Estimador de coste de la API de Gemini", "item": "https://www.toolboxapp.cc/es/calculator/gemini_api_cost_estimator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Estimador de coste de la API de Gemini",
-        "url": "https://www.toolboxapp.cc/es/calculator/gemini_api_cost_estimator/",
-        "description": "Estima el coste de la API de Gemini a partir de solicitudes, tokens de entrada y salida y precios configurables.",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "¿Puedo estimar cargas multimodales con estos campos?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Estos campos cubren un modelo de costes basado en tokens de texto. Si la modalidad tiene unidades o precios adicionales, calcula esos componentes por separado."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Por qué el precio se introduce manualmente?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Porque puede depender del modelo, modalidad, región o cambios de tarifa. Un campo editable mantiene el cálculo reutilizable."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Qué pasa si una petición supera el tamaño habitual?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "El promedio puede ocultar colas largas. Para cargas variables, crea escenarios separados para solicitudes pequeñas, medias y grandes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Cómo reflejo tráfico mensual creciente?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Calcula cada mes con su propio número de solicitudes o usa un volumen previsto para el mes objetivo. No mezcles periodos distintos en una misma entrada."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Sirve para comparar Gemini con otros proveedores?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí, siempre que mantengas constantes los tokens y el volumen y sustituyas únicamente las tarifas y supuestos que realmente cambien."
-      }
-    }
-  ]
-}
-</script>
-
+  <meta name="twitter:title" content="Gemini-API-Kosten schätzen" />
+  <meta name="twitter:description" content="Schätze den Gemini-Verbrauch für eine geplante Anzahl von Anfragen und vergleiche die Kosten je Aufruf." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"KI, Daten & Technologie","item":"https://www.toolboxapp.cc/de/calculator/categories/ai-data-technology/"},{"@type":"ListItem","position":3,"name":"Gemini-API-Kosten schätzen","item":"https://www.toolboxapp.cc/de/calculator/gemini_api_cost_estimator/"}]},{"@type":"WebApplication","name":"Gemini-API-Kosten schätzen","description":"Schätze den Gemini-Verbrauch für eine geplante Anzahl von Anfragen und vergleiche die Kosten je Aufruf.","url":"https://www.toolboxapp.cc/de/calculator/gemini_api_cost_estimator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Was ändert sich bei doppelt so vielen Anfragen?","acceptedAnswer":{"@type":"Answer","text":"Bei gleichem Tokenprofil und konstanten Preisen verdoppeln sich die Kosten."}},{"@type":"Question","name":"Kann ich Bilddaten einbeziehen?","acceptedAnswer":{"@type":"Answer","text":"Nur wenn ihr Verbrauch in passenden Tokeneinheiten vorliegt."}},{"@type":"Question","name":"Wie erfasse ich ungewöhnlich lange Anfragen?","acceptedAnswer":{"@type":"Answer","text":"Berechne sie als eigene Gruppe."}},{"@type":"Question","name":"Wie plane ich Wachstum?","acceptedAnswer":{"@type":"Answer","text":"Verwende je Monat die erwartete Anfragezahl."}},{"@type":"Question","name":"Ist ein Anbietervergleich möglich?","acceptedAnswer":{"@type":"Answer","text":"Ja, wenn du je Modell die passenden Tokenzahlen und Preise verwendest."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -794,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -818,163 +754,123 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> / <a href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a> / Estimador de coste de la API de Gemini
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Estimador de coste de la API de Gemini</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Estimador de coste de la API de Gemini a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Este estimador permite proyectar el gasto de una carga de trabajo basada en la API de Gemini sin asumir una tarifa fija. Introduce el número de solicitudes, el tamaño medio de los mensajes y respuestas y los precios por millón de tokens que correspondan a la modalidad que estés evaluando.<br><br>La cifra resultante sirve para comparar escenarios de tráfico, cambios en la longitud del contexto o diferencias entre modelos. Si tu uso incorpora modalidades con precios adicionales, puedes utilizar esta estimación como componente de texto y sumar los demás cargos de forma separada.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Estimador de coste de la API de Gemini">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a> / Gemini-API-Kosten schätzen</div>
+    <div class="title-row"><h1 class="page-title">Gemini-API-Kosten schätzen</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Gemini-API-Kosten schätzen zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Schätze den Gemini-Verbrauch für eine geplante Anzahl von Anfragen und vergleiche die Kosten je Aufruf.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="Gemini-API-Kosten schätzen">
       <div class="panel input-panel">
-        <h2 class="panel-title">Datos de cálculo</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="requests">Solicitudes</label><div class="input-wrap"><input class="input-control" id="requests" type="number" value="12000" min="0" max="1000000000" step="1" inputmode="decimal" /><span class="suffix">solicitudes</span></div></div><div class="field"><label for="inputPerReq">Tokens de entrada por solicitud</label><div class="input-wrap"><input class="input-control" id="inputPerReq" type="number" value="900" min="0" max="10000000" step="1" inputmode="decimal" /><span class="suffix">tokens</span></div></div><div class="field"><label for="outputPerReq">Tokens de salida por solicitud</label><div class="input-wrap"><input class="input-control" id="outputPerReq" type="number" value="280" min="0" max="10000000" step="1" inputmode="decimal" /><span class="suffix">tokens</span></div></div><div class="field"><label for="inputRate">Precio de entrada por 1 M de tokens</label><div class="input-wrap"><input class="input-control" id="inputRate" type="number" value="1.25" min="0" max="1000000" step="0.0001" inputmode="decimal" /><span class="suffix">USD</span></div></div><div class="field"><label for="outputRate">Precio de salida por 1 M de tokens</label><div class="input-wrap"><input class="input-control" id="outputRate" type="number" value="5" min="0" max="1000000" step="0.0001" inputmode="decimal" /><span class="suffix">USD</span></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="requests">Gemini-Anfragen</label><div class="input-wrap"><input class="input-control" id="requests" type="number" value="12000" min="0" max="1000000000" step="1" inputmode="decimal" /></div></div><div class="field"><label for="inputPerReq">Eingabetokens je Anfrage</label><div class="input-wrap"><input class="input-control" id="inputPerReq" type="number" value="900" min="0" max="10000000" step="1" inputmode="decimal" /><span class="suffix">Tokens</span></div></div><div class="field"><label for="outputPerReq">Ausgabetokens je Anfrage</label><div class="input-wrap"><input class="input-control" id="outputPerReq" type="number" value="280" min="0" max="10000000" step="1" inputmode="decimal" /><span class="suffix">Tokens</span></div></div><div class="field"><label for="inputRate">Eingabepreis je Mio. Tokens</label><div class="input-wrap"><input class="input-control" id="inputRate" type="number" value="1.25" min="0" max="1000000" step="0.0001" inputmode="decimal" /><span class="suffix">USD</span></div></div><div class="field"><label for="outputRate">Ausgabepreis je Mio. Tokens</label><div class="input-wrap"><input class="input-control" id="outputRate" type="number" value="5" min="0" max="1000000" step="0.0001" inputmode="decimal" /><span class="suffix">USD</span></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
         <div class="ad-slot">Espacio publicitario</div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Coste de texto estimado</div>
-            
+          <div class="result-label" id="resultLabel">Geschätzte Gesamtkosten</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Entrada total</span><strong id="totalInput">—</strong></div><div class="result-row"><span>Salida total</span><strong id="totalOutput">—</strong></div><div class="result-row"><span>Coste por solicitud</span><strong id="perRequest">—</strong></div><div class="result-row"><span>Solicitudes</span><strong id="requestCount">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Gesamte Eingabe</span><strong id="totalInput">—</strong></div><div class="result-row"><span>Gesamte Ausgabe</span><strong id="totalOutput">—</strong></div><div class="result-row"><span>Kosten pro Aufruf</span><strong id="perRequest">—</strong></div><div class="result-row"><span>Anfragen insgesamt</span><strong id="requestCount">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
         <div class="ad-slot">Espacio publicitario</div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <ol><li><strong>Fija el número de solicitudes.</strong> Usa el volumen del periodo que quieras analizar.</li><li><strong>Introduce el tamaño medio de entrada.</strong> Incluye el contenido textual facturable de cada llamada.</li><li><strong>Indica la salida media.</strong> Añade los tokens que esperas que genere el modelo.</li><li><strong>Escribe las tarifas actuales.</strong> Usa los precios por millón de tokens de la opción de Gemini que estés considerando.</li><li><strong>Revisa el total y el coste unitario.</strong> Cambia los supuestos para construir un rango de presupuesto.</li></ol>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Verwende repräsentative Tokenmengen pro Anfrage. Passe die beiden Preise an das Modell und die gewählte Tarifstufe an. Die voreingestellten Preise sind Beispielwerte. Prüfe die Abrechnungseinheit und verwende den für dich geltenden Tarif.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <span class="formula">Coste = (solicitudes × tokens entrada × tarifa entrada + solicitudes × tokens salida × tarifa salida) / 1.000.000</span><p>La fórmula trata entrada y salida como dos componentes de texto. Si el servicio factura por separado imágenes, audio, vídeo, contexto en caché u otros recursos, esos cargos no se deducen de los campos actuales.</p>
-            <h3>Qué significa el resultado</h3>
-            <p>El resultado aproxima el coste del tráfico textual con los precios introducidos.</p>
-            <p>Comprueba el esquema de precios aplicable a tu modelo y región antes de cerrar un presupuesto.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">Gesamtkosten = (alle Eingabetokens × Eingabepreis + alle Ausgabetokens × Ausgabepreis) ÷ 1.000.000</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> 12.000 solicitudes; 900 tokens de entrada y 280 de salida por llamada; 1,25 USD/M y 5 USD/M.</p><p><strong>Cálculo:</strong> 10,8 M de entrada × 1,25 = 13,50 USD; 3,36 M de salida × 5 = 16,80 USD.</p><p><strong>Resultado:</strong> 30,30 USD en total.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Gemini-Anfragen <strong>12.000</strong></li><li>Eingabetokens je Anfrage <strong>900 Tokens</strong></li><li>Ausgabetokens je Anfrage <strong>280 Tokens</strong></li><li>Eingabepreis je Mio. Tokens <strong>1,25 USD</strong></li><li>Ausgabepreis je Mio. Tokens <strong>5 USD</strong></li></ul><p>Geschätzte Gesamtkosten <strong>30,30 $</strong></p><ul><li>Gesamte Eingabe <strong>10.800.000 Tokens</strong></li><li>Gesamte Ausgabe <strong>3.360.000 Tokens</strong></li><li>Kosten pro Aufruf <strong>0,0025 $</strong></li><li>Anfragen insgesamt <strong>12.000</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿Puedo estimar cargas multimodales con estos campos?</h3><p>Estos campos cubren un modelo de costes basado en tokens de texto. Si la modalidad tiene unidades o precios adicionales, calcula esos componentes por separado.</p></div><div class="faq-item"><h3 class="faq-question">¿Por qué el precio se introduce manualmente?</h3><p>Porque puede depender del modelo, modalidad, región o cambios de tarifa. Un campo editable mantiene el cálculo reutilizable.</p></div><div class="faq-item"><h3 class="faq-question">¿Qué pasa si una petición supera el tamaño habitual?</h3><p>El promedio puede ocultar colas largas. Para cargas variables, crea escenarios separados para solicitudes pequeñas, medias y grandes.</p></div><div class="faq-item"><h3 class="faq-question">¿Cómo reflejo tráfico mensual creciente?</h3><p>Calcula cada mes con su propio número de solicitudes o usa un volumen previsto para el mes objetivo. No mezcles periodos distintos en una misma entrada.</p></div><div class="faq-item"><h3 class="faq-question">¿Sirve para comparar Gemini con otros proveedores?</h3><p>Sí, siempre que mantengas constantes los tokens y el volumen y sustituyas únicamente las tarifas y supuestos que realmente cambien.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Was ändert sich bei doppelt so vielen Anfragen?</h3><p>Bei gleichem Tokenprofil und konstanten Preisen verdoppeln sich die Kosten.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Kann ich Bilddaten einbeziehen?</h3><p>Nur wenn ihr Verbrauch in passenden Tokeneinheiten vorliegt.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie erfasse ich ungewöhnlich lange Anfragen?</h3><p>Berechne sie als eigene Gruppe.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie plane ich Wachstum?</h3><p>Verwende je Monat die erwartete Anfragezahl.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Ist ein Anbietervergleich möglich?</h3><p>Ja, wenn du je Modell die passenden Tokenzahlen und Preise verwendest.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/ai_token_cost_estimator/"><span>AI Token Cost Estimator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/llm_prompt_cost_estimator/"><span>LLM Prompt Cost Estimator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/ai_model_comparison_calculator/"><span>AI Model Comparison Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/ai_chatbot_cost_estimator/"><span>AI Chatbot Cost Estimator</span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/ai_token_cost_estimator/"><span>KI-Tokenkosten berechnen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/llm_prompt_cost_estimator/"><span>Kosten eines LLM-Prompts</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/ai_model_comparison_calculator/"><span>KI-Modelle nach Kosten, Tempo und Qualität vergleichen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/ai_chatbot_cost_estimator/"><span>Monatskosten eines KI-Chatbots</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Las estimaciones dependen de los datos y tarifas introducidos.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Estimador de coste de la API de Gemini",
+      name: "Gemini-API-Kosten schätzen",
       url: window.location.pathname
     };
 
@@ -992,7 +888,7 @@
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Estimador de coste de la API de Gemini ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -1017,15 +913,15 @@
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError(); const n=optionalNumber("requests"),i=optionalNumber("inputPerReq"),o=optionalNumber("outputPerReq"),ri=optionalNumber("inputRate"),ro=optionalNumber("outputRate"); if([n,i,o,ri,ro].some(v=>!Number.isFinite(v)||v<0)) return showError("Todos los campos deben contener valores no negativos."); const ti=n*i,to=n*o,total=ti/1e6*ri+to/1e6*ro; setText("mainResult",formatMoney(total)); setText("totalInput",formatNumber(ti,0)+" tokens"); setText("totalOutput",formatNumber(to,0)+" tokens"); setText("perRequest",new Intl.NumberFormat("es-ES",{style:"currency",currency:"USD",maximumFractionDigits:4}).format(n?total/n:0)); setText("requestCount",formatNumber(n,0));}
+    function calculate(){clearError(); const n=optionalNumber("requests"),i=optionalNumber("inputPerReq"),o=optionalNumber("outputPerReq"),ri=optionalNumber("inputRate"),ro=optionalNumber("outputRate"); if([n,i,o,ri,ro].some(v=>!Number.isFinite(v)||v<0)) return showError("Kein Feld darf einen negativen Wert enthalten."); const ti=n*i,to=n*o,total=ti/1e6*ri+to/1e6*ro; setText("mainResult",formatMoney(total)); setText("totalInput",formatNumber(ti,0)+" Tokens"); setText("totalOutput",formatNumber(to,0)+" Tokens"); setText("perRequest",new Intl.NumberFormat("de-DE",{style:"currency",currency:"USD",maximumFractionDigits:4}).format(n?total/n:0)); setText("requestCount",formatNumber(n,0));}
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

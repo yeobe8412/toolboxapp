@@ -1,48 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Estima frames, tokens de imagen y coste de analizar vídeo con Claude mediante extracción de fotogramas y visión, no como entrada de vídeo nativa." />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/claude_video_calculator/" />
+  <meta name="description" content="Schätze die Kosten, wenn ausgewählte Einzelbilder eines Videos mit Claude ausgewertet werden." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/claude_video_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/claude_video_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/claude_video_calculator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/claude_video_calculator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/claude_video_calculator/" />
-  <title>Calculadora de vídeo para análisis con Claude | toolbox</title>
+  <title>Claude-Kosten für Videobilder | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Calculadora de vídeo para análisis con Claude | toolbox" />
-  <meta property="og:description" content="Estima frames, tokens de imagen y coste de analizar vídeo con Claude mediante extracción de fotogramas y visión, no como entrada de vídeo nativa." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/claude_video_calculator/" />
+  <meta property="og:title" content="Claude-Kosten für Videobilder" />
+  <meta property="og:description" content="Schätze die Kosten, wenn ausgewählte Einzelbilder eines Videos mit Claude ausgewertet werden." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/claude_video_calculator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Calculadora de vídeo para análisis con Claude | toolbox" />
-  <meta name="twitter:description" content="Estima frames, tokens de imagen y coste de analizar vídeo con Claude mediante extracción de fotogramas y visión, no como entrada de vídeo nativa." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "AI, datos y tecnología", "item": "https://www.toolboxapp.cc/es/calculator/categories/ai-data-technology/" },
-          { "@type": "ListItem", "position": 3, "name": "Calculadora de vídeo para análisis con Claude", "item": "https://www.toolboxapp.cc/es/calculator/claude_video_calculator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Calculadora de vídeo para análisis con Claude",
-        "url": "https://www.toolboxapp.cc/es/calculator/claude_video_calculator/",
-        "description": "Estima frames, tokens de imagen y coste de analizar vídeo con Claude mediante extracción de fotogramas y visión, no como entrada de vídeo nativa.",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Puedo enviar un archivo de vídeo directamente a esta calculadora?", "acceptedAnswer": {"@type": "Answer", "text": "No. La herramienta modela un proceso previo de extracción de fotogramas y calcula esos fotogramas como imágenes."}}, {"@type": "Question", "name": "¿Qué frecuencia de muestreo debo usar?", "acceptedAnswer": {"@type": "Answer", "text": "Depende de la velocidad de los cambios en el vídeo. Escenas estáticas toleran intervalos mayores; eventos rápidos pueden necesitar más fotogramas."}}, {"@type": "Question", "name": "¿Incluye el audio?", "acceptedAnswer": {"@type": "Answer", "text": "No. Si necesitas analizar audio, añade el coste del proceso de transcripción o audio que utilices."}}, {"@type": "Question", "name": "¿Por qué se usa la fórmula de imágenes?", "acceptedAnswer": {"@type": "Answer", "text": "Porque cada fotograma se trata como una imagen en este modelo de cálculo. La aproximación de tokens por imagen procede de la guía de visión de Anthropic."}}, {"@type": "Question", "name": "¿Cómo reduzco el coste sin perder demasiado contexto?", "acceptedAnswer": {"@type": "Answer", "text": "Prueba menor resolución, muestreo adaptativo o extracción de escenas clave y valida si la calidad sigue siendo suficiente para tu tarea."}}]}</script>
-
+  <meta name="twitter:title" content="Claude-Kosten für Videobilder" />
+  <meta name="twitter:description" content="Schätze die Kosten, wenn ausgewählte Einzelbilder eines Videos mit Claude ausgewertet werden." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"KI, Daten & Technologie","item":"https://www.toolboxapp.cc/de/calculator/categories/ai-data-technology/"},{"@type":"ListItem","position":3,"name":"Claude-Kosten für Videobilder","item":"https://www.toolboxapp.cc/de/calculator/claude_video_calculator/"}]},{"@type":"WebApplication","name":"Claude-Kosten für Videobilder","description":"Schätze die Kosten, wenn ausgewählte Einzelbilder eines Videos mit Claude ausgewertet werden.","url":"https://www.toolboxapp.cc/de/calculator/claude_video_calculator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Wie wähle ich ein Bild alle fünf Sekunden?","acceptedAnswer":{"@type":"Answer","text":"Trage 0,2 Bilder pro Sekunde ein. Ton und Text sind in dieser Schätzung nicht enthalten."}},{"@type":"Question","name":"Kann ich ein Video hochladen?","acceptedAnswer":{"@type":"Answer","text":"Für die Schätzung genügen Dauer, Abtastrate und Bildgröße."}},{"@type":"Question","name":"Wie wähle ich die Abtastrate?","acceptedAnswer":{"@type":"Answer","text":"Bei schnellen Szenenwechseln können mehr Einzelbilder nötig sein."}},{"@type":"Question","name":"Warum wird die Bildformel verwendet?","acceptedAnswer":{"@type":"Answer","text":"Das Modell betrachtet eine Folge ausgewählter Standbilder."}},{"@type":"Question","name":"Wie senke ich die Kosten?","acceptedAnswer":{"@type":"Answer","text":"Prüfe für ruhige Abschnitte eine geringere Abtastrate."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -747,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -771,165 +754,123 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> / <a href="/es/calculator/categories/ai-data-technology/">AI, datos y tecnología</a> / Calculadora de vídeo para análisis con Claude
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Calculadora de vídeo para análisis con Claude</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Calculadora de vídeo para análisis con Claude a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Estima el coste de un flujo que analiza vídeo con Claude convirtiéndolo primero en fotogramas y enviando esos fotogramas como imágenes. La documentación general de Claude destaca texto, código e imágenes; por eso esta calculadora no presenta el vídeo como una modalidad nativa de entrada.
-
-Indica la duración, cuántos fotogramas extraes por segundo, la resolución de cada fotograma y la tarifa de entrada. La herramienta usa la aproximación de tokens por imagen documentada por Anthropic para dimensionar el volumen visual.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Calculadora de vídeo para análisis con Claude">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a> / Claude-Kosten für Videobilder</div>
+    <div class="title-row"><h1 class="page-title">Claude-Kosten für Videobilder</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Claude-Kosten für Videobilder zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Schätze die Kosten, wenn ausgewählte Einzelbilder eines Videos mit Claude ausgewertet werden.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="Claude-Kosten für Videobilder">
       <div class="panel input-panel">
-        <h2 class="panel-title">Datos de cálculo</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="minutes">Duración del vídeo</label><div class="input-wrap"><input class="input-control" id="minutes" type="number" value="10" min="0" max="100000" step="0.1" /><span class="suffix">min</span></div></div><div class="field"><label for="fps">Fotogramas extraídos por segundo</label><div class="input-wrap"><input class="input-control" id="fps" type="number" value="0.2" min="0.001" max="60" step="0.001" /><span class="suffix">fps</span></div></div><div class="field"><label for="width">Anchura de cada fotograma</label><div class="input-wrap"><input class="input-control" id="width" type="number" value="1280" min="1" max="100000" step="1" /><span class="suffix">px</span></div></div><div class="field"><label for="height">Altura de cada fotograma</label><div class="input-wrap"><input class="input-control" id="height" type="number" value="720" min="1" max="100000" step="1" /><span class="suffix">px</span></div></div><div class="field"><label for="price">Precio entrada por 1 M tokens</label><div class="input-wrap"><input class="input-control" id="price" type="number" value="3" min="0" max="100000" step="0.01" /><span class="suffix">USD</span></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="minutes">Videodauer</label><div class="input-wrap"><input class="input-control" id="minutes" type="number" value="10" min="0" max="100000" step="0.1" /><span class="suffix">min</span></div></div><div class="field"><label for="fps">Ausgewählte Bilder pro Sekunde</label><div class="input-wrap"><input class="input-control" id="fps" type="number" value="0.2" min="0.001" max="60" step="0.001" /><span class="suffix">fps</span></div></div><div class="field"><label for="width">Bildbreite</label><div class="input-wrap"><input class="input-control" id="width" type="number" value="1280" min="1" max="100000" step="1" /><span class="suffix">px</span></div></div><div class="field"><label for="height">Bildhöhe</label><div class="input-wrap"><input class="input-control" id="height" type="number" value="720" min="1" max="100000" step="1" /><span class="suffix">px</span></div></div><div class="field"><label for="price">Eingabepreis je Mio. Tokens</label><div class="input-wrap"><input class="input-control" id="price" type="number" value="3" min="0" max="100000" step="0.01" /><span class="suffix">USD</span></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">coste visual estimado</div>
-            
+          <div class="result-label" id="resultLabel">Geschätzte Kosten der Bildanalyse</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Fotogramas enviados</span><strong id="frames">—</strong></div><div class="result-row"><span>Tokens por fotograma</span><strong id="tokFrame">—</strong></div><div class="result-row"><span>Tokens visuales totales</span><strong id="tokens">—</strong></div><div class="result-row"><span>Intervalo entre fotogramas</span><strong id="interval">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Ausgewählte Einzelbilder</span><strong id="frames">—</strong></div><div class="result-row"><span>Tokens je Bild</span><strong id="tokFrame">—</strong></div><div class="result-row"><span>Tokens insgesamt</span><strong id="tokens">—</strong></div><div class="result-row"><span>Abstand zwischen Bildern</span><strong id="interval">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>1. Define la duración</strong><br>Introduce los minutos de vídeo que quieres analizar.</p><p><strong>2. Elige el muestreo</strong><br>Indica cuántos fotogramas por segundo extraerás; 0,2 fps equivale a uno cada 5 segundos.</p><p><strong>3. Introduce resolución</strong><br>Usa el tamaño de los fotogramas después de cualquier redimensionado previo.</p><p><strong>4. Añade la tarifa</strong><br>Introduce el precio de tokens de entrada del modelo.</p><p><strong>5. Valora cobertura frente a coste</strong><br>Más fotogramas capturan más cambios, pero elevan el consumo.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Lege fest, wie viele Bilder pro Sekunde entnommen werden. Gib die Auflösung der ausgewählten Bilder und den Eingabetarif an. Die voreingestellten Preise sind Beispielwerte. Prüfe die Abrechnungseinheit und verwende den für dich geltenden Tarif.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <span class="formula">fotogramas = duración en segundos × fps de muestreo<br>tokens/fotograma ≈ anchura × altura / 750<br>coste ≈ fotogramas × tokens/fotograma / 1.000.000 × tarifa</span>
-            <h3>Qué significa el resultado</h3>
-            <p>El resultado estima el coste de los fotogramas como entradas de imagen; no incluye audio, transcripción ni texto adicional.</p>
-            <p>Este cálculo representa un pipeline de extracción de fotogramas. Comprueba las capacidades y límites actuales de Claude antes de implementar el flujo.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">Bilder = Minuten × 60 × Bilder pro Sekunde. Kosten ≈ Bilder × Breite × Höhe ÷ 750 × Preis ÷ 10⁶</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> 5 min, 0,2 fps, 1.000 × 1.000 px y 3 USD/M.</p><p><strong>Cálculo:</strong> 300 s × 0,2 = 60 fotogramas; ≈ 1.333,33 tokens cada uno; ≈ 80.000 tokens.</p><p><strong>Resultado:</strong> ≈ 0,24 USD de entrada visual.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Videodauer <strong>10 min</strong></li><li>Ausgewählte Bilder pro Sekunde <strong>0,2 fps</strong></li><li>Bildbreite <strong>1.280 px</strong></li><li>Bildhöhe <strong>720 px</strong></li><li>Eingabepreis je Mio. Tokens <strong>3 USD</strong></li></ul><p>Geschätzte Kosten der Bildanalyse <strong>0,44 $</strong></p><ul><li>Ausgewählte Einzelbilder <strong>120</strong></li><li>Tokens je Bild <strong>1.229</strong></li><li>Tokens insgesamt <strong>147.456</strong></li><li>Abstand zwischen Bildern <strong>5 s</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿Puedo enviar un archivo de vídeo directamente a esta calculadora?</h3><p>No. La herramienta modela un proceso previo de extracción de fotogramas y calcula esos fotogramas como imágenes.</p></div><div class="faq-item"><h3 class="faq-question">¿Qué frecuencia de muestreo debo usar?</h3><p>Depende de la velocidad de los cambios en el vídeo. Escenas estáticas toleran intervalos mayores; eventos rápidos pueden necesitar más fotogramas.</p></div><div class="faq-item"><h3 class="faq-question">¿Incluye el audio?</h3><p>No. Si necesitas analizar audio, añade el coste del proceso de transcripción o audio que utilices.</p></div><div class="faq-item"><h3 class="faq-question">¿Por qué se usa la fórmula de imágenes?</h3><p>Porque cada fotograma se trata como una imagen en este modelo de cálculo. La aproximación de tokens por imagen procede de la guía de visión de Anthropic.</p></div><div class="faq-item"><h3 class="faq-question">¿Cómo reduzco el coste sin perder demasiado contexto?</h3><p>Prueba menor resolución, muestreo adaptativo o extracción de escenas clave y valida si la calidad sigue siendo suficiente para tu tarea.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Wie wähle ich ein Bild alle fünf Sekunden?</h3><p>Trage 0,2 Bilder pro Sekunde ein. Ton und Text sind in dieser Schätzung nicht enthalten.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Kann ich ein Video hochladen?</h3><p>Für die Schätzung genügen Dauer, Abtastrate und Bildgröße.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie wähle ich die Abtastrate?</h3><p>Bei schnellen Szenenwechseln können mehr Einzelbilder nötig sein.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Warum wird die Bildformel verwendet?</h3><p>Das Modell betrachtet eine Folge ausgewählter Standbilder.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie senke ich die Kosten?</h3><p>Prüfe für ruhige Abschnitte eine geringere Abtastrate.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/claude_image_calculator/"><span>Claude Image Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/claude_context_calculator/"><span>Claude Context Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/claude_token_calculator/"><span>Claude Token Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/claude_chatbot_calculator/"><span>Claude Chatbot Calculator</span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/claude_image_calculator/"><span>Claude-Bildtokens schätzen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/claude_context_calculator/"><span>Claude-Kontextfenster berechnen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/claude_token_calculator/"><span>Claude-Tokens mit Reserve schätzen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/claude_chatbot_calculator/"><span>Claude-Chatbot-Kosten schätzen</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Estimación orientativa; verifica tarifas, límites y condiciones vigentes del proveedor.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Calculadora de vídeo para análisis con Claude",
+      name: "Claude-Kosten für Videobilder",
       url: window.location.pathname
     };
 
@@ -947,7 +888,7 @@ Indica la duración, cuántos fotogramas extraes por segundo, la resolución de 
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Calculadora de vídeo para análisis con Claude ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -972,15 +913,15 @@ Indica la duración, cuántos fotogramas extraes por segundo, la resolución de 
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError();const m=+byId("minutes").value,f=+byId("fps").value,w=+byId("width").value,h=+byId("height").value,p=+byId("price").value;if([m,f,w,h,p].some(v=>!Number.isFinite(v)||v<0)||f<=0||w<=0||h<=0)return invalidate("minutes","Usa valores válidos; fps y dimensiones deben ser mayores que cero.");const frames=m*60*f,tpf=w*h/750,t=frames*tpf,c=t/1e6*p;setText("mainResult",formatMoney(c));setText("frames",formatNumber(Math.ceil(frames),0));setText("tokFrame",formatNumber(Math.ceil(tpf),0));setText("tokens",formatNumber(Math.ceil(t),0));setText("interval",formatNumber(1/f,2)+" s");}
+    function calculate(){clearError();const m=+byId("minutes").value,f=+byId("fps").value,w=+byId("width").value,h=+byId("height").value,p=+byId("price").value;if([m,f,w,h,p].some(v=>!Number.isFinite(v)||v<0)||f<=0||w<=0||h<=0)return invalidate("minutes","Bildrate und Bildmaße müssen positiv sein. Prüfe auch die übrigen Angaben.");const frames=m*60*f,tpf=w*h/750,t=frames*tpf,c=t/1e6*p;setText("mainResult",formatMoney(c));setText("frames",formatNumber(Math.ceil(frames),0));setText("tokFrame",formatNumber(Math.ceil(tpf),0));setText("tokens",formatNumber(Math.ceil(t),0));setText("interval",formatNumber(1/f,2)+" s");}
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

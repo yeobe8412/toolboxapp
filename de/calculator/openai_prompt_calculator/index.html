@@ -1,48 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Calcula el coste estimado de una solicitud de texto a OpenAI a partir de tokens de entrada, tokens de salida y sus tarifas por millón." />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/openai_prompt_calculator/" />
+  <meta name="description" content="Berechne, was ein wiederkehrender Prompt samt Antwort über eine ganze Serie von OpenAI-Anfragen kostet." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/openai_prompt_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/openai_prompt_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/openai_prompt_calculator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/openai_prompt_calculator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/openai_prompt_calculator/" />
-  <title>Calculadora de prompts de OpenAI | toolbox</title>
+  <title>OpenAI-Prompt-Kosten berechnen | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Calculadora de prompts de OpenAI | toolbox" />
-  <meta property="og:description" content="Calcula el coste estimado de una solicitud de texto a OpenAI a partir de tokens de entrada, tokens de salida y sus tarifas por millón." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/openai_prompt_calculator/" />
+  <meta property="og:title" content="OpenAI-Prompt-Kosten berechnen" />
+  <meta property="og:description" content="Berechne, was ein wiederkehrender Prompt samt Antwort über eine ganze Serie von OpenAI-Anfragen kostet." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/openai_prompt_calculator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Calculadora de prompts de OpenAI | toolbox" />
-  <meta name="twitter:description" content="Calcula el coste estimado de una solicitud de texto a OpenAI a partir de tokens de entrada, tokens de salida y sus tarifas por millón." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "IA, datos y tecnología", "item": "https://www.toolboxapp.cc/es/calculator/categories/ai-data-technology/" },
-          { "@type": "ListItem", "position": 3, "name": "Calculadora de prompts de OpenAI", "item": "https://www.toolboxapp.cc/es/calculator/openai_prompt_calculator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Calculadora de prompts de OpenAI",
-        "url": "https://www.toolboxapp.cc/es/calculator/openai_prompt_calculator/",
-        "description": "Calcula el coste estimado de una solicitud de texto a OpenAI a partir de tokens de entrada, tokens de salida y sus tarifas por millón.",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Debo usar el máximo de tokens de salida?", "acceptedAnswer": {"@type": "Answer", "text": "Para presupuestar el peor caso, sí. Para una previsión mensual más realista, suele ser mejor usar la media observada en producción."}}, {"@type": "Question", "name": "¿El historial de conversación cuenta como entrada?", "acceptedAnswer": {"@type": "Answer", "text": "Si se vuelve a enviar como contexto al modelo, forma parte de la entrada facturable según la mecánica y tarifa aplicables a tu solicitud."}}, {"@type": "Question", "name": "¿Puedo calcular una tarifa con entrada en caché?", "acceptedAnswer": {"@type": "Answer", "text": "Puedes usar esta página introduciendo en la tarifa de entrada el precio que corresponda a la parte que estás modelando. Si mezclas entrada normal y almacenada en caché, conviene calcularlas por separado."}}, {"@type": "Question", "name": "¿Incluye llamadas a herramientas?", "acceptedAnswer": {"@type": "Answer", "text": "No automáticamente. Si una herramienta genera más tokens o tiene un cargo propio, añade ese impacto en el volumen o utiliza una calculadora específica."}}, {"@type": "Question", "name": "¿Por qué separar entrada y salida?", "acceptedAnswer": {"@type": "Answer", "text": "Los precios suelen ser distintos y la salida puede dominar el coste incluso con menos tokens. Separarlas muestra dónde se concentra el gasto."}}]}</script>
-
+  <meta name="twitter:title" content="OpenAI-Prompt-Kosten berechnen" />
+  <meta name="twitter:description" content="Berechne, was ein wiederkehrender Prompt samt Antwort über eine ganze Serie von OpenAI-Anfragen kostet." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"KI, Daten & Technologie","item":"https://www.toolboxapp.cc/de/calculator/categories/ai-data-technology/"},{"@type":"ListItem","position":3,"name":"OpenAI-Prompt-Kosten berechnen","item":"https://www.toolboxapp.cc/de/calculator/openai_prompt_calculator/"}]},{"@type":"WebApplication","name":"OpenAI-Prompt-Kosten berechnen","description":"Berechne, was ein wiederkehrender Prompt samt Antwort über eine ganze Serie von OpenAI-Anfragen kostet.","url":"https://www.toolboxapp.cc/de/calculator/openai_prompt_calculator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Wie finde ich den größeren Kostenanteil?","acceptedAnswer":{"@type":"Answer","text":"Vergleiche die beiden Teilbeträge. Auch eine kürzere Antwort kann bei höherem Ausgabetarif mehr kosten als der Prompt."}},{"@type":"Question","name":"Soll ich die maximale Antwortlänge verwenden?","acceptedAnswer":{"@type":"Answer","text":"Für eine Obergrenze ja, für typische Kosten eignet sich der Mittelwert."}},{"@type":"Question","name":"Zählt der Chatverlauf mit?","acceptedAnswer":{"@type":"Answer","text":"Ja, soweit er erneut als Eingabe abgerechnet wird."}},{"@type":"Question","name":"Wie plane ich Cache-Preise ein?","acceptedAnswer":{"@type":"Answer","text":"Berechne die vergünstigte Menge separat."}},{"@type":"Question","name":"Was ist mit Werkzeugen?","acceptedAnswer":{"@type":"Answer","text":"Zusätzliche Gebühren je Werkzeugaufruf sind separat anzusetzen."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -747,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -771,163 +754,123 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> / <a href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a> / Calculadora de prompts de OpenAI
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Calculadora de prompts de OpenAI</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Calculadora de prompts de OpenAI a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Calcula el coste estimado de una solicitud de texto a OpenAI a partir de tokens de entrada, tokens de salida y sus tarifas por millón.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Calculadora de prompts de OpenAI">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a> / OpenAI-Prompt-Kosten berechnen</div>
+    <div class="title-row"><h1 class="page-title">OpenAI-Prompt-Kosten berechnen</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="OpenAI-Prompt-Kosten berechnen zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Berechne, was ein wiederkehrender Prompt samt Antwort über eine ganze Serie von OpenAI-Anfragen kostet.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="OpenAI-Prompt-Kosten berechnen">
       <div class="panel input-panel">
-        <h2 class="panel-title">Datos de cálculo</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="inputTokens">Tokens de entrada</label><div class="input-wrap"><input class="input-control" id="inputTokens" type="number" value="1200" min="0" max="1000000000" step="1" /><span class="suffix">tokens</span></div></div><div class="field"><label for="outputTokens">Tokens de salida</label><div class="input-wrap"><input class="input-control" id="outputTokens" type="number" value="500" min="0" max="1000000000" step="1" /><span class="suffix">tokens</span></div></div><div class="field"><label for="inputRate">Tarifa de entrada por 1 M tokens</label><div class="input-wrap"><input class="input-control" id="inputRate" type="number" value="2" min="0" max="100000" step="0.0001" /><span class="suffix">USD</span></div></div><div class="field"><label for="outputRate">Tarifa de salida por 1 M tokens</label><div class="input-wrap"><input class="input-control" id="outputRate" type="number" value="12" min="0" max="100000" step="0.0001" /><span class="suffix">USD</span></div></div><div class="field"><label for="requests">Número de solicitudes</label><div class="input-wrap"><input class="input-control" id="requests" type="number" value="1000" min="1" max="1000000000" step="1" /><span class="suffix">solicitudes</span></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="inputTokens">Eingabetokens je Anfrage</label><div class="input-wrap"><input class="input-control" id="inputTokens" type="number" value="1200" min="0" max="1000000000" step="1" /><span class="suffix">Tokens</span></div></div><div class="field"><label for="outputTokens">Antworttokens je Anfrage</label><div class="input-wrap"><input class="input-control" id="outputTokens" type="number" value="500" min="0" max="1000000000" step="1" /><span class="suffix">Tokens</span></div></div><div class="field"><label for="inputRate">Eingabepreis je Mio. Tokens</label><div class="input-wrap"><input class="input-control" id="inputRate" type="number" value="2" min="0" max="100000" step="0.0001" /><span class="suffix">USD</span></div></div><div class="field"><label for="outputRate">Ausgabepreis je Mio. Tokens</label><div class="input-wrap"><input class="input-control" id="outputRate" type="number" value="12" min="0" max="100000" step="0.0001" /><span class="suffix">USD</span></div></div><div class="field"><label for="requests">Anfragen</label><div class="input-wrap"><input class="input-control" id="requests" type="number" value="1000" min="1" max="1000000000" step="1" /></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
-        <div class="ad-slot"><!-- Espacio reservado para publicidad --></div>
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
+        <div class="ad-slot"></div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Resultado estimado</div>
-            
+          <div class="result-label" id="resultLabel">Gesamtkosten</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Coste de entrada</span><strong id="inputCost">—</strong></div><div class="result-row"><span>Coste de salida</span><strong id="outputCost">—</strong></div><div class="result-row"><span>Coste por solicitud</span><strong id="costPerRequest">—</strong></div><div class="result-row"><span>Tokens totales</span><strong id="totalTokens">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Eingabekosten</span><strong id="inputCost">—</strong></div><div class="result-row"><span>Ausgabekosten</span><strong id="outputCost">—</strong></div><div class="result-row"><span>Kosten je Anfrage</span><strong id="costPerRequest">—</strong></div><div class="result-row"><span>Tokens insgesamt</span><strong id="totalTokens">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
-        <div class="ad-slot"><!-- Espacio reservado para publicidad --></div>
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
+        <div class="ad-slot"></div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>1. Introduce los tokens de entrada</strong><br>Incluye el prompt, instrucciones, historial y cualquier contexto que se envíe al modelo por solicitud.</p><p><strong>2. Añade la salida prevista</strong><br>Usa una media realista de tokens generados, no necesariamente el máximo configurado.</p><p><strong>3. Escribe las tarifas vigentes</strong><br>Introduce por separado el precio por millón de tokens de entrada y salida del modelo o modalidad elegidos.</p><p><strong>4. Define el volumen</strong><br>Indica cuántas solicitudes quieres presupuestar para convertir el coste unitario en coste total.</p><p><strong>5. Compara el desglose</strong><br>Observa cuánto procede de la entrada y cuánto de la salida antes de optimizar el prompt o la longitud de respuesta.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Trage den vollständigen Promptumfang und die übliche Antwortlänge in Tokens ein. Ergänze die Preise und die Anzahl der Aufrufe. Die voreingestellten Preise sind Beispielwerte. Prüfe die Abrechnungseinheit und verwende den für dich geltenden Tarif.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><span class="formula">coste total = (tokens entrada ÷ 1.000.000 × tarifa entrada + tokens salida ÷ 1.000.000 × tarifa salida) × solicitudes</span></p><p>Las tarifas se introducen manualmente para que el cálculo siga siendo válido aunque OpenAI cambie precios o existan modalidades diferentes.</p>
-            <h3>Qué significa el resultado</h3>
-            <p>La cifra principal representa el gasto estimado para el volumen de solicitudes indicado, suponiendo el mismo uso medio de tokens en cada una.</p>
-            <p>No incluye cargos adicionales de herramientas, almacenamiento, audio, imágenes, vídeo u otros servicios que puedan intervenir en una solicitud real.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">Kosten = Anfragen × (Eingabetokens × Eingabepreis + Antworttokens × Ausgabepreis) ÷ 10⁶</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> 1.200 tokens de entrada, 500 de salida, 2 USD/M de entrada, 12 USD/M de salida y 1.000 solicitudes.</p><p><strong>Cálculo:</strong> entrada = 1.200/1.000.000×2×1.000 = 2,40 USD. Salida = 500/1.000.000×12×1.000 = 6,00 USD. Total = 8,40 USD.</p><p><strong>Resultado:</strong> 8,40 USD, equivalentes a 0,0084 USD por solicitud.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Eingabetokens je Anfrage <strong>1.200 Tokens</strong></li><li>Antworttokens je Anfrage <strong>500 Tokens</strong></li><li>Eingabepreis je Mio. Tokens <strong>2 USD</strong></li><li>Ausgabepreis je Mio. Tokens <strong>12 USD</strong></li><li>Anfragen <strong>1.000</strong></li></ul><p>Gesamtkosten <strong>8,40 $</strong></p><ul><li>Eingabekosten <strong>2,40 $</strong></li><li>Ausgabekosten <strong>6,00 $</strong></li><li>Kosten je Anfrage <strong>0,0084 $</strong></li><li>Tokens insgesamt <strong>1.700.000</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿Debo usar el máximo de tokens de salida?</h3><p>Para presupuestar el peor caso, sí. Para una previsión mensual más realista, suele ser mejor usar la media observada en producción.</p></div><div class="faq-item"><h3 class="faq-question">¿El historial de conversación cuenta como entrada?</h3><p>Si se vuelve a enviar como contexto al modelo, forma parte de la entrada facturable según la mecánica y tarifa aplicables a tu solicitud.</p></div><div class="faq-item"><h3 class="faq-question">¿Puedo calcular una tarifa con entrada en caché?</h3><p>Puedes usar esta página introduciendo en la tarifa de entrada el precio que corresponda a la parte que estás modelando. Si mezclas entrada normal y almacenada en caché, conviene calcularlas por separado.</p></div><div class="faq-item"><h3 class="faq-question">¿Incluye llamadas a herramientas?</h3><p>No automáticamente. Si una herramienta genera más tokens o tiene un cargo propio, añade ese impacto en el volumen o utiliza una calculadora específica.</p></div><div class="faq-item"><h3 class="faq-question">¿Por qué separar entrada y salida?</h3><p>Los precios suelen ser distintos y la salida puede dominar el coste incluso con menos tokens. Separarlas muestra dónde se concentra el gasto.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Wie finde ich den größeren Kostenanteil?</h3><p>Vergleiche die beiden Teilbeträge. Auch eine kürzere Antwort kann bei höherem Ausgabetarif mehr kosten als der Prompt.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Soll ich die maximale Antwortlänge verwenden?</h3><p>Für eine Obergrenze ja, für typische Kosten eignet sich der Mittelwert.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Zählt der Chatverlauf mit?</h3><p>Ja, soweit er erneut als Eingabe abgerechnet wird.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie plane ich Cache-Preise ein?</h3><p>Berechne die vergünstigte Menge separat.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Was ist mit Werkzeugen?</h3><p>Zusätzliche Gebühren je Werkzeugaufruf sind separat anzusetzen.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/openai_token_calculator/"><span>OpenAI Token Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/prompt_length_calculator/"><span>Prompt Length Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/openai_context_calculator/"><span>OpenAI Context Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/openai_model_calculator/"><span>OpenAI Model Calculator</span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/openai_token_calculator/"><span>OpenAI-Tokens für einen Text schätzen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/prompt_length_calculator/"><span>Prompt-Länge in Tokens schätzen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/openai_context_calculator/"><span>OpenAI-Kontextfenster prüfen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/openai_model_calculator/"><span>OpenAI-Modellkosten vergleichen</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Los resultados son estimaciones orientativas. Comprueba las tarifas, límites y condiciones vigentes del servicio antes de tomar decisiones de presupuesto o arquitectura.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Calculadora de prompts de OpenAI",
+      name: "OpenAI-Prompt-Kosten berechnen",
       url: window.location.pathname
     };
 
@@ -945,7 +888,7 @@
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Calculadora de prompts de OpenAI ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -970,16 +913,16 @@
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    
-function calculate(){clearError(); const it=Number(byId("inputTokens").value),ot=Number(byId("outputTokens").value),ir=Number(byId("inputRate").value),or=Number(byId("outputRate").value),r=Number(byId("requests").value); if([it,ot,ir,or,r].some(v=>!Number.isFinite(v)||v<0)||r<1)return showError("Introduce valores válidos y al menos una solicitud."); const ic=it/1e6*ir*r, oc=ot/1e6*or*r, total=ic+oc; setText("mainResult",formatMoney(total,"USD",4)); setText("resultLabel",`coste para ${formatNumber(r,0)} solicitudes`); setText("inputCost",formatMoney(ic,"USD",4));setText("outputCost",formatMoney(oc,"USD",4));setText("costPerRequest",formatMoney(total/r,"USD",6));setText("totalTokens",formatNumber((it+ot)*r,0));}
+
+function calculate(){clearError(); const it=Number(byId("inputTokens").value),ot=Number(byId("outputTokens").value),ir=Number(byId("inputRate").value),or=Number(byId("outputRate").value),r=Number(byId("requests").value); if([it,ot,ir,or,r].some(v=>!Number.isFinite(v)||v<0)||r<1)return showError("Prüfe die Angaben und gib mindestens eine Anfrage ein."); const ic=it/1e6*ir*r, oc=ot/1e6*or*r, total=ic+oc; setText("mainResult",formatMoney(total,"USD",4)); setText("resultLabel",`Kosten für ${formatNumber(r,0)} Anfragen`); setText("inputCost",formatMoney(ic,"USD",4));setText("outputCost",formatMoney(oc,"USD",4));setText("costPerRequest",formatMoney(total/r,"USD",6));setText("totalTokens",formatNumber((it+ot)*r,0));}
 
 
     resetButton.addEventListener("click", () => {

@@ -1,95 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Calcula los suscriptores finales, el crecimiento neto y la tasa de crecimiento de un canal de YouTube a partir de altas y bajas." />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/youtube_follower_calculator/" />
+  <meta name="description" content="Ermittle den neuen Abonnentenstand deines YouTube-Kanals aus den Zu- und Abgängen eines Zeitraums." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/youtube_follower_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/youtube_follower_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/youtube_follower_calculator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/youtube_follower_calculator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/youtube_follower_calculator/" />
-  <title>Calculadora de seguidores de YouTube | toolbox</title>
+  <title>YouTube-Abonnenten berechnen | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Calculadora de seguidores de YouTube | toolbox" />
-  <meta property="og:description" content="Calcula los suscriptores finales, el crecimiento neto y la tasa de crecimiento de un canal de YouTube a partir de altas y bajas." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/youtube_follower_calculator/" />
+  <meta property="og:title" content="YouTube-Abonnenten berechnen" />
+  <meta property="og:description" content="Ermittle den neuen Abonnentenstand deines YouTube-Kanals aus den Zu- und Abgängen eines Zeitraums." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/youtube_follower_calculator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Calculadora de seguidores de YouTube | toolbox" />
-  <meta name="twitter:description" content="Calcula los suscriptores finales, el crecimiento neto y la tasa de crecimiento de un canal de YouTube a partir de altas y bajas." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "Ventas, marketing y audiencia", "item": "https://www.toolboxapp.cc/es/calculator/categories/sales-marketing-audience/" },
-          { "@type": "ListItem", "position": 3, "name": "Calculadora de seguidores de YouTube", "item": "https://www.toolboxapp.cc/es/calculator/youtube_follower_calculator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Calculadora de seguidores de YouTube",
-        "url": "https://www.toolboxapp.cc/es/calculator/youtube_follower_calculator/",
-        "description": "Calcula los suscriptores finales, el crecimiento neto y la tasa de crecimiento de un canal de YouTube a partir de altas y bajas.",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "¿Por qué separar altas y bajas?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Porque las altas muestran adquisición bruta, mientras que el saldo neto refleja cuánto creció realmente la audiencia después de descontar las bajas."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Puedo usar datos diarios o mensuales?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí. Lo importante es que suscriptores nuevos y bajas cubran exactamente el mismo intervalo."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Qué ocurre si el canal empieza con cero suscriptores?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Se puede calcular la audiencia final y el crecimiento absoluto, pero no una tasa porcentual respecto a una base inicial de cero."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Una tasa alta significa que el contenido funciona mejor?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No necesariamente. El crecimiento puede depender de campañas, colaboraciones, estacionalidad o vídeos virales, por lo que conviene interpretarlo junto con alcance y engagement."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿En qué se diferencia de la calculadora de crecimiento de YouTube?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Esta herramienta descompone altas y bajas. La calculadora de crecimiento compara directamente una audiencia inicial y una final para medir la variación total."
-      }
-    }
-  ]
-}
-</script>
-
+  <meta name="twitter:title" content="YouTube-Abonnenten berechnen" />
+  <meta name="twitter:description" content="Ermittle den neuen Abonnentenstand deines YouTube-Kanals aus den Zu- und Abgängen eines Zeitraums." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Vertrieb, Marketing & Zielgruppen","item":"https://www.toolboxapp.cc/de/calculator/categories/sales-marketing-audience/"},{"@type":"ListItem","position":3,"name":"YouTube-Abonnenten berechnen","item":"https://www.toolboxapp.cc/de/calculator/youtube_follower_calculator/"}]},{"@type":"WebApplication","name":"YouTube-Abonnenten berechnen","description":"Ermittle den neuen Abonnentenstand deines YouTube-Kanals aus den Zu- und Abgängen eines Zeitraums.","url":"https://www.toolboxapp.cc/de/calculator/youtube_follower_calculator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Was besagt der verbleibende Anteil?","acceptedAnswer":{"@type":"Answer","text":"Er vergleicht den Endbestand mit der Summe aus Anfangsbestand und neuen Abos. Er verfolgt keine einzelne Abonnentengruppe."}},{"@type":"Question","name":"Warum Zu- und Abgänge trennen?","acceptedAnswer":{"@type":"Answer","text":"Gleiches Nettowachstum kann bei sehr unterschiedlichen Verlusten entstehen."}},{"@type":"Question","name":"Welche Zeiträume sind möglich?","acceptedAnswer":{"@type":"Answer","text":"Du kannst einen Tag oder einen ganzen Monat betrachten."}},{"@type":"Question","name":"Was passiert bei null Abos zu Beginn?","acceptedAnswer":{"@type":"Answer","text":"Der Endbestand ist berechenbar, die prozentuale Veränderung bleibt undefiniert."}},{"@type":"Question","name":"Wann nutze ich den Wachstumsrechner?","acceptedAnswer":{"@type":"Answer","text":"Wenn du nur Anfangs- und Endstand kennst."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -794,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -818,163 +754,123 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/es/">Inicio</a> / <a href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a> / Calculadora de seguidores de YouTube
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Calculadora de seguidores de YouTube</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Calculadora de seguidores de YouTube a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Esta calculadora estima cómo cambia la base de suscriptores de un canal de YouTube durante un periodo concreto. Parte del número inicial de seguidores y separa las nuevas suscripciones de las bajas para mostrar el saldo neto, la audiencia final y el porcentaje de crecimiento.<br><br>Resulta útil para equipos de contenido, creadores y responsables de marketing que quieren distinguir entre adquisición bruta y crecimiento real. Un canal puede sumar muchos suscriptores y, al mismo tiempo, perder una parte relevante de la audiencia; por eso el saldo neto ofrece una lectura más útil que mirar solo las altas. La tasa porcentual facilita además comparar periodos o canales de tamaños distintos.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Calculadora de seguidores de YouTube">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a> / YouTube-Abonnenten berechnen</div>
+    <div class="title-row"><h1 class="page-title">YouTube-Abonnenten berechnen</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="YouTube-Abonnenten berechnen zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Ermittle den neuen Abonnentenstand deines YouTube-Kanals aus den Zu- und Abgängen eines Zeitraums.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="YouTube-Abonnenten berechnen">
       <div class="panel input-panel">
-        <h2 class="panel-title">Datos de suscriptores</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="startFollowers">Suscriptores al inicio</label><div class="input-wrap"><input class="input-control" id="startFollowers" type="number" value="10000" min="0" max="1000000000" step="1" inputmode="decimal" /></div></div><div class="field"><label for="newFollowers">Nuevos suscriptores</label><div class="input-wrap"><input class="input-control" id="newFollowers" type="number" value="1200" min="0" max="1000000000" step="1" inputmode="decimal" /></div></div><div class="field"><label for="lostFollowers">Bajas de suscriptores</label><div class="input-wrap"><input class="input-control" id="lostFollowers" type="number" value="250" min="0" max="1000000000" step="1" inputmode="decimal" /></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="startFollowers">Abonnenten zu Beginn</label><div class="input-wrap"><input class="input-control" id="startFollowers" type="number" value="10000" min="0" max="1000000000" step="1" inputmode="decimal" /></div></div><div class="field"><label for="newFollowers">Neue Abos</label><div class="input-wrap"><input class="input-control" id="newFollowers" type="number" value="1200" min="0" max="1000000000" step="1" inputmode="decimal" /></div></div><div class="field"><label for="lostFollowers">Verlorene Abos</label><div class="input-wrap"><input class="input-control" id="lostFollowers" type="number" value="250" min="0" max="1000000000" step="1" inputmode="decimal" /></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Suscriptores estimados al final</div>
-            
+          <div class="result-label" id="resultLabel">Abonnenten am Ende</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Crecimiento neto</span><strong id="netGrowth">—</strong></div><div class="result-row"><span>Tasa de crecimiento</span><strong id="growthRate">—</strong></div><div class="result-row"><span>Tasa de retención neta</span><strong id="retentionRate">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Nettoveränderung</span><strong id="netGrowth">—</strong></div><div class="result-row"><span>Wachstumsrate</span><strong id="growthRate">—</strong></div><div class="result-row"><span>Verbleibender Anteil</span><strong id="retentionRate">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>1. Introduce la base inicial</strong><br>Indica cuántos suscriptores tenía el canal al comenzar el periodo que quieres analizar.</p><p><strong>2. Añade las nuevas suscripciones</strong><br>Usa las altas registradas durante exactamente el mismo periodo.</p><p><strong>3. Incluye las bajas</strong><br>Escribe los usuarios que dejaron de estar suscritos en ese intervalo.</p><p><strong>4. Revisa el saldo neto</strong><br>La calculadora resta las bajas a las altas y suma el resultado a la base inicial.</p><p><strong>5. Compara el porcentaje</strong><br>Utiliza la tasa de crecimiento para comparar periodos con bases de audiencia diferentes.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Gib den Anfangsbestand und die Zahl der gewonnenen und verlorenen Abos als positive Beträge oder null ein.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <span class="formula">Crecimiento neto = Nuevos suscriptores − Bajas<br>Suscriptores finales = Suscriptores iniciales + Crecimiento neto<br>Tasa de crecimiento (%) = Crecimiento neto ÷ Suscriptores iniciales × 100</span><p>La base inicial debe corresponder al mismo punto de corte que el resto de datos. Si el canal parte de cero suscriptores, la tasa porcentual no es definible y se muestra solo el crecimiento absoluto.</p>
-            <h3>Qué significa el resultado</h3>
-            <p>Un valor positivo indica que las altas superan a las bajas; uno negativo señala contracción neta de la audiencia.</p>
-            <p>La herramienta no atribuye el crecimiento a campañas, vídeos concretos ni fuentes de tráfico: solo resume la variación de suscriptores introducida.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">Endbestand = Anfangsbestand + neue Abos − verlorene Abos</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> 18.000 suscriptores al inicio, 2.450 nuevas suscripciones y 610 bajas.</p><p><strong>Cálculo:</strong> crecimiento neto = 2.450 − 610 = 1.840. Suscriptores finales = 18.000 + 1.840 = 19.840. Tasa = 1.840 ÷ 18.000 × 100 = 10,22 %.</p><p><strong>Resultado:</strong> el canal termina con 19.840 suscriptores y crece un 10,22 % en el periodo analizado.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Abonnenten zu Beginn <strong>10.000</strong></li><li>Neue Abos <strong>1.200</strong></li><li>Verlorene Abos <strong>250</strong></li></ul><p>Abonnenten am Ende <strong>10.950</strong></p><ul><li>Nettoveränderung <strong>+950</strong></li><li>Wachstumsrate <strong>9,50 %</strong></li><li>Verbleibender Anteil <strong>97,77 %</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿Por qué separar altas y bajas?</h3><p>Porque las altas muestran adquisición bruta, mientras que el saldo neto refleja cuánto creció realmente la audiencia después de descontar las bajas.</p></div><div class="faq-item"><h3 class="faq-question">¿Puedo usar datos diarios o mensuales?</h3><p>Sí. Lo importante es que suscriptores nuevos y bajas cubran exactamente el mismo intervalo.</p></div><div class="faq-item"><h3 class="faq-question">¿Qué ocurre si el canal empieza con cero suscriptores?</h3><p>Se puede calcular la audiencia final y el crecimiento absoluto, pero no una tasa porcentual respecto a una base inicial de cero.</p></div><div class="faq-item"><h3 class="faq-question">¿Una tasa alta significa que el contenido funciona mejor?</h3><p>No necesariamente. El crecimiento puede depender de campañas, colaboraciones, estacionalidad o vídeos virales, por lo que conviene interpretarlo junto con alcance y engagement.</p></div><div class="faq-item"><h3 class="faq-question">¿En qué se diferencia de la calculadora de crecimiento de YouTube?</h3><p>Esta herramienta descompone altas y bajas. La calculadora de crecimiento compara directamente una audiencia inicial y una final para medir la variación total.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Was besagt der verbleibende Anteil?</h3><p>Er vergleicht den Endbestand mit der Summe aus Anfangsbestand und neuen Abos. Er verfolgt keine einzelne Abonnentengruppe.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Warum Zu- und Abgänge trennen?</h3><p>Gleiches Nettowachstum kann bei sehr unterschiedlichen Verlusten entstehen.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Welche Zeiträume sind möglich?</h3><p>Du kannst einen Tag oder einen ganzen Monat betrachten.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Was passiert bei null Abos zu Beginn?</h3><p>Der Endbestand ist berechenbar, die prozentuale Veränderung bleibt undefiniert.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wann nutze ich den Wachstumsrechner?</h3><p>Wenn du nur Anfangs- und Endstand kennst.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/youtube_growth_calculator/"><span><strong>YouTube Growth Calculator</strong><br><small style="color:#888">Compara el aumento porcentual de la audiencia entre dos fechas.</small></span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/youtube_engagement_calculator/"><span><strong>YouTube Engagement Calculator</strong><br><small style="color:#888">Relaciona la interacción con el tamaño o alcance de la audiencia.</small></span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/youtube_reach_calculator/"><span><strong>YouTube Reach Calculator</strong><br><small style="color:#888">Estima cuántas personas únicas puede alcanzar una campaña.</small></span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/youtube_conversion_calculator/"><span><strong>YouTube Conversion Calculator</strong><br><small style="color:#888">Mide cuántas acciones se generan a partir del tráfico de YouTube.</small></span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/youtube_growth_calculator/"><span>YouTube-Kanalwachstum berechnen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/youtube_engagement_calculator/"><span>YouTube-Interaktionsrate berechnen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/youtube_reach_calculator/"><span>YouTube-Reichweite schätzen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/youtube_conversion_calculator/"><span>YouTube-Conversion-Rate berechnen</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Los resultados son estimaciones basadas en los datos introducidos y no constituyen una garantía de rendimiento.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Calculadora de seguidores de YouTube",
+      name: "YouTube-Abonnenten berechnen",
       url: window.location.pathname
     };
 
@@ -992,7 +888,7 @@
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Calculadora de seguidores de YouTube ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -1017,15 +913,15 @@
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError();const s=optionalNumber("startFollowers"),n=optionalNumber("newFollowers"),l=optionalNumber("lostFollowers");if(!finite(s)||s<0)return invalidate("startFollowers","Introduce un número inicial válido.");if(!finite(n)||n<0)return invalidate("newFollowers","Introduce nuevas suscripciones válidas.");if(!finite(l)||l<0)return invalidate("lostFollowers","Introduce bajas válidas.");const net=n-l,end=s+net;if(end<0)return invalidate("lostFollowers","Las bajas no pueden dejar una audiencia final negativa.");setText("mainResult",formatNumber(end,0));setText("netGrowth",`${net>=0?"+":""}${formatNumber(net,0)}`);setText("growthRate",s>0?formatPercent(net/s*100,2):"No definida");setText("retentionRate",s+n>0?formatPercent(end/(s+n)*100,2):"—");}
+    function calculate(){clearError();const s=optionalNumber("startFollowers"),n=optionalNumber("newFollowers"),l=optionalNumber("lostFollowers");if(!finite(s)||s<0)return invalidate("startFollowers","Gib einen gültigen Anfangsbestand ein.");if(!finite(n)||n<0)return invalidate("newFollowers","Prüfe die Anzahl der neuen Abos.");if(!finite(l)||l<0)return invalidate("lostFollowers","Prüfe die Anzahl der verlorenen Abos.");const net=n-l,end=s+net;if(end<0)return invalidate("lostFollowers","Der Endbestand darf durch die Abgänge nicht negativ werden.");setText("mainResult",formatNumber(end,0));setText("netGrowth",`${net>=0?"+":""}${formatNumber(net,0)}`);setText("growthRate",s>0?formatPercent(net/s*100,2):"Nicht definiert");setText("retentionRate",s+n>0?formatPercent(end/(s+n)*100,2):"—");}
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

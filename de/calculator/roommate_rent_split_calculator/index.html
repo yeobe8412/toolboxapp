@@ -1,95 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Reparte el alquiler entre compañeros según un peso por habitación o persona y compara la cuota con un reparto igual." />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/roommate_rent_split_calculator/" />
+  <meta name="description" content="Vergleiche eine WG-Miete nach Köpfen mit einer Aufteilung nach Zimmergröße oder vereinbarten Gewichten." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/roommate_rent_split_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/roommate_rent_split_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/roommate_rent_split_calculator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/roommate_rent_split_calculator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/roommate_rent_split_calculator/" />
-  <title>Calculadora para repartir el alquiler entre compañeros | toolbox</title>
+  <title>WG-Miete aufteilen | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Calculadora para repartir el alquiler entre compañeros | toolbox" />
-  <meta property="og:description" content="Reparte el alquiler entre compañeros según un peso por habitación o persona y compara la cuota con un reparto igual." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/roommate_rent_split_calculator/" />
+  <meta property="og:title" content="WG-Miete aufteilen" />
+  <meta property="og:description" content="Vergleiche eine WG-Miete nach Köpfen mit einer Aufteilung nach Zimmergröße oder vereinbarten Gewichten." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/roommate_rent_split_calculator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Calculadora para repartir el alquiler entre compañeros | toolbox" />
-  <meta name="twitter:description" content="Reparte el alquiler entre compañeros según un peso por habitación o persona y compara la cuota con un reparto igual." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "Hogar y vida cotidiana", "item": "https://www.toolboxapp.cc/es/calculator/categories/home-everyday-life/" },
-          { "@type": "ListItem", "position": 3, "name": "Calculadora para repartir el alquiler entre compañeros", "item": "https://www.toolboxapp.cc/es/calculator/roommate_rent_split_calculator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Calculadora para repartir el alquiler entre compañeros",
-        "url": "https://www.toolboxapp.cc/es/calculator/roommate_rent_split_calculator/",
-        "description": "Reparte el alquiler entre compañeros según un peso por habitación o persona y compara la cuota con un reparto igual.",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "¿Cómo elijo los pesos de cada habitación?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Usad un criterio acordado, por ejemplo tamaño, baño privado o combinación de características. Lo importante es aplicar el mismo criterio a todas las habitaciones."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Los pesos tienen que sumar 100?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Pueden ser 1, 1,2 y 0,9, por ejemplo; la fórmula los convierte automáticamente en proporciones."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Puedo usarla si una pareja comparte habitación?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí, pero primero debéis decidir si el peso corresponde a la habitación o a cada persona. La calculadora no impone una de esas dos reglas."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Incluye electricidad, agua o internet?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No automáticamente. Es preferible repartir el alquiler aquí y utilizar una calculadora de suministros para los gastos variables."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Qué significa una diferencia negativa frente al reparto igual?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Significa que la cuota ponderada calculada es menor que la cuota que resultaría de dividir el alquiler por igual entre todas las personas."
-      }
-    }
-  ]
-}
-</script>
-
+  <meta name="twitter:title" content="WG-Miete aufteilen" />
+  <meta name="twitter:description" content="Vergleiche eine WG-Miete nach Köpfen mit einer Aufteilung nach Zimmergröße oder vereinbarten Gewichten." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Haushalt & Alltag","item":"https://www.toolboxapp.cc/de/calculator/categories/home-everyday-life/"},{"@type":"ListItem","position":3,"name":"WG-Miete aufteilen","item":"https://www.toolboxapp.cc/de/calculator/roommate_rent_split_calculator/"}]},{"@type":"WebApplication","name":"WG-Miete aufteilen","description":"Vergleiche eine WG-Miete nach Köpfen mit einer Aufteilung nach Zimmergröße oder vereinbarten Gewichten.","url":"https://www.toolboxapp.cc/de/calculator/roommate_rent_split_calculator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Kann ich Quadratmeter als Gewichte verwenden?","acceptedAnswer":{"@type":"Answer","text":"Ja. Gib deine Zimmerfläche und die addierten Flächen der anderen Zimmer in derselben Einheit ein."}},{"@type":"Question","name":"Müssen die Gewichte 100 ergeben?","acceptedAnswer":{"@type":"Answer","text":"Jede positive Gesamtsumme ist möglich."}},{"@type":"Question","name":"Wie erfasse ich ein geteiltes Zimmer?","acceptedAnswer":{"@type":"Answer","text":"Teile sein Gewicht vereinbarungsgemäß auf beide Bewohner auf."}},{"@type":"Question","name":"Sind Nebenkosten enthalten?","acceptedAnswer":{"@type":"Answer","text":"Nur wenn du sie zur Gesamtmiete addierst."}},{"@type":"Question","name":"Was bedeutet eine negative Differenz?","acceptedAnswer":{"@type":"Answer","text":"Dein gewichteter Anteil liegt unter dem gleichmäßigen Anteil."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -794,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -818,176 +754,128 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> / <a href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a> / Calculadora para repartir el alquiler entre compañeros
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Calculadora para repartir el alquiler entre compañeros</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Calculadora para repartir el alquiler entre compañeros a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Esta calculadora distribuye una renta mensual entre compañeros de piso utilizando pesos relativos. Un peso mayor puede representar una habitación más grande, baño privado u otra ventaja acordada; un peso igual para todos produce un reparto idéntico.</p><p class="intro">La herramienta ayuda a convertir un acuerdo cualitativo en importes concretos y a comprobar cuánto difiere cada cuota del reparto uniforme. No decide cuál es el reparto “justo”: aplica exactamente la ponderación que los residentes hayan acordado.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Calculadora para repartir el alquiler entre compañeros">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a> / WG-Miete aufteilen</div>
+    <div class="title-row"><h1 class="page-title">WG-Miete aufteilen</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="WG-Miete aufteilen zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Vergleiche eine WG-Miete nach Köpfen mit einer Aufteilung nach Zimmergröße oder vereinbarten Gewichten.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="WG-Miete aufteilen">
       <div class="panel input-panel">
-        <h2 class="panel-title">Datos de cálculo</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="rent">Alquiler mensual total</label><div class="input-wrap"><input class="input-control" id="rent" type="number" value="1500" min="0" max="100000" step="0.01" inputmode="decimal" /><span class="suffix">€</span></div></div>
-<div class="field"><label for="people">Número de compañeros</label><div class="input-wrap"><input class="input-control" id="people" type="number" value="3" min="1" max="20" step="1" inputmode="decimal" /></div></div>
-<div class="field"><label for="weight">Peso de tu habitación</label><div class="input-wrap"><input class="input-control" id="weight" type="number" value="1.2" min="0" max="20" step="0.1" inputmode="decimal" /></div></div>
-<div class="field"><label for="others">Peso conjunto de las demás</label><div class="input-wrap"><input class="input-control" id="others" type="number" value="2" min="0" max="100" step="0.1" inputmode="decimal" /></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="rent">Gesamtmiete</label><div class="input-wrap"><input class="input-control" id="rent" type="number" value="1500" min="0" max="100000" step="0.01" inputmode="decimal" /><span class="suffix">€</span></div></div>
+<div class="field"><label for="people">Personen in der WG</label><div class="input-wrap"><input class="input-control" id="people" type="number" value="3" min="1" max="20" step="1" inputmode="decimal" /></div></div>
+<div class="field"><label for="weight">Eigenes Gewicht</label><div class="input-wrap"><input class="input-control" id="weight" type="number" value="1.2" min="0" max="20" step="0.1" inputmode="decimal" /></div></div>
+<div class="field"><label for="others">Gesamtgewicht der anderen</label><div class="input-wrap"><input class="input-control" id="others" type="number" value="2" min="0" max="100" step="0.1" inputmode="decimal" /></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Estimación calculada</div>
-            
+          <div class="result-label" id="resultLabel">Eigener Mietanteil</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Cuota si fuera igual</span><strong id="equal">—</strong></div>
-<div class="result-row"><span>Tu cuota ponderada</span><strong id="weighted">—</strong></div>
-<div class="result-row"><span>Diferencia frente al reparto igual</span><strong id="difference">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Gleicher Anteil pro Person</span><strong id="equal">—</strong></div>
+<div class="result-row"><span>Gewichteter Mietanteil</span><strong id="weighted">—</strong></div>
+<div class="result-row"><span>Differenz zum gleichen Anteil</span><strong id="difference">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
-        <div class="ad-slot">Publicidad</div>
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
+        <div class="ad-slot">Anzeige</div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>1. Introduce la renta total</strong><br>Usa el alquiler mensual que realmente vais a repartir, sin añadir suministros salvo que formen parte del mismo acuerdo.</p><p><strong>2. Indica cuántas personas pagan</strong><br>Esta cifra se usa para calcular la referencia de un reparto igual.</p><p><strong>3. Asigna un peso a tu habitación</strong><br>El peso representa la proporción relativa que quieres aplicar. No necesita ser un porcentaje.</p><p><strong>4. Suma los pesos del resto</strong><br>Introduce el total de pesos de las otras habitaciones o personas.</p><p><strong>5. Compara la diferencia</strong><br>Revisa cuánto pagas por encima o por debajo de una división uniforme antes de cerrar el acuerdo.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Gib die Gesamtmiete und die Zahl aller Bewohner an. Trage dein Gewicht und die Summe der übrigen Gewichte getrennt ein.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <span class="formula">Cuota ponderada = Alquiler × Peso individual ÷ Suma de todos los pesos
-Cuota igual = Alquiler ÷ Número de personas</span><p>Los pesos son relativos: 1,2 frente a 1 significa una participación un 20 % mayor que una parte de peso 1, no necesariamente un 20 % del alquiler.</p>
-            <h3>Qué significa el resultado</h3>
-            <p>La cifra principal es la cuota mensual asignada al peso de la habitación o persona seleccionada.</p>
-            <p>El contrato de alquiler y los acuerdos entre residentes pueden imponer condiciones distintas; la calculadora solo realiza el reparto matemático.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">Mietanteil = Miete × eigenes Gewicht ÷ Gesamtgewicht. Gleicher Anteil = Miete ÷ Personenzahl</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> alquiler de 1.800 €, habitación con peso 1,3 y otras habitaciones con peso conjunto 2,2.</p><p><strong>Cálculo:</strong> 1.800 × 1,3 ÷ 3,5 = 668,57 €.</p><p><strong>Resultado:</strong> la cuota ponderada es 668,57 € al mes.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Gesamtmiete <strong>1.500 €</strong></li><li>Personen in der WG <strong>3</strong></li><li>Eigenes Gewicht <strong>1,2</strong></li><li>Gesamtgewicht der anderen <strong>2</strong></li></ul><p>Eigener Mietanteil <strong>562,50 €</strong></p><ul><li>Gleicher Anteil pro Person <strong>500,00 €</strong></li><li>Differenz zum gleichen Anteil <strong>+62,50 €</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿Cómo elijo los pesos de cada habitación?</h3><p>Usad un criterio acordado, por ejemplo tamaño, baño privado o combinación de características. Lo importante es aplicar el mismo criterio a todas las habitaciones.</p></div>
-<div class="faq-item"><h3 class="faq-question">¿Los pesos tienen que sumar 100?</h3><p>No. Pueden ser 1, 1,2 y 0,9, por ejemplo; la fórmula los convierte automáticamente en proporciones.</p></div>
-<div class="faq-item"><h3 class="faq-question">¿Puedo usarla si una pareja comparte habitación?</h3><p>Sí, pero primero debéis decidir si el peso corresponde a la habitación o a cada persona. La calculadora no impone una de esas dos reglas.</p></div>
-<div class="faq-item"><h3 class="faq-question">¿Incluye electricidad, agua o internet?</h3><p>No automáticamente. Es preferible repartir el alquiler aquí y utilizar una calculadora de suministros para los gastos variables.</p></div>
-<div class="faq-item"><h3 class="faq-question">¿Qué significa una diferencia negativa frente al reparto igual?</h3><p>Significa que la cuota ponderada calculada es menor que la cuota que resultaría de dividir el alquiler por igual entre todas las personas.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Kann ich Quadratmeter als Gewichte verwenden?</h3><p>Ja. Gib deine Zimmerfläche und die addierten Flächen der anderen Zimmer in derselben Einheit ein.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Müssen die Gewichte 100 ergeben?</h3><p>Jede positive Gesamtsumme ist möglich.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie erfasse ich ein geteiltes Zimmer?</h3><p>Teile sein Gewicht vereinbarungsgemäß auf beide Bewohner auf.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Sind Nebenkosten enthalten?</h3><p>Nur wenn du sie zur Gesamtmiete addierst.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Was bedeutet eine negative Differenz?</h3><p>Dein gewichteter Anteil liegt unter dem gleichmäßigen Anteil.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/utility_bill_split_calculator/"><span>Utility Bill Split Calculator</span><span aria-hidden="true">→</span></a>
-<a class="related-link" href="/es/calculator/internet_bill_split_calculator/"><span>Internet Bill Split Calculator</span><span aria-hidden="true">→</span></a>
-<a class="related-link" href="/es/calculator/home_rent_calculator/"><span>Home Rent Calculator</span><span aria-hidden="true">→</span></a>
-<a class="related-link" href="/es/calculator/home_split_calculator/"><span>Home Split Calculator</span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/utility_bill_split_calculator/"><span>Nebenkosten aufteilen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/internet_bill_split_calculator/"><span>Internetrechnung anteilig aufteilen</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/home_rent_calculator/"><span>Mietkosten</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/home_split_calculator/"><span>Haushaltskosten aufteilen</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Los resultados son estimaciones orientativas basadas en los datos introducidos.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Calculadora para repartir el alquiler entre compañeros",
+      name: "WG-Miete aufteilen",
       url: window.location.pathname
     };
 
@@ -1005,7 +893,7 @@ Cuota igual = Alquiler ÷ Número de personas</span><p>Los pesos son relativos: 
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Calculadora para repartir el alquiler entre compañeros ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -1030,15 +918,15 @@ Cuota igual = Alquiler ÷ Número de personas</span><p>Los pesos son relativos: 
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError();const r=Number(byId("rent").value),p=Number(byId("people").value),w=Number(byId("weight").value),o=Number(byId("others").value);if(!finite(r)||r<0)return invalidate("rent","Introduce un alquiler válido.");if(!Number.isInteger(p)||p<1)return invalidate("people","Introduce un número válido de compañeros.");if(!finite(w)||!finite(o)||w<0||o<0||w+o<=0)return invalidate("weight","Los pesos deben sumar más de cero.");const eq=r/p,share=r*w/(w+o),diff=share-eq;setText("mainResult",formatMoney(share,"EUR"));setText("equal",formatMoney(eq,"EUR"));setText("weighted",formatMoney(share,"EUR"));setText("difference",(diff>=0?"+":"")+formatMoney(diff,"EUR"));}
+    function calculate(){clearError();const r=Number(byId("rent").value),p=Number(byId("people").value),w=Number(byId("weight").value),o=Number(byId("others").value);if(!finite(r)||r<0)return invalidate("rent","Gib eine gültige Miete ein.");if(!Number.isInteger(p)||p<1)return invalidate("people","Gib eine gültige Anzahl von Bewohnern ein.");if(!finite(w)||!finite(o)||w<0||o<0||w+o<=0)return invalidate("weight","Die Gewichte dürfen nicht negativ sein und müssen zusammen mehr als null ergeben.");const eq=r/p,share=r*w/(w+o),diff=share-eq;setText("mainResult",formatMoney(share,"EUR"));setText("equal",formatMoney(eq,"EUR"));setText("weighted",formatMoney(share,"EUR"));setText("difference",(diff>=0?"+":"")+formatMoney(diff,"EUR"));}
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

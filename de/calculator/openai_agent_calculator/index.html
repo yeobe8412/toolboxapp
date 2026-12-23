@@ -1,48 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Estima el coste de un agente de OpenAI que ejecuta varias iteraciones por tarea, combinando consumo de tokens y un coste adicional configurable por herrami" />
-  <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/openai_agent_calculator/" />
+  <meta name="description" content="Schätze das Monatsbudget eines Agenten, der für eine Aufgabe mehrere Modellaufrufe und externe Werkzeuge nutzt." />
+  <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/openai_agent_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/openai_agent_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/openai_agent_calculator/" />
+  <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/openai_agent_calculator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/openai_agent_calculator/" />
-  <title>Calculadora de agentes con OpenAI | toolbox</title>
+  <title>OpenAI-Agentenkosten berechnen | toolbox</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Calculadora de agentes con OpenAI | toolbox" />
-  <meta property="og:description" content="Estima el coste de un agente de OpenAI que ejecuta varias iteraciones por tarea, combinando consumo de tokens y un coste adicional configurable por herramientas." />
+  <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/openai_agent_calculator/" />
+  <meta property="og:title" content="OpenAI-Agentenkosten berechnen" />
+  <meta property="og:description" content="Schätze das Monatsbudget eines Agenten, der für eine Aufgabe mehrere Modellaufrufe und externe Werkzeuge nutzt." />
+  <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/openai_agent_calculator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Calculadora de agentes con OpenAI | toolbox" />
-  <meta name="twitter:description" content="Estima el coste de un agente de OpenAI que ejecuta varias iteraciones por tarea, combinando consumo de tokens y un coste adicional configurable por herramientas." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "IA, datos y tecnología", "item": "https://www.toolboxapp.cc/es/calculator/categories/ai-data-technology/" },
-          { "@type": "ListItem", "position": 3, "name": "Calculadora de agentes con OpenAI", "item": "https://www.toolboxapp.cc/es/calculator/openai_agent_calculator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Calculadora de agentes con OpenAI",
-        "url": "https://www.toolboxapp.cc/es/calculator/openai_agent_calculator/",
-        "description": "Estima el coste de un agente de OpenAI que ejecuta varias iteraciones por tarea, combinando consumo de tokens y un coste adicional configurable por herrami",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requiere JavaScript"
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué cuenta como paso del agente?", "acceptedAnswer": {"@type": "Answer", "text": "Una interacción con el modelo dentro de la ejecución, por ejemplo decidir una herramienta, interpretar su resultado o preparar la respuesta final. Ajusta la definición a tu arquitectura para que el promedio sea consistente."}}, {"@type": "Question", "name": "¿Cómo incluyo herramientas con precios diferentes?", "acceptedAnswer": {"@type": "Answer", "text": "Convierte el conjunto de herramientas a un coste medio por tarea o calcula cada tipo por separado y suma los resultados."}}, {"@type": "Question", "name": "¿Los agentes siempre cuestan más que un chatbot?", "acceptedAnswer": {"@type": "Answer", "text": "No necesariamente, pero pueden ejecutar más llamadas por tarea y usar más contexto. Su coste depende del número de pasos, modelo, tokens y herramientas."}}, {"@type": "Question", "name": "¿Cómo evito que unas pocas tareas disparen el gasto?", "acceptedAnswer": {"@type": "Answer", "text": "Además del promedio, establece límites de pasos, tokens o presupuesto por ejecución y observa los percentiles altos en producción."}}, {"@type": "Question", "name": "¿Puedo comparar dos diseños de agente?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Ejecuta la calculadora con cada número de pasos, tokens y coste de herramientas; el coste por tarea facilita la comparación directa."}}]}</script>
-
+  <meta name="twitter:title" content="OpenAI-Agentenkosten berechnen" />
+  <meta name="twitter:description" content="Schätze das Monatsbudget eines Agenten, der für eine Aufgabe mehrere Modellaufrufe und externe Werkzeuge nutzt." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"KI, Daten & Technologie","item":"https://www.toolboxapp.cc/de/calculator/categories/ai-data-technology/"},{"@type":"ListItem","position":3,"name":"OpenAI-Agentenkosten berechnen","item":"https://www.toolboxapp.cc/de/calculator/openai_agent_calculator/"}]},{"@type":"WebApplication","name":"OpenAI-Agentenkosten berechnen","description":"Schätze das Monatsbudget eines Agenten, der für eine Aufgabe mehrere Modellaufrufe und externe Werkzeuge nutzt.","url":"https://www.toolboxapp.cc/de/calculator/openai_agent_calculator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Werden Werkzeugkosten je Schritt berechnet?","acceptedAnswer":{"@type":"Answer","text":"Sie fallen im Rechner einmal pro Aufgabe an. Summiere einzelne Aufrufpreise vor der Eingabe."}},{"@type":"Question","name":"Was ist ein Modellschritt?","acceptedAnswer":{"@type":"Answer","text":"Ein einzelner Aufruf innerhalb der Aufgabe."}},{"@type":"Question","name":"Wie kombiniere ich Werkzeugpreise?","acceptedAnswer":{"@type":"Answer","text":"Addiere je Dienst Aufrufzahl mal Einzelpreis."}},{"@type":"Question","name":"Was treibt die Kosten langer Aufgaben?","acceptedAnswer":{"@type":"Answer","text":"Jeder weitere Modellschritt erzeugt zusätzlichen Verbrauch."}},{"@type":"Question","name":"Wie vergleiche ich zwei Abläufe?","acceptedAnswer":{"@type":"Answer","text":"Halte die Aufgabenzahl konstant und variiere Schritte und Tokenbedarf."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -747,19 +726,23 @@
         font-size: 48px;
       }
     }
+    .page-title, .field label, .result-row, .related-link, .formula, .accordion-title, .faq-question, .main-result, .result-label { overflow-wrap: anywhere; hyphens: auto; }
+    .result-row > *, .field, .result-main, .result-details { min-width: 0; }
+    .input-wrap:has(.suffix) input { padding-right: 74px; }
+    .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
+    .accordion-content-inner li { margin-bottom: 6px; }
   </style>
 </head>
-
 <body>
   <header class="site-header">
-    <a class="brand" href="/es/">toolbox</a>
+    <a class="brand" href="/de/">toolbox</a>
 
     <div class="apps-wrap">
       <button
         class="apps-button"
         id="appsButton"
         type="button"
-        aria-label="Abrir categorías"
+        aria-label="Kategorien öffnen"
         aria-expanded="false"
         aria-controls="appsMenu"
       >
@@ -771,163 +754,123 @@
       </button>
 
       <div class="apps-menu" id="appsMenu">
-        <nav class="category-list" aria-label="Categorías de herramientas">
-          <a class="category-link" href="/es/calculator/categories/money-investing/">Dinero e inversión</a>
-          <a class="category-link" href="/es/calculator/categories/taxes-insurance-benefits/">Impuestos, seguros y prestaciones</a>
-          <a class="category-link" href="/es/calculator/categories/business-operations/">Negocios y operaciones</a>
-          <a class="category-link" href="/es/calculator/categories/startups-digital-business/">Startups y negocios digitales</a>
-          <a class="category-link" href="/es/calculator/categories/sales-marketing-audience/">Ventas, marketing y audiencia</a>
-          <a class="category-link" href="/es/calculator/categories/online-selling-retail/">Venta online y comercio minorista</a>
-          <a class="category-link" href="/es/calculator/categories/jobs-pay-workforce/">Empleo, salarios y personal</a>
-          <a class="category-link" href="/es/calculator/categories/time-productivity/">Tiempo y productividad</a>
-          <a class="category-link" href="/es/calculator/categories/property-construction/">Inmuebles y construcción</a>
-          <a class="category-link" href="/es/calculator/categories/manufacturing-production/">Fabricación y producción</a>
-          <a class="category-link" href="/es/calculator/categories/shipping-supply-chain/">Envíos y cadena de suministro</a>
-          <a class="category-link" href="/es/calculator/categories/health-body-fitness/">Salud, cuerpo y ejercicio</a>
-          <a class="category-link" href="/es/calculator/categories/food-cooking-hospitality/">Alimentación, cocina y hostelería</a>
-          <a class="category-link" href="/es/calculator/categories/home-everyday-life/">Hogar y vida cotidiana</a>
-          <a class="category-link" href="/es/calculator/categories/learning-grades/">Aprendizaje y calificaciones</a>
-          <a class="category-link" href="/es/calculator/categories/science-math-engineering/">Ciencia, matemáticas e ingeniería</a>
-          <a class="category-link" href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a>
-          <a class="category-link" href="/es/calculator/categories/energy-sustainability/">Energía y sostenibilidad</a>
-          <a class="category-link" href="/es/calculator/categories/farming-animals-pets/">Agricultura, animales y mascotas</a>
-          <a class="category-link" href="/es/calculator/categories/travel-events-recreation/">Viajes, eventos y ocio</a>
-          <a class="category-link" href="/es/calculator/categories/legal-safety-compliance/">Asuntos legales, seguridad y cumplimiento</a>
+        <nav class="category-list" aria-label="Werkzeugkategorien">
+          <a class="category-link" href="/de/calculator/categories/money-investing/">Geld &amp; Investieren</a>
+          <a class="category-link" href="/de/calculator/categories/taxes-insurance-benefits/">Steuern, Versicherungen &amp; Leistungen</a>
+          <a class="category-link" href="/de/calculator/categories/business-operations/">Unternehmen &amp; Betrieb</a>
+          <a class="category-link" href="/de/calculator/categories/startups-digital-business/">Start-ups &amp; digitales Geschäft</a>
+          <a class="category-link" href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a>
+          <a class="category-link" href="/de/calculator/categories/online-selling-retail/">Onlinehandel &amp; Einzelhandel</a>
+          <a class="category-link" href="/de/calculator/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a>
+          <a class="category-link" href="/de/calculator/categories/time-productivity/">Zeit &amp; Produktivität</a>
+          <a class="category-link" href="/de/calculator/categories/property-construction/">Immobilien &amp; Bauwesen</a>
+          <a class="category-link" href="/de/calculator/categories/manufacturing-production/">Fertigung &amp; Produktion</a>
+          <a class="category-link" href="/de/calculator/categories/shipping-supply-chain/">Versand &amp; Lieferkette</a>
+          <a class="category-link" href="/de/calculator/categories/health-body-fitness/">Gesundheit, Körper &amp; Fitness</a>
+          <a class="category-link" href="/de/calculator/categories/food-cooking-hospitality/">Essen, Kochen &amp; Gastronomie</a>
+          <a class="category-link" href="/de/calculator/categories/home-everyday-life/">Haushalt &amp; Alltag</a>
+          <a class="category-link" href="/de/calculator/categories/learning-grades/">Lernen &amp; Noten</a>
+          <a class="category-link" href="/de/calculator/categories/science-math-engineering/">Wissenschaft, Mathematik &amp; Technik</a>
+          <a class="category-link" href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a>
+          <a class="category-link" href="/de/calculator/categories/energy-sustainability/">Energie &amp; Nachhaltigkeit</a>
+          <a class="category-link" href="/de/calculator/categories/farming-animals-pets/">Landwirtschaft, Tiere &amp; Haustiere</a>
+          <a class="category-link" href="/de/calculator/categories/travel-events-recreation/">Reisen, Veranstaltungen &amp; Freizeit</a>
+          <a class="category-link" href="/de/calculator/categories/legal-safety-compliance/">Recht, Sicherheit &amp; Compliance</a>
         </nav>
       </div>
     </div>
   </header>
 
   <main class="page">
-    <div class="breadcrumb">
-      <a href="/">Inicio</a> / <a href="/es/calculator/categories/ai-data-technology/">IA, datos y tecnología</a> / Calculadora de agentes con OpenAI
-    </div>
-
-    <div class="title-row">
-      <h1 class="page-title">Calculadora de agentes con OpenAI</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Calculadora de agentes con OpenAI a favoritos" aria-pressed="false">☆</button>
-    </div>
-    <p class="intro">
-      Estima el coste de un agente de OpenAI que ejecuta varias iteraciones por tarea, combinando consumo de tokens y un coste adicional configurable por herramientas.
-    </p>
-    <noscript>
-      <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
-    </noscript>
-
-    <section class="calculator" aria-label="Calculadora de agentes con OpenAI">
+    <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/ai-data-technology/">KI, Daten &amp; Technologie</a> / OpenAI-Agentenkosten berechnen</div>
+    <div class="title-row"><h1 class="page-title">OpenAI-Agentenkosten berechnen</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="OpenAI-Agentenkosten berechnen zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
+    <p class="intro">Schätze das Monatsbudget eines Agenten, der für eine Aufgabe mehrere Modellaufrufe und externe Werkzeuge nutzt.</p>
+    <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
+    <section class="calculator" aria-label="OpenAI-Agentenkosten berechnen">
       <div class="panel input-panel">
-        <h2 class="panel-title">Datos de cálculo</h2>
+        <h2 class="panel-title">Eingaben</h2>
 
-        <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="tasks">Tareas al mes</label><div class="input-wrap"><input class="input-control" id="tasks" type="number" value="10000" min="1" max="1000000000" step="1" /><span class="suffix">tareas</span></div></div><div class="field"><label for="steps">Pasos de modelo por tarea</label><div class="input-wrap"><input class="input-control" id="steps" type="number" value="5" min="1" max="10000" step="1" /><span class="suffix">pasos</span></div></div><div class="field"><label for="inputStep">Tokens de entrada por paso</label><div class="input-wrap"><input class="input-control" id="inputStep" type="number" value="1800" min="0" max="10000000" step="1" /><span class="suffix">tokens</span></div></div><div class="field"><label for="outputStep">Tokens de salida por paso</label><div class="input-wrap"><input class="input-control" id="outputStep" type="number" value="450" min="0" max="10000000" step="1" /><span class="suffix">tokens</span></div></div><div class="field"><label for="inputRate">Tarifa entrada por 1 M</label><div class="input-wrap"><input class="input-control" id="inputRate" type="number" value="2" min="0" max="100000" step="0.0001" /><span class="suffix">USD</span></div></div><div class="field"><label for="outputRate">Tarifa salida por 1 M</label><div class="input-wrap"><input class="input-control" id="outputRate" type="number" value="12" min="0" max="100000" step="0.0001" /><span class="suffix">USD</span></div></div><div class="field"><label for="toolCostTask">Coste adicional de herramientas por tarea</label><div class="input-wrap"><input class="input-control" id="toolCostTask" type="number" value="0.002" min="0" max="10000" step="0.000001" /><span class="suffix">USD</span></div></div></div>
+
+        <div class="field-grid"><div class="field"><label for="tasks">Aufgaben im Monat</label><div class="input-wrap"><input class="input-control" id="tasks" type="number" value="10000" min="1" max="1000000000" step="1" /></div></div><div class="field"><label for="steps">Modellschritte je Aufgabe</label><div class="input-wrap"><input class="input-control" id="steps" type="number" value="5" min="1" max="10000" step="1" /></div></div><div class="field"><label for="inputStep">Eingabetokens je Schritt</label><div class="input-wrap"><input class="input-control" id="inputStep" type="number" value="1800" min="0" max="10000000" step="1" /><span class="suffix">Tokens</span></div></div><div class="field"><label for="outputStep">Ausgabetokens je Schritt</label><div class="input-wrap"><input class="input-control" id="outputStep" type="number" value="450" min="0" max="10000000" step="1" /><span class="suffix">Tokens</span></div></div><div class="field"><label for="inputRate">Eingabepreis je Mio. Tokens</label><div class="input-wrap"><input class="input-control" id="inputRate" type="number" value="2" min="0" max="100000" step="0.0001" /><span class="suffix">USD</span></div></div><div class="field"><label for="outputRate">Ausgabepreis je Mio. Tokens</label><div class="input-wrap"><input class="input-control" id="outputRate" type="number" value="12" min="0" max="100000" step="0.0001" /><span class="suffix">USD</span></div></div><div class="field"><label for="toolCostTask">Werkzeugkosten je Aufgabe</label><div class="input-wrap"><input class="input-control" id="toolCostTask" type="number" value="0.002" min="0" max="10000" step="0.000001" /><span class="suffix">USD</span></div></div></div>
 
         <div class="actions">
-<button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
+<button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
         </div>
 
         <p class="error" id="errorMessage" role="alert"></p>
       </div>
 
-      <aside class="ad-panel ad-one" aria-label="Publicidad">
-        <div class="ad-slot"><!-- Espacio reservado para publicidad --></div>
+      <aside class="ad-panel ad-one" aria-label="Anzeige">
+        <div class="ad-slot"></div>
       </aside>
 
       <div class="panel result-panel" aria-live="polite">
         <div class="result-layout">
           <div class="result-main">
-          <div class="result-eyebrow">Resultado</div>
+          <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Resultado estimado</div>
-            
+          <div class="result-label" id="resultLabel">Monatliche Agentenkosten</div>
+
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Pasos de modelo</span><strong id="modelSteps">—</strong></div><div class="result-row"><span>Coste de tokens</span><strong id="tokenCost">—</strong></div><div class="result-row"><span>Coste de herramientas</span><strong id="toolCost">—</strong></div><div class="result-row"><span>Coste por tarea</span><strong id="costTask">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Modellschritte</span><strong id="modelSteps">—</strong></div><div class="result-row"><span>Tokenkosten</span><strong id="tokenCost">—</strong></div><div class="result-row"><span>Werkzeugkosten</span><strong id="toolCost">—</strong></div><div class="result-row"><span>Kosten je Aufgabe</span><strong id="costTask">—</strong></div></div>
           </div>
         </div>
       </div>
 
-      <aside class="ad-panel ad-two" aria-label="Publicidad">
-        <div class="ad-slot"><!-- Espacio reservado para publicidad --></div>
+      <aside class="ad-panel ad-two" aria-label="Anzeige">
+        <div class="ad-slot"></div>
       </aside>
     </section>
-
-    <section class="details" aria-label="Información de la calculadora">
+    <section class="details" aria-label="Hinweise zum Rechner">
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Cómo usarla</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>1. Define las tareas</strong><br>Cuenta ejecuciones completas del agente, no pasos internos.</p><p><strong>2. Estima los pasos por tarea</strong><br>Incluye razonamiento iterativo, llamadas sucesivas al modelo y reintentos que formen parte del flujo típico.</p><p><strong>3. Mide tokens por paso</strong><br>Usa promedios separados de entrada y salida; el contexto acumulado puede hacer crecer la entrada en pasos tardíos.</p><p><strong>4. Añade tarifas y herramientas</strong><br>Introduce precios de tokens y un coste medio adicional por tarea para búsquedas, ejecución, APIs u otras herramientas facturables.</p><p><strong>5. Revisa el coste por tarea</strong><br>Esta métrica permite decidir si reducir pasos, comprimir contexto o reservar modelos caros para partes críticas.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p>Erfasse die Tokens pro Modellschritt. Fasse die Werkzeuggebühren für eine vollständige Aufgabe zusammen. Die voreingestellten Preise sind Beispielwerte. Prüfe die Abrechnungseinheit und verwende den für dich geltenden Tarif.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Fórmula</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><span class="formula">pasos de modelo = tareas × pasos por tarea</span></p><p><span class="formula">coste tokens = pasos × (tokens entrada/M × tarifa entrada + tokens salida/M × tarifa salida)</span></p><p><span class="formula">coste total = coste tokens + tareas × coste de herramientas por tarea</span></p>
-            <h3>Qué significa el resultado</h3>
-            <p>El total combina inferencia y el coste adicional medio de herramientas que hayas definido para cada tarea.</p>
-            <p>Los agentes reales pueden tener una distribución muy desigual de pasos; conviene contrastar el promedio con percentiles altos y límites de seguridad.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <p><span class="formula">Kosten = Aufgaben × (Schritte × (Eingabetokens × Eingabepreis + Ausgabetokens × Ausgabepreis) ÷ 10⁶ + Werkzeuggebühren)</span></p>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Ejemplo de cálculo</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> 10.000 tareas, 5 pasos por tarea, 1.800 tokens de entrada, 450 de salida, 2 y 12 USD/M, más 0,002 USD de herramientas por tarea.</p><p><strong>Cálculo:</strong> 50.000 pasos. Tokens = 50.000×(1.800/1M×2 + 450/1M×12) = 450 USD. Herramientas = 20 USD. Total = 470 USD.</p><p><strong>Resultado:</strong> 470 USD al mes, o 0,047 USD por tarea.</p>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <h3 class="faq-question">Beispielwerte</h3><ul><li>Aufgaben im Monat <strong>10.000</strong></li><li>Modellschritte je Aufgabe <strong>5</strong></li><li>Eingabetokens je Schritt <strong>1.800 Tokens</strong></li><li>Ausgabetokens je Schritt <strong>450 Tokens</strong></li><li>Eingabepreis je Mio. Tokens <strong>2 USD</strong></li><li>Ausgabepreis je Mio. Tokens <strong>12 USD</strong></li><li>Werkzeugkosten je Aufgabe <strong>0,002 USD</strong></li></ul><p>Monatliche Agentenkosten <strong>470,00 $</strong></p><ul><li>Modellschritte <strong>50.000</strong></li><li>Tokenkosten <strong>450,00 $</strong></li><li>Werkzeugkosten <strong>20,00 $</strong></li><li>Kosten je Aufgabe <strong>0,047 $</strong></li></ul>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Preguntas frecuentes</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿Qué cuenta como paso del agente?</h3><p>Una interacción con el modelo dentro de la ejecución, por ejemplo decidir una herramienta, interpretar su resultado o preparar la respuesta final. Ajusta la definición a tu arquitectura para que el promedio sea consistente.</p></div><div class="faq-item"><h3 class="faq-question">¿Cómo incluyo herramientas con precios diferentes?</h3><p>Convierte el conjunto de herramientas a un coste medio por tarea o calcula cada tipo por separado y suma los resultados.</p></div><div class="faq-item"><h3 class="faq-question">¿Los agentes siempre cuestan más que un chatbot?</h3><p>No necesariamente, pero pueden ejecutar más llamadas por tarea y usar más contexto. Su coste depende del número de pasos, modelo, tokens y herramientas.</p></div><div class="faq-item"><h3 class="faq-question">¿Cómo evito que unas pocas tareas disparen el gasto?</h3><p>Además del promedio, establece límites de pasos, tokens o presupuesto por ejecución y observa los percentiles altos en producción.</p></div><div class="faq-item"><h3 class="faq-question">¿Puedo comparar dos diseños de agente?</h3><p>Sí. Ejecuta la calculadora con cada número de pasos, tokens y coste de herramientas; el coste por tarea facilita la comparación directa.</p></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="faq-item"><h3 class="faq-question">Werden Werkzeugkosten je Schritt berechnet?</h3><p>Sie fallen im Rechner einmal pro Aufgabe an. Summiere einzelne Aufrufpreise vor der Eingabe.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Was ist ein Modellschritt?</h3><p>Ein einzelner Aufruf innerhalb der Aufgabe.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie kombiniere ich Werkzeugpreise?</h3><p>Addiere je Dienst Aufrufzahl mal Einzelpreis.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Was treibt die Kosten langer Aufgaben?</h3><p>Jeder weitere Modellschritt erzeugt zusätzlichen Verbrauch.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie vergleiche ich zwei Abläufe?</h3><p>Halte die Aufgabenzahl konstant und variiere Schritte und Tokenbedarf.</p></div>
+        </div></div>
       </article>
-
       <article class="accordion">
-        <button class="accordion-button" type="button" aria-expanded="false">
-          <span class="accordion-title">Herramientas relacionadas</span>
-          <span class="accordion-icon" aria-hidden="true">+</span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/ai_agent_runtime_cost_estimator/"><span>AI Agent Runtime Cost Estimator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/openai_chatbot_calculator/"><span>OpenAI Chatbot Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/openai_automation_calculator/"><span>OpenAI Automation Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/openai_model_calculator/"><span>OpenAI Model Calculator</span><span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
+        <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-content"><div class="accordion-content-inner">
+          <div class="related-tools"><a class="related-link" href="/de/calculator/ai_agent_runtime_cost_estimator/"><span>Betriebskosten eines KI-Agenten</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/openai_chatbot_calculator/"><span>OpenAI-Chatbot-Kosten pro Monat</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/openai_automation_calculator/"><span>OpenAI-Automatisierung kalkulieren</span><span aria-hidden="true">→</span></a>
+          <a class="related-link" href="/de/calculator/openai_model_calculator/"><span>OpenAI-Modellkosten vergleichen</span><span aria-hidden="true">→</span></a></div>
+        </div></div>
       </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © 2026 toolbox. Los resultados son estimaciones orientativas. Comprueba las tarifas, límites y condiciones vigentes del servicio antes de tomar decisiones de presupuesto o arquitectura.
-  </footer>
-
+  <footer class="site-footer">© 2026 toolbox. Die Ergebnisse dienen der Orientierung und hängen von deinen Eingaben ab.</footer>
   <script>
     const appsButton = document.getElementById("appsButton");
     const appsMenu = document.getElementById("appsMenu");
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Calculadora de agentes con OpenAI",
+      name: "OpenAI-Agentenkosten berechnen",
       url: window.location.pathname
     };
 
@@ -945,7 +888,7 @@
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Quitar" : "Añadir"} Calculadora de agentes con OpenAI ${isFavorite ? "de" : "a"} favoritos`);
+      favoriteButton.setAttribute("aria-label", currentTool.name + (isFavorite ? " aus den Favoriten entfernen" : " zu den Favoriten hinzufügen"));
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -970,16 +913,16 @@
       const value = byId(id)?.value.trim();
       return value === "" ? fallback : Number(value);
     };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
+    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
+    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
+    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    
-function calculate(){clearError();const q=Number(byId("tasks").value),s=Number(byId("steps").value),i=Number(byId("inputStep").value),o=Number(byId("outputStep").value),ir=Number(byId("inputRate").value),or=Number(byId("outputRate").value),tc=Number(byId("toolCostTask").value);if([q,s].some(v=>!Number.isFinite(v)||v<1)||[i,o,ir,or,tc].some(v=>!Number.isFinite(v)||v<0))return showError("Introduce valores válidos.");const ms=q*s,tok=ms*(i/1e6*ir+o/1e6*or),tools=q*tc,total=tok+tools;setText("mainResult",formatMoney(total,"USD",2));setText("resultLabel","coste mensual estimado del agente");setText("modelSteps",formatNumber(ms,0));setText("tokenCost",formatMoney(tok,"USD",2));setText("toolCost",formatMoney(tools,"USD",2));setText("costTask",formatMoney(total/q,"USD",5));}
+
+function calculate(){clearError();const q=Number(byId("tasks").value),s=Number(byId("steps").value),i=Number(byId("inputStep").value),o=Number(byId("outputStep").value),ir=Number(byId("inputRate").value),or=Number(byId("outputRate").value),tc=Number(byId("toolCostTask").value);if([q,s].some(v=>!Number.isFinite(v)||v<1)||[i,o,ir,or,tc].some(v=>!Number.isFinite(v)||v<0))return showError("Prüfe die eingegebenen Werte.");const ms=q*s,tok=ms*(i/1e6*ir+o/1e6*or),tools=q*tc,total=tok+tools;setText("mainResult",formatMoney(total,"USD",2));setText("resultLabel","Monatliche Agentenkosten");setText("modelSteps",formatNumber(ms,0));setText("tokenCost",formatMoney(tok,"USD",2));setText("toolCost",formatMoney(tools,"USD",2));setText("costTask",formatMoney(total/q,"USD",5));}
 
 
     resetButton.addEventListener("click", () => {
