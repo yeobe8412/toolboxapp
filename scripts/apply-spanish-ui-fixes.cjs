@@ -9,7 +9,7 @@ function copySite(src, dst, relative = '') {
   for (const entry of fs.readdirSync(src, { withFileTypes: true })) {
     if (!relative && ['.git', '.github', 'build'].includes(entry.name)) continue;
     const rel = relative ? path.join(relative, entry.name) : entry.name;
-    if (rel === 'vercel.json' || rel === path.join('scripts', 'apply-spanish-ui-fixes.cjs')) continue;
+    if (rel === 'vercel.json' || ['apply-spanish-ui-fixes.cjs', 'repair-internal-links.cjs'].some(name => rel === path.join('scripts', name))) continue;
     const from = path.join(src, entry.name);
     const to = path.join(dst, entry.name);
     if (entry.isDirectory()) copySite(from, to, rel);
@@ -82,3 +82,5 @@ console.log(`Spanish calculator pages changed: ${pageChanges}`);
 console.log(`Breadcrumb schema links changed: ${schemaChanges}`);
 console.log(`Breadcrumb visible links changed: ${visibleChanges}`);
 console.log('Favorites localized: es/index.html');
+
+require('./repair-internal-links.cjs')(out);
