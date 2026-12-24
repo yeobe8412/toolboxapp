@@ -21,7 +21,7 @@
   <meta name="twitter:title" content="Claude-Tokens mit Reserve schätzen" />
   <meta name="twitter:description" content="Schätze den Tokenbedarf eines Textes für Claude und berücksichtige einen frei wählbaren Sicherheitsaufschlag." />
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"KI, Daten & Technologie","item":"https://www.toolboxapp.cc/de/calculator/categories/ai-data-technology/"},{"@type":"ListItem","position":3,"name":"Claude-Tokens mit Reserve schätzen","item":"https://www.toolboxapp.cc/de/calculator/claude_token_calculator/"}]},{"@type":"WebApplication","name":"Claude-Tokens mit Reserve schätzen","description":"Schätze den Tokenbedarf eines Textes für Claude und berücksichtige einen frei wählbaren Sicherheitsaufschlag.","url":"https://www.toolboxapp.cc/de/calculator/claude_token_calculator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Warum kann die Summe der Teilwerte abweichen?","acceptedAnswer":{"@type":"Answer","text":"Grundwert, Reserve und Gesamtschätzung werden jeweils einzeln auf ganze Tokens aufgerundet."}},{"@type":"Question","name":"Sind vier Zeichen immer ein Token?","acceptedAnswer":{"@type":"Answer","text":"Das ist lediglich ein angenommener Durchschnitt."}},{"@type":"Question","name":"Wie erhalte ich genaue Werte?","acceptedAnswer":{"@type":"Answer","text":"Nutze die Tokenzählung für das gewählte Modell."}},{"@type":"Question","name":"Zählt die Systemanweisung?","acceptedAnswer":{"@type":"Answer","text":"Ergänze ihre Zeichen für eine vollständige Prompt-Schätzung."}},{"@type":"Question","name":"Gilt das Verfahren für Bilder?","acceptedAnswer":{"@type":"Answer","text":"Es geht ausschließlich von Textzeichen aus."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Wie wird die Reserve in Tokens berechnet?","acceptedAnswer":{"@type":"Answer","text":"Wir runden die Schätzung mit und ohne Aufschlag jeweils auf ganze Tokens auf. Die Differenz ist die Reserve."}},{"@type":"Question","name":"Sind vier Zeichen immer ein Token?","acceptedAnswer":{"@type":"Answer","text":"Das ist lediglich ein angenommener Durchschnitt."}},{"@type":"Question","name":"Wie erhalte ich genaue Werte?","acceptedAnswer":{"@type":"Answer","text":"Nutze die Tokenzählung für das gewählte Modell."}},{"@type":"Question","name":"Zählt die Systemanweisung?","acceptedAnswer":{"@type":"Answer","text":"Ergänze ihre Zeichen für eine vollständige Prompt-Schätzung."}},{"@type":"Question","name":"Gilt das Verfahren für Bilder?","acceptedAnswer":{"@type":"Answer","text":"Es geht ausschließlich von Textzeichen aus."}}]}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -845,7 +845,7 @@
       <article class="accordion">
         <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
         <div class="accordion-content"><div class="accordion-content-inner">
-          <div class="faq-item"><h3 class="faq-question">Warum kann die Summe der Teilwerte abweichen?</h3><p>Grundwert, Reserve und Gesamtschätzung werden jeweils einzeln auf ganze Tokens aufgerundet.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie wird die Reserve in Tokens berechnet?</h3><p>Wir runden die Schätzung mit und ohne Aufschlag jeweils auf ganze Tokens auf. Die Differenz ist die Reserve.</p></div>
           <div class="faq-item"><h3 class="faq-question">Sind vier Zeichen immer ein Token?</h3><p>Das ist lediglich ein angenommener Durchschnitt.</p></div>
           <div class="faq-item"><h3 class="faq-question">Wie erhalte ich genaue Werte?</h3><p>Nutze die Tokenzählung für das gewählte Modell.</p></div>
           <div class="faq-item"><h3 class="faq-question">Zählt die Systemanweisung?</h3><p>Ergänze ihre Zeichen für eine vollständige Prompt-Schätzung.</p></div>
@@ -855,7 +855,7 @@
       <article class="accordion">
         <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
         <div class="accordion-content"><div class="accordion-content-inner">
-          <div class="related-tools"><a class="related-link" href="/de/calculator/claude_token_calculator/"><span>Claude-Tokens mit Reserve schätzen</span><span aria-hidden="true">→</span></a>
+          <div class="related-tools"><a class="related-link" href="/de/calculator/claude_api_cost_estimator/"><span>Claude-API-Kosten schätzen</span><span aria-hidden="true">→</span></a>
           <a class="related-link" href="/de/calculator/claude_prompt_calculator/"><span>Claude-Prompt analysieren</span><span aria-hidden="true">→</span></a>
           <a class="related-link" href="/de/calculator/claude_context_calculator/"><span>Claude-Kontextfenster berechnen</span><span aria-hidden="true">→</span></a>
           <a class="related-link" href="/de/calculator/claude_chatbot_calculator/"><span>Claude-Chatbot-Kosten schätzen</span><span aria-hidden="true">→</span></a></div>
@@ -921,7 +921,26 @@
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError();const c=+byId("chars").value,r=+byId("ratio").value,m=+byId("margin").value;if(!Number.isFinite(c)||c<0||!Number.isFinite(r)||r<=0||!Number.isFinite(m)||m<0)return invalidate("chars","Prüfe die Angaben. Die Zeichenzahl je Token muss positiv sein.");const b=c/r,t=c*(100+m)/(100*r),reserve=c*m/(100*r);setText("mainResult",formatNumber(Math.ceil(t),0));setText("base",formatNumber(Math.ceil(b),0));setText("extra",formatNumber(Math.ceil(reserve),0));setText("kilo",formatNumber(t/1000,2));setText("charsPer",formatNumber(r,2));}
+    function calculate() {
+      clearError();
+      document.querySelectorAll(".result-panel strong, #mainResult").forEach(node => node.textContent = "—");
+      const messages = {"chars": "Gib eine ganze Zeichenzahl von 0 bis 1.000.000.000 ein.", "ratio": "Gib 0,1 bis 20 Zeichen je Token in Schritten von 0,1 ein.", "margin": "Gib einen ganzzahligen Aufschlag von 0 bis 200 % ein."};
+      for (const [id, message] of Object.entries(messages)) {
+        const field = byId(id);
+        if (!field.value || !field.validity.valid) return invalidate(id, message);
+      }
+      // Scale the one-decimal ratio to keep both divisions exact at whole-token boundaries.
+      const chars = byId("chars").valueAsNumber;
+      const tenths = Math.round(byId("ratio").valueAsNumber * 10);
+      const margin = byId("margin").valueAsNumber;
+      const base = Math.ceil(chars * 10 / tenths);
+      const total = Math.ceil(chars * (100 + margin) / (10 * tenths));
+      setText("mainResult", formatNumber(total, 0));
+      setText("base", formatNumber(base, 0));
+      setText("extra", formatNumber(total - base, 0));
+      setText("kilo", formatNumber(total / 1000, 2));
+      setText("charsPer", formatNumber(tenths / 10, 1));
+    }
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

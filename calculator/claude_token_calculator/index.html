@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Claude Token Calculator for estimating usage, capacity, and cost with editable workload and pricing assumptions." />
+  <meta name="description" content="Estimate Claude tokens from character count with a safety margin, or calculate monthly input and output costs from request volume and your own rates." />
   <link rel="canonical" href="https://www.toolboxapp.cc/calculator/claude_token_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/claude_token_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/claude_token_calculator/" />
@@ -12,12 +12,12 @@
   <title>Claude Token Calculator | toolbox</title>
   <meta property="og:site_name" content="toolbox" />
   <meta property="og:title" content="Claude Token Calculator | toolbox" />
-  <meta property="og:description" content="Estimate Claude token usage usage and cost with editable assumptions." />
+  <meta property="og:description" content="Estimate Claude tokens from character count with a safety margin, or calculate monthly input and output costs from request volume and your own rates." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.toolboxapp.cc/calculator/claude_token_calculator/" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Claude Token Calculator | toolbox" />
-  <meta name="twitter:description" content="Estimate Claude token usage usage and cost with editable assumptions." />
+  <meta name="twitter:description" content="Estimate Claude tokens from character count with a safety margin, or calculate monthly input and output costs from request volume and your own rates." />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -34,7 +34,7 @@
         "@type": "WebApplication",
         "name": "Claude Token Calculator",
         "url": "https://www.toolboxapp.cc/calculator/claude_token_calculator/",
-        "description": "Claude Token Calculator for estimating usage, capacity, and cost with editable workload and pricing assumptions.",
+        "description": "Estimate Claude tokens from character count with a safety margin, or calculate monthly input and output costs from request volume and your own rates.",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "browserRequirements": "Requires JavaScript"
@@ -42,7 +42,7 @@
     ]
   }
   </script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What should I use for Claude token usage pricing?", "acceptedAnswer": {"@type": "Answer", "text": "Enter the rates that apply to the exact model, service tier, and contract you plan to use. Published prices can change, and negotiated or batch rates may differ."}}, {"@type": "Question", "name": "Should token counts be averages or maximums?", "acceptedAnswer": {"@type": "Answer", "text": "Use representative averages for budgeting and maximums for stress testing. A useful review compares both scenarios because long-tail requests can materially raise cost."}}, {"@type": "Question", "name": "Does this result include every operating expense?", "acceptedAnswer": {"@type": "Answer", "text": "No. The calculator includes only the fields shown on the page. Add separate allowances for engineering, observability, data storage, networking, taxes, and vendor minimums when they apply."}}, {"@type": "Question", "name": "How can I reduce estimation error?", "acceptedAnswer": {"@type": "Answer", "text": "Measure a sample of real requests, calculate average and high-percentile usage, and update the assumptions after a pilot. Revisit the estimate whenever the prompt, model, or workflow changes."}}, {"@type": "Question", "name": "Can I compare different models with this calculator?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Keep the workload assumptions constant, then replace the token rates or capacity assumptions for each model. Compare both total cost and whether the model meets the required quality and latency targets."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How accurate is the character estimate?", "acceptedAnswer": {"@type": "Answer", "text": "Four characters per token is a starting assumption. Language, punctuation and code affect the ratio. Check the actual prompt with the token counter for your model before relying on a tight limit."}}, {"@type": "Question", "name": "What should I use for Claude token usage pricing?", "acceptedAnswer": {"@type": "Answer", "text": "Enter the rates that apply to the exact model, service tier, and contract you plan to use. Published prices can change, and negotiated or batch rates may differ."}}, {"@type": "Question", "name": "Should token counts be averages or maximums?", "acceptedAnswer": {"@type": "Answer", "text": "Use representative averages for budgeting and maximums for stress testing. A useful review compares both scenarios because long-tail requests can materially raise cost."}}, {"@type": "Question", "name": "Does this result include every operating expense?", "acceptedAnswer": {"@type": "Answer", "text": "No. The calculator includes only the fields shown on the page. Add separate allowances for engineering, observability, data storage, networking, taxes, and vendor minimums when they apply."}}, {"@type": "Question", "name": "How can I reduce estimation error?", "acceptedAnswer": {"@type": "Answer", "text": "Measure a sample of real requests, calculate average and high-percentile usage, and update the assumptions after a pilot. Revisit the estimate whenever the prompt, model, or workflow changes."}}, {"@type": "Question", "name": "Can I compare different models with this calculator?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Keep the workload assumptions constant, then replace the token rates or capacity assumptions for each model. Compare both total cost and whether the model meets the required quality and latency targets."}}]}</script>
 
   <style>
     :root {
@@ -809,7 +809,7 @@
       <button class="favorite-button" id="favoriteButton" type="button" aria-label="Add Claude Token Calculator to favorites" aria-pressed="false">☆</button>
     </div>
     <p class="intro">
-      Convert Claude request volume and average token counts into monthly input, output, and combined token usage. Optional per-million-token rates also produce a direct monthly cost estimate.</p><p class="intro">This is useful when a product team has request-level telemetry but needs a budget-level view. Because model pricing and cache treatment can change, the calculator uses editable rates rather than embedding a fixed price.
+      Estimate how many tokens to reserve for a text prompt. Switch to monthly cost to price a workload using average input and output tokens per request. The example rates are editable.
     </p>
     <noscript>
       <p class="noscript-notice">This calculator requires JavaScript to update results. Enable JavaScript in your browser, then reload this page.</p>
@@ -817,10 +817,19 @@
 
     <section class="calculator" aria-label="Claude Token Calculator">
       <div class="panel input-panel">
-        <h2 class="panel-title">Workload assumptions</h2>
+        <h2 class="panel-title"><label for="mode">Estimate</label></h2>
+        <select id="mode" class="input-control" style="margin-bottom:16px">
+          <option value="text">Tokens from characters</option>
+          <option value="cost">Monthly usage and cost</option>
+        </select>
+        <div id="textInputs"><div class="field-grid">
+          <div class="field"><label for="chars">Character count</label><div class="input-wrap"><input class="input-control" id="chars" type="number" min="0" max="1000000000" step="1" value="12000"></div></div>
+          <div class="field"><label for="ratio">Characters per token</label><div class="input-wrap"><input class="input-control" id="ratio" type="number" min="0.1" max="20" step="0.1" value="4"></div></div>
+          <div class="field"><label for="margin">Safety margin (%)</label><div class="input-wrap"><input class="input-control" id="margin" type="number" min="0" max="200" step="1" value="10"></div></div>
+        </div></div>
 
         <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="requests">Requests per month</label><div class="input-wrap"><input class="input-control" id="requests" type="number" value="50000" min="0" max="1000000000" step="1" inputmode="decimal" /><span class="suffix">requests</span></div></div><div class="field"><label for="inputTokens">Average input tokens</label><div class="input-wrap"><input class="input-control" id="inputTokens" type="number" value="1500" min="0" max="10000000" step="1" inputmode="decimal" /><span class="suffix">tokens</span></div></div><div class="field"><label for="outputTokens">Average output tokens</label><div class="input-wrap"><input class="input-control" id="outputTokens" type="number" value="400" min="0" max="10000000" step="1" inputmode="decimal" /><span class="suffix">tokens</span></div></div><div class="field"><label for="inputRate">Input cost per 1M tokens</label><div class="input-wrap"><input class="input-control" id="inputRate" type="number" value="3" min="0" max="100000" step="0.0001" inputmode="decimal" /><span class="suffix">USD</span></div></div><div class="field"><label for="outputRate">Output cost per 1M tokens</label><div class="input-wrap"><input class="input-control" id="outputRate" type="number" value="15" min="0" max="100000" step="0.0001" inputmode="decimal" /><span class="suffix">USD</span></div></div></div>
+        <div id="costInputs" hidden><div class="field-grid"><div class="field"><label for="requests">Requests per month</label><div class="input-wrap"><input class="input-control" id="requests" type="number" value="50000" min="0" max="1000000000" step="1" inputmode="decimal" /><span class="suffix">requests</span></div></div><div class="field"><label for="inputTokens">Average input tokens</label><div class="input-wrap"><input class="input-control" id="inputTokens" type="number" value="1500" min="0" max="10000000" step="1" inputmode="decimal" /><span class="suffix">tokens</span></div></div><div class="field"><label for="outputTokens">Average output tokens</label><div class="input-wrap"><input class="input-control" id="outputTokens" type="number" value="400" min="0" max="10000000" step="1" inputmode="decimal" /><span class="suffix">tokens</span></div></div><div class="field"><label for="inputRate">Input cost per 1M tokens</label><div class="input-wrap"><input class="input-control" id="inputRate" type="number" value="3" min="0" max="100000" step="0.0001" inputmode="decimal" /><span class="suffix">USD</span></div></div><div class="field"><label for="outputRate">Output cost per 1M tokens</label><div class="input-wrap"><input class="input-control" id="outputRate" type="number" value="15" min="0" max="100000" step="0.0001" inputmode="decimal" /><span class="suffix">USD</span></div></div></div></div>
 
         <div class="actions">
 <button class="button button-secondary" id="resetButton" type="button">Reset</button>
@@ -838,11 +847,17 @@
           <div class="result-main">
           <div class="result-eyebrow">Result</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Estimated monthly cost</div>
+          <div class="result-label" id="resultLabel">Estimated tokens with margin</div>
             
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Total tokens</span><strong id="totalTokens">—</strong></div><div class="result-row"><span>Input tokens</span><strong id="inputTotal">—</strong></div><div class="result-row"><span>Output tokens</span><strong id="outputTotal">—</strong></div><div class="result-row"><span>Cost per request</span><strong id="perRequest">—</strong></div></div>
+            <div id="textResults"><div class="result-breakdown">
+              <div class="result-row"><span>Base estimate</span><strong id="base">—</strong></div>
+              <div class="result-row"><span>Extra tokens</span><strong id="extra">—</strong></div>
+              <div class="result-row"><span>Thousands of tokens</span><strong id="kilo">—</strong></div>
+              <div class="result-row"><span>Characters per token</span><strong id="charsPer">—</strong></div>
+            </div></div>
+        <div id="costResults" hidden><div class="result-breakdown"><div class="result-row"><span>Total tokens</span><strong id="totalTokens">—</strong></div><div class="result-row"><span>Input tokens</span><strong id="inputTotal">—</strong></div><div class="result-row"><span>Output tokens</span><strong id="outputTotal">—</strong></div><div class="result-row"><span>Cost per request</span><strong id="perRequest">—</strong></div></div></div>
           </div>
         </div>
       </div>
@@ -860,7 +875,8 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <p><strong>1. Enter workload volume</strong><br>Use the expected monthly activity rather than a single peak day.</p><p><strong>2. Add usage assumptions</strong><br>Enter average token, frame, document, or conversation values that match the fields shown.</p><p><strong>3. Set current rates</strong><br>Replace the default rates with the pricing that applies to your chosen service and account.</p><p><strong>4. Review the main result</strong><br>The large result shows the primary monthly cost or capacity estimate.</p><p><strong>5. Check the breakdown</strong><br>Use the supporting figures to identify the largest cost or capacity driver.</p><p><strong>6. Test alternatives</strong><br>Change one assumption at a time to compare scenarios and identify practical optimization targets.</p>
+            <p>Count the characters in your prompt, including spaces. Divide the character count of a similar sample by its measured token count to choose a ratio. Adjust the margin for uncertainty.</p>
+            <p>For monthly cost, enter the number of requests, the average tokens sent and received per request, and your rates per million tokens. Leave a rate blank to treat it as zero.</p>
           </div>
         </div>
       </article>
@@ -872,9 +888,9 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <p class="formula">Monthly input tokens = requests × average input tokens. Monthly output tokens = requests × average output tokens. Cost is calculated separately for input and output, then added.</p><p>All monetary results are estimates based on the user-entered rates. Tokenization, caching, batching, minimum charges, and provider-specific billing rules can change the billed amount.</p>
+            <p class="formula">Tokens with margin = characters × (100 + margin %) ÷ (100 × characters per token). Round up once at the end.</p><p>Monthly input tokens = requests × average input tokens. Monthly output tokens = requests × average output tokens. Cost is calculated separately for input and output, then added.</p><p>All monetary results are estimates based on the user-entered rates. Tokenization, caching, batching, minimum charges, and provider-specific billing rules can change the billed amount.</p>
             <h3>What the result means</h3>
-            <p>The main figure summarizes the estimated Claude token usage outcome for the assumptions entered above.</p>
+            <p>Extra tokens are the difference between the rounded totals with and without the margin. For monthly cost, each token total is multiplied by its rate per million and divided by one million.</p>
             <p>Use measured production data where possible and confirm current provider billing rules before making a purchase or pricing decision.</p>
           </div>
         </div>
@@ -887,7 +903,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <p><strong>Given:</strong> The example uses the default values shown in the calculator.</p><p><strong>Calculation:</strong> With 50,000 requests, 1,500 input tokens, and 400 output tokens per request, usage is 75 million input tokens and 20 million output tokens. At $3 and $15 per million, the monthly cost is $525.</p><p><strong>Result:</strong> The displayed result provides a planning baseline that can be recalculated with production measurements.</p>
+            <p><strong>Text estimate</strong> With 12,000 characters at 4 characters per token, the base is 3,000 tokens. A 10% margin adds 300 for a total of 3,300 tokens.</p><p><strong>Calculation:</strong> With 50,000 requests, 1,500 input tokens, and 400 output tokens per request, usage is 75 million input tokens and 20 million output tokens. At $3 and $15 per million, the monthly cost is $525.</p><p><strong>Result:</strong> The displayed result provides a planning baseline that can be recalculated with production measurements.</p>
           </div>
         </div>
       </article>
@@ -899,7 +915,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">What should I use for Claude token usage pricing?</h3><p>Enter the rates that apply to the exact model, service tier, and contract you plan to use. Published prices can change, and negotiated or batch rates may differ.</p></div><div class="faq-item"><h3 class="faq-question">Should token counts be averages or maximums?</h3><p>Use representative averages for budgeting and maximums for stress testing. A useful review compares both scenarios because long-tail requests can materially raise cost.</p></div><div class="faq-item"><h3 class="faq-question">Does this result include every operating expense?</h3><p>No. The calculator includes only the fields shown on the page. Add separate allowances for engineering, observability, data storage, networking, taxes, and vendor minimums when they apply.</p></div><div class="faq-item"><h3 class="faq-question">How can I reduce estimation error?</h3><p>Measure a sample of real requests, calculate average and high-percentile usage, and update the assumptions after a pilot. Revisit the estimate whenever the prompt, model, or workflow changes.</p></div><div class="faq-item"><h3 class="faq-question">Can I compare different models with this calculator?</h3><p>Yes. Keep the workload assumptions constant, then replace the token rates or capacity assumptions for each model. Compare both total cost and whether the model meets the required quality and latency targets.</p></div>
+            <div class="faq-item"><h3 class="faq-question">How accurate is the character estimate?</h3><p>Four characters per token is a starting assumption. Language, punctuation and code affect the ratio. Check the actual prompt with the token counter for your model before relying on a tight limit.</p></div><div class="faq-item"><h3 class="faq-question">What should I use for Claude token usage pricing?</h3><p>Enter the rates that apply to the exact model, service tier, and contract you plan to use. Published prices can change, and negotiated or batch rates may differ.</p></div><div class="faq-item"><h3 class="faq-question">Should token counts be averages or maximums?</h3><p>Use representative averages for budgeting and maximums for stress testing. A useful review compares both scenarios because long-tail requests can materially raise cost.</p></div><div class="faq-item"><h3 class="faq-question">Does this result include every operating expense?</h3><p>No. The calculator includes only the fields shown on the page. Add separate allowances for engineering, observability, data storage, networking, taxes, and vendor minimums when they apply.</p></div><div class="faq-item"><h3 class="faq-question">How can I reduce estimation error?</h3><p>Measure a sample of real requests, calculate average and high-percentile usage, and update the assumptions after a pilot. Revisit the estimate whenever the prompt, model, or workflow changes.</p></div><div class="faq-item"><h3 class="faq-question">Can I compare different models with this calculator?</h3><p>Yes. Keep the workload assumptions constant, then replace the token rates or capacity assumptions for each model. Compare both total cost and whether the model meets the required quality and latency targets.</p></div>
           </div>
         </div>
       </article>
@@ -979,10 +995,51 @@
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){ clearError(); const r=optionalNumber('requests'),it=optionalNumber('inputTokens'),ot=optionalNumber('outputTokens'),ir=optionalNumber('inputRate'),or=optionalNumber('outputRate'); const input=r*it,output=r*ot,cost=input/1e6*ir+output/1e6*or; setText('mainResult',formatMoney(cost)); setText('totalTokens',formatNumber(input+output,0)); setText('inputTotal',formatNumber(input,0)); setText('outputTotal',formatNumber(output,0)); setText('perRequest',formatMoney(r?cost/r:0,'USD',6)); }
+    function calculate() {
+      clearError();
+      document.querySelectorAll(".result-panel strong, #mainResult").forEach(node => node.textContent = "—");
+
+      const costMode = byId("mode").value === "cost";
+      byId("costInputs").hidden = byId("costResults").hidden = !costMode;
+      byId("textInputs").hidden = byId("textResults").hidden = costMode;
+      setText("resultLabel", costMode ? "Estimated monthly cost" : "Estimated tokens with margin");
+      if (costMode) {
+        for (const field of byId("costInputs").querySelectorAll("input")) {
+          if (!field.validity.valid || (!field.value && !field.id.endsWith("Rate"))) {
+            return invalidate(field.id, field.labels[0].textContent + " must be between " + field.min + " and " + field.max + " in steps of " + field.step + ".");
+          }
+        }
+        const requests = optionalNumber("requests");
+        const input = requests * optionalNumber("inputTokens");
+        const output = requests * optionalNumber("outputTokens");
+        const cost = (input * optionalNumber("inputRate") + output * optionalNumber("outputRate")) / 1e6;
+        setText("mainResult", formatMoney(cost));
+        setText("totalTokens", formatNumber(input + output, 0));
+        setText("inputTotal", formatNumber(input, 0));
+        setText("outputTotal", formatNumber(output, 0));
+        setText("perRequest", requests ? formatMoney(cost / requests, "USD", 6) : "—");
+        return;
+      }
+      const messages = {"chars": "Enter a whole character count from 0 to 1,000,000,000.", "ratio": "Enter 0.1 to 20 characters per token in steps of 0.1.", "margin": "Enter a whole percentage from 0 to 200."};
+      for (const [id, message] of Object.entries(messages)) {
+        const field = byId(id);
+        if (!field.value || !field.validity.valid) return invalidate(id, message);
+      }
+      // Scale the one-decimal ratio to keep both divisions exact at whole-token boundaries.
+      const chars = byId("chars").valueAsNumber;
+      const tenths = Math.round(byId("ratio").valueAsNumber * 10);
+      const margin = byId("margin").valueAsNumber;
+      const base = Math.ceil(chars * 10 / tenths);
+      const total = Math.ceil(chars * (100 + margin) / (10 * tenths));
+      setText("mainResult", formatNumber(total, 0));
+      setText("base", formatNumber(base, 0));
+      setText("extra", formatNumber(total - base, 0));
+      setText("kilo", formatNumber(total / 1000, 2));
+      setText("charsPer", formatNumber(tenths / 10, 1));
+    }
 
     resetButton.addEventListener("click", () => {
-      document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });
+      document.querySelectorAll("input.input-control").forEach(input => { input.value = input.defaultValue; });
       clearError();
       calculate();
     });

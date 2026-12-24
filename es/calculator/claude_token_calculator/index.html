@@ -874,7 +874,7 @@ Es útil para presupuestos preliminares, límites de contexto y dimensionamiento
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <span class="formula">tokens base ≈ caracteres / caracteres por token<br>tokens con margen = tokens base × (1 + margen / 100)</span>
+            <span class="formula">tokens base ≈ caracteres / caracteres por token<br>tokens con margen ≈ caracteres × (100 + margen) / (100 × caracteres por token)</span><p>Redondeamos ambas estimaciones hacia arriba por separado. El margen añadido es la diferencia entre los dos recuentos enteros.</p>
             <h3>Qué significa el resultado</h3>
             <p>El resultado aproxima la capacidad que conviene reservar para el texto introducido.</p>
             <p>Anthropic ofrece conteo de tokens para solicitudes; úsalo cuando necesites el número exacto que procesará la API.</p>
@@ -913,7 +913,7 @@ Es útil para presupuestos preliminares, límites de contexto y dimensionamiento
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/claude_token_calculator/"><span>Claude Token Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/claude_prompt_calculator/"><span>Claude Prompt Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/claude_context_calculator/"><span>Claude Context Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/claude_chatbot_calculator/"><span>Claude Chatbot Calculator</span><span aria-hidden="true">→</span></a></div>
+            <div class="related-tools"><a class="related-link" href="/es/calculator/claude_api_cost_estimator/"><span>Estimador de coste de la API de Claude</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/claude_prompt_calculator/"><span>Calculadora de prompts de Claude</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/claude_context_calculator/"><span>Calculadora de contexto de Claude</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/claude_chatbot_calculator/"><span>Calculadora de chatbot con Claude</span><span aria-hidden="true">→</span></a></div>
           </div>
         </div>
       </article>
@@ -981,7 +981,26 @@ Es útil para presupuestos preliminares, límites de contexto y dimensionamiento
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError();const c=+byId("chars").value,r=+byId("ratio").value,m=+byId("margin").value;if(!Number.isFinite(c)||c<0||!Number.isFinite(r)||r<=0||!Number.isFinite(m)||m<0)return invalidate("chars","Introduce valores válidos; la relación debe ser mayor que cero.");const b=c/r,t=b*(1+m/100);setText("mainResult",formatNumber(Math.ceil(t),0));setText("base",formatNumber(Math.ceil(b),0));setText("extra",formatNumber(Math.ceil(t-b),0));setText("kilo",formatNumber(t/1000,2));setText("charsPer",formatNumber(r,2));}
+    function calculate() {
+      clearError();
+      document.querySelectorAll(".result-panel strong, #mainResult").forEach(node => node.textContent = "—");
+      const messages = {"chars": "Introduce un número entero de caracteres entre 0 y 1.000.000.000.", "ratio": "Introduce entre 0,1 y 20 caracteres por token en pasos de 0,1.", "margin": "Introduce un porcentaje entero entre 0 y 200."};
+      for (const [id, message] of Object.entries(messages)) {
+        const field = byId(id);
+        if (!field.value || !field.validity.valid) return invalidate(id, message);
+      }
+      // Scale the one-decimal ratio to keep both divisions exact at whole-token boundaries.
+      const chars = byId("chars").valueAsNumber;
+      const tenths = Math.round(byId("ratio").valueAsNumber * 10);
+      const margin = byId("margin").valueAsNumber;
+      const base = Math.ceil(chars * 10 / tenths);
+      const total = Math.ceil(chars * (100 + margin) / (10 * tenths));
+      setText("mainResult", formatNumber(total, 0));
+      setText("base", formatNumber(base, 0));
+      setText("extra", formatNumber(total - base, 0));
+      setText("kilo", formatNumber(total / 1000, 2));
+      setText("charsPer", formatNumber(tenths / 10, 1));
+    }
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });
