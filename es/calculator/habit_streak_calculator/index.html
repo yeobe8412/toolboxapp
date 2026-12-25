@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Calcula los días consecutivos de una racha de hábito entre una fecha de inicio y la última fecha completada." />
+  <meta name="description" content="Cuenta los días consecutivos de tu racha entre dos fechas, incluido el primer día. Consulta las semanas completas y los días que sobran." />
   <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/habit_streak_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/habit_streak_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/habit_streak_calculator/" />
@@ -12,12 +12,12 @@
   <title>Calculadora de racha de hábitos | toolbox</title>
   <meta property="og:site_name" content="toolbox" />
   <meta property="og:title" content="Calculadora de racha de hábitos | toolbox" />
-  <meta property="og:description" content="Calcula los días consecutivos de una racha de hábito entre una fecha de inicio y la última fecha completada." />
+  <meta property="og:description" content="Cuenta los días consecutivos de tu racha entre dos fechas, incluido el primer día. Consulta las semanas completas y los días que sobran." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/habit_streak_calculator/" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Calculadora de racha de hábitos | toolbox" />
-  <meta name="twitter:description" content="Calcula los días consecutivos de una racha de hábito entre una fecha de inicio y la última fecha completada." />
+  <meta name="twitter:description" content="Cuenta los días consecutivos de tu racha entre dos fechas, incluido el primer día. Consulta las semanas completas y los días que sobran." />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -34,7 +34,7 @@
         "@type": "WebApplication",
         "name": "Calculadora de racha de hábitos",
         "url": "https://www.toolboxapp.cc/es/calculator/habit_streak_calculator/",
-        "description": "Calcula los días consecutivos de una racha de hábito entre una fecha de inicio y la última fecha completada.",
+        "description": "Cuenta los días consecutivos de tu racha entre dos fechas, incluido el primer día. Consulta las semanas completas y los días que sobran.",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "browserRequirements": "Requiere JavaScript"
@@ -867,7 +867,7 @@
         <h2 class="panel-title">Fechas de la racha</h2>
 
         <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="startDate">Inicio de la racha</label><div class="input-wrap"><input class="input-control" id="startDate" type="date" value="2026-08-01" /></div></div><div class="field"><label for="endDate">Último día completado</label><div class="input-wrap"><input class="input-control" id="endDate" type="date" value="2026-08-10" /></div></div></div>
+        <div class="field-grid"><div class="field"><label for="startDate">Inicio de la racha</label><div class="input-wrap"><input class="input-control" id="startDate" type="date" min="0001-01-01" max="9999-12-31" required value="2026-08-01" /></div></div><div class="field"><label for="endDate">Último día completado</label><div class="input-wrap"><input class="input-control" id="endDate" type="date" min="0001-01-01" max="9999-12-31" required value="2026-08-10" /></div></div></div>
 
         <div class="actions">
 <button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
@@ -889,7 +889,7 @@
             
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Fecha de inicio</span><strong id="statStart">—</strong></div><div class="result-row"><span>Último día</span><strong id="statEnd">—</strong></div><div class="result-row"><span>Semanas equivalentes</span><strong id="statWeeks">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Fecha de inicio</span><strong id="statStart">—</strong></div><div class="result-row"><span>Último día</span><strong id="statEnd">—</strong></div><div class="result-row"><span>Semanas equivalentes</span><strong id="decimalWeeks">—</strong></div><div class="result-row"><span>Semanas y días</span><strong id="statWeeks">—</strong></div></div>
           </div>
         </div>
       </div>
@@ -934,7 +934,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> inicio el 3 de agosto y último día completado el 17 de agosto.</p><p><strong>Cálculo:</strong> diferencia entre fechas = 14 días; al contar ambos extremos, 14 + 1 = 15.</p><p><strong>Resultado:</strong> racha de 15 días.</p>
+            <p><strong>Datos:</strong> inicio el 3 de agosto y último día completado el 17 de agosto.</p><p><strong>Cálculo:</strong> diferencia entre fechas = 14 días; al contar ambos extremos, 14 + 1 = 15.</p><p><strong>Resultado:</strong> racha de 15 días, es decir, 2 semanas y 1 día.</p>
           </div>
         </div>
       </article>
@@ -958,7 +958,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/daily_habit_calculator/"><span>Daily Habit Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/weekly_habit_calculator/"><span>Weekly Habit Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/monthly_habit_calculator/"><span>Monthly Habit Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/daily_routine_calculator/"><span>Daily Routine Calculator</span><span aria-hidden="true">→</span></a></div>
+            <div class="related-tools"><a class="related-link" href="/es/calculator/daily_habit_calculator/"><span>Hábitos diarios</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/weekly_habit_calculator/"><span>Hábitos semanales</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/monthly_habit_calculator/"><span>Hábitos mensuales</span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/daily_routine_calculator/"><span>Rutina diaria</span><span aria-hidden="true">→</span></a></div>
           </div>
         </div>
       </article>
@@ -1026,7 +1026,29 @@
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError();const s=byId("startDate").value,e=byId("endDate").value;if(!s)return invalidate("startDate","Selecciona la fecha de inicio.");if(!e)return invalidate("endDate","Selecciona la última fecha completada.");const start=new Date(s+"T00:00:00Z"),end=new Date(e+"T00:00:00Z");if(end<start)return invalidate("endDate","La última fecha no puede ser anterior al inicio.");const days=Math.round((end-start)/86400000)+1;setText("mainResult",formatNumber(days,0));setText("statStart",new Intl.DateTimeFormat("es-ES",{dateStyle:"medium",timeZone:"UTC"}).format(start));setText("statEnd",new Intl.DateTimeFormat("es-ES",{dateStyle:"medium",timeZone:"UTC"}).format(end));setText("statWeeks",formatNumber(days/7,2));}
+    function calculate() {
+      clearError();
+      for (const id of ["mainResult", "statStart", "statEnd", "decimalWeeks", "statWeeks"]) setText(id, "—");
+      setText("resultLabel", "Días consecutivos");
+      const start = byId("startDate"), end = byId("endDate");
+      if (!start.validity.valid) return invalidate("startDate", "Selecciona una fecha de inicio válida entre los años 1 y 9999.");
+      if (!end.validity.valid) return invalidate("endDate", "Selecciona una fecha final válida entre los años 1 y 9999.");
+      if (end.valueAsNumber < start.valueAsNumber)
+        return invalidate("endDate", "La última fecha no puede ser anterior al inicio.");
+      // Date inputs use UTC midnight, so daylight saving changes do not affect the count.
+      const days = (end.valueAsNumber - start.valueAsNumber) / 86400000 + 1;
+      const weeks = Math.floor(days / 7), rest = days % 7;
+      const date = new Intl.DateTimeFormat("es-ES", {dateStyle: "medium", timeZone: "UTC"});
+      setText("mainResult", formatNumber(days, 0));
+      setText("resultLabel", days === 1 ? "día" : "días consecutivos");
+      setText("statStart", date.format(start.valueAsNumber));
+      setText("statEnd", date.format(end.valueAsNumber));
+      setText("decimalWeeks", formatNumber(days / 7, 2));
+      const parts = [];
+      if (weeks) parts.push(formatNumber(weeks, 0) + (weeks === 1 ? " semana" : " semanas"));
+      if (rest) parts.push(rest + (rest === 1 ? " día" : " días"));
+      setText("statWeeks", parts.join(" y "));
+    }
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

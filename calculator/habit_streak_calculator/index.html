@@ -4,7 +4,7 @@
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3030226322885854" crossorigin="anonymous"></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="The Habit Streak Calculator provides a transparent calculation of habit streak from a consistent set of inputs. It helps users check the arithmetic, compare scenarios, and understand which assumptions have the greatest effect on the result." />
+  <meta name="description" content="Check your daily habit log for inconsistent streaks. Calculate your completion rate, progress toward a total of successful days and days left to reach your goal." />
   <link rel="canonical" href="https://www.toolboxapp.cc/calculator/habit_streak_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/habit_streak_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/habit_streak_calculator/" />
@@ -13,12 +13,12 @@
   <title>Habit Streak Calculator | toolbox</title>
   <meta property="og:site_name" content="toolbox" />
   <meta property="og:title" content="Habit Streak Calculator | toolbox" />
-  <meta property="og:description" content="The Habit Streak Calculator provides a transparent calculation of habit streak from a consistent set of inputs. It helps users check the arithmetic, compare scenarios, and understand which assumptions have the greatest effect on the result." />
+  <meta property="og:description" content="Check your daily habit log for inconsistent streaks. Calculate your completion rate, progress toward a total of successful days and days left to reach your goal." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.toolboxapp.cc/calculator/habit_streak_calculator/" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Habit Streak Calculator | toolbox" />
-  <meta name="twitter:description" content="The Habit Streak Calculator provides a transparent calculation of habit streak from a consistent set of inputs. It helps users check the arithmetic, compare scenarios, and understand which assumptions have the greatest effect on the result." />
+  <meta name="twitter:description" content="Check your daily habit log for inconsistent streaks. Calculate your completion rate, progress toward a total of successful days and days left to reach your goal." />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -35,7 +35,7 @@
         "@type": "WebApplication",
         "name": "Habit Streak Calculator",
         "url": "https://www.toolboxapp.cc/calculator/habit_streak_calculator/",
-        "description": "The Habit Streak Calculator provides a transparent calculation of habit streak from a consistent set of inputs. It helps users check the arithmetic, compare scenarios, and understand which assumptions have the greatest effect on the result.",
+        "description": "Check your daily habit log for inconsistent streaks. Calculate your completion rate, progress toward a total of successful days and days left to reach your goal.",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "browserRequirements": "Requires JavaScript"
@@ -43,7 +43,7 @@
     ]
   }
   </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does the Habit Streak Calculator tell me?","acceptedAnswer":{"@type":"Answer","text":"It converts the entered assumptions into a consistent estimate of habit streak. The result is most useful for comparison and planning when every input covers the same scope."}},{"@type":"Question","name":"Which input definitions matter most for this habit streak calculation?","acceptedAnswer":{"@type":"Answer","text":"Define what counts as success, the cadence, grace rules, and the evaluation period before entering data. Differences in timing, rounding, attribution, fee schedules, eligibility rules, or data definitions can materially change the answer."}},{"@type":"Question","name":"What is the most important limitation of this habit streak result?","acceptedAnswer":{"@type":"Answer","text":"A streak rewards continuity; completion rate provides context when one missed day resets the streak. Recalculate when the underlying inputs change, and use source records rather than memory for material decisions."}},{"@type":"Question","name":"What is the right way to compare two habit streak scenarios?","acceptedAnswer":{"@type":"Answer","text":"For a reliable comparison, keep the formula basis—Current streak = Consecutive successful periods ending today—constant, change only the assumption being tested, and record both the absolute and percentage difference."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does a missed day erase my progress?", "acceptedAnswer": {"@type": "Answer", "text": "It resets your current streak to zero. Earlier successes still count toward the total, and your longest run stays on record."}}, {"@type": "Question", "name": "Can I enter a goal below my completed days?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Progress stops at 100% and the remaining count is zero."}}, {"@type": "Question", "name": "Why is my longest streak rejected?", "acceptedAnswer": {"@type": "Answer", "text": "A missed day separates two runs. For example, with only one missed day, 12 successes cannot fit into two runs of at most five days."}}, {"@type": "Question", "name": "Can the calculator find my streak from the totals alone?", "acceptedAnswer": {"@type": "Answer", "text": "No. Four successes in five days could mean a current streak of zero or four, depending on when you missed. Check the order in your log."}}]}</script>
 
   <style>
     :root {
@@ -811,7 +811,7 @@
       <button class="favorite-button" id="favoriteButton" type="button" aria-label="Add Habit Streak Calculator to favorites" aria-pressed="false">☆</button>
     </div>
     <p class="intro">
-      The Habit Streak Calculator provides a transparent calculation of habit streak from a consistent set of inputs. It helps users check the arithmetic, compare scenarios, and understand which assumptions have the greatest effect on the result.
+      Check your daily habit log for inconsistent streaks. Calculate your completion rate, progress toward a total of successful days and days left to reach your goal.
     </p>
     <noscript>
       <p class="noscript-notice">This calculator requires JavaScript to update results. Enable JavaScript in your browser, then reload this page.</p>
@@ -822,12 +822,12 @@
         <h2 class="panel-title">Calculator inputs</h2>
 
         <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="input1">Tracked days</label><div class="input-wrap"><input class="input-control" id="input1" type="number" value="45" step="any"><span class="suffix">days</span></div></div>
-<div class="field"><label for="input2">Successful days</label><div class="input-wrap"><input class="input-control" id="input2" type="number" value="36" step="any"><span class="suffix">days</span></div></div>
-<div class="field"><label for="input3">Current streak</label><div class="input-wrap"><input class="input-control" id="input3" type="number" value="12" step="any"><span class="suffix">days</span></div></div>
-<div class="field"><label for="input4">Longest streak</label><div class="input-wrap"><input class="input-control" id="input4" type="number" value="18" step="any"><span class="suffix">days</span></div></div>
-<div class="field"><label for="input5">Target days</label><div class="input-wrap"><input class="input-control" id="input5" type="number" value="66" step="any"><span class="suffix">days</span></div></div>
-<div class="field"><label for="input6">Missed days</label><div class="input-wrap"><input class="input-control" id="input6" type="number" value="9" step="any"><span class="suffix">days</span></div></div></div>
+        <div class="field-grid"><div class="field"><label for="input1">Tracked days</label><div class="input-wrap"><input class="input-control" id="input1" type="number" value="45" step="1" min="1" max="100000" required><span class="suffix">days</span></div></div>
+<div class="field"><label for="input2">Successful days</label><div class="input-wrap"><input class="input-control" id="input2" type="number" value="36" step="1" min="0" max="100000" required><span class="suffix">days</span></div></div>
+<div class="field"><label for="input3">Current streak</label><div class="input-wrap"><input class="input-control" id="input3" type="number" value="12" step="1" min="0" max="100000" required><span class="suffix">days</span></div></div>
+<div class="field"><label for="input4">Longest streak</label><div class="input-wrap"><input class="input-control" id="input4" type="number" value="18" step="1" min="0" max="100000" required><span class="suffix">days</span></div></div>
+<div class="field"><label for="input5">Target successful days</label><div class="input-wrap"><input class="input-control" id="input5" type="number" value="66" step="1" min="1" max="100000" required><span class="suffix">days</span></div></div>
+<div class="field"><label for="input6">Missed days</label><div class="input-wrap"><input class="input-control" id="input6" type="number" value="9" step="1" min="0" max="100000" required><span class="suffix">days</span></div></div></div>
 
         <div class="actions">
 <button class="button button-secondary" id="resetButton" type="button">Reset</button>
@@ -845,23 +845,23 @@
           <div class="result-main">
           <div class="result-eyebrow">Result</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Calculated result</div>
+          <div class="result-label" id="resultLabel">Current streak</div>
             
       
       
       <p class="result-sub" id="summary">Enter your values and calculate.</p>
       <p class="interpretation" id="interpretation">A practical recommendation will appear here.</p>
       <div class="meter"><div id="meterFill"></div></div>
+          </div>
+          <div class="result-details">
       <div class="result-breakdown">
         <div class="result-row"><span>Success rate</span><strong id="s1">—</strong></div>
         <div class="result-row"><span>Goal progress</span><strong id="s2">—</strong></div>
-        <div class="result-row"><span>30-day forecast</span><strong id="s3">—</strong></div>
-        <div class="result-row"><span>Status</span><strong id="s4">—</strong></div>
+        <div class="result-row"><span>Successful days still needed</span><strong id="s3">—</strong></div>
+        <div class="result-row"><span>Days to beat your best</span><strong id="s4">—</strong></div>
       </div>
     
-          </div>
-          <div class="result-details">
-            <div class="result-breakdown"></div>
+
           </div>
         </div>
       </div>
@@ -879,7 +879,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <ol><li>Choose one reporting period, cohort, currency, and unit system before entering values.</li><li>Enter the required figures for Habit Streak Calculator. Define what counts as success, the cadence, grace rules, and the evaluation period before entering data.</li><li>Review the primary result, then inspect the supporting values rather than relying on the headline number alone.</li><li>Change one assumption at a time to compare a conservative, base, and optimistic case.</li><li>Save the input definitions with the result so the calculation can be reproduced later.</li></ol>
+            <ol><li>Pick a stretch of calendar days ending today. Enter the total number of days, how many you completed and how many you missed.</li><li>Count back from today to the first missed day to get your current streak. If you missed today, enter zero.</li><li>Enter the longest run within the same period, including the current run. Set a goal for total successful days, even if they are not consecutive.</li></ol>
           </div>
         </div>
       </article>
@@ -891,10 +891,9 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <div class="formula">Current streak = Consecutive successful periods ending today; completion rate (%) = successful periods ÷ planned periods × 100</div><p>Use consistent periods and units throughout the calculation. When rates are entered as percentages, convert them to decimals for arithmetic unless the interface performs that conversion automatically.</p>
-            <h3>What the result means</h3>
-            <p>It converts the entered assumptions into a consistent estimate of habit streak. The result is most useful for comparison and planning when every input covers the same scope.</p>
-            <p>A streak rewards continuity; completion rate provides context when one missed day resets the streak. Recalculate when the underlying inputs change, and use source records rather than memory for material decisions.</p>
+            <div class="formula">Success rate = successful days ÷ tracked days × 100</div>
+            <p>Goal progress divides successful days by your target and stops at 100%. Each missed day breaks a streak but leaves your completed days intact.</p>
+            <p>To beat your best, complete one more day than your longest run. Subtract the current streak from that new record to see how many uninterrupted days you need.</p>
           </div>
         </div>
       </article>
@@ -906,8 +905,8 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <p>Completing a habit on each of the last 18 days gives an 18-day streak; 26 completions in 30 planned days is an 86.7% completion rate.</p>
-<p>The example illustrates the mechanics only. Replace every example value with data that reflects the user’s actual period, account, policy, or scenario.</p>
+            <p>In 45 days you read on 36 and missed 9. Your success rate is 36 ÷ 45 = 80%. With a goal of 66 reading days, you need another 30.</p>
+            <p>Your current streak is 12 days. If your longest run was 18, seven more days in a row will set a record of 19.</p>
           </div>
         </div>
       </article>
@@ -919,10 +918,10 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">What does the Habit Streak Calculator tell me?</h3><p>It converts the entered assumptions into a consistent estimate of habit streak. The result is most useful for comparison and planning when every input covers the same scope.</p></div>
-<div class="faq-item"><h3 class="faq-question">Which input definitions matter most for this habit streak calculation?</h3><p>Define what counts as success, the cadence, grace rules, and the evaluation period before entering data. Differences in timing, rounding, attribution, fee schedules, eligibility rules, or data definitions can materially change the answer.</p></div>
-<div class="faq-item"><h3 class="faq-question">What is the most important limitation of this habit streak result?</h3><p>A streak rewards continuity; completion rate provides context when one missed day resets the streak. Recalculate when the underlying inputs change, and use source records rather than memory for material decisions.</p></div>
-<div class="faq-item"><h3 class="faq-question">What is the right way to compare two habit streak scenarios?</h3><p>For a reliable comparison, keep the formula basis—Current streak = Consecutive successful periods ending today—constant, change only the assumption being tested, and record both the absolute and percentage difference.</p></div>
+            <div class="faq-item"><h3 class="faq-question">Does a missed day erase my progress?</h3><p>It resets your current streak to zero. Earlier successes still count toward the total, and your longest run stays on record.</p></div>
+<div class="faq-item"><h3 class="faq-question">Can I enter a goal below my completed days?</h3><p>Yes. Progress stops at 100% and the remaining count is zero.</p></div>
+<div class="faq-item"><h3 class="faq-question">Why is my longest streak rejected?</h3><p>A missed day separates two runs. For example, with only one missed day, 12 successes cannot fit into two runs of at most five days.</p></div>
+<div class="faq-item"><h3 class="faq-question">Can the calculator find my streak from the totals alone?</h3><p>No. Four successes in five days could mean a current streak of zero or four, depending on when you missed. Check the order in your log.</p></div>
           </div>
         </div>
       </article>
@@ -1005,42 +1004,40 @@
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    let legacyCalculate;
-{
-function el(id){return document.getElementById(id)}
-function num(id){let e=el(id);let v=parseFloat(e?e.value:0);return isFinite(v)?v:0}
-function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
-function money(v){let sign=v<0?'-':'';v=Math.abs(v);return sign+'$'+v.toLocaleString(undefined,{maximumFractionDigits:0})}
-function pct(v){return (isFinite(v)?v:0).toFixed(2)+'%'}
-function setText(id,v){if(el(id))el(id).textContent=v}
-function meter(v){if(el('meterFill'))el('meterFill').style.width=clamp(v,0,100)+'%'}
-function rating(score){if(score>=85)return 'Excellent'; if(score>=70)return 'Good'; if(score>=50)return 'Average'; return 'Needs Improvement'}
-function resetCalculator(){document.querySelectorAll('input').forEach(i=>i.value=i.defaultValue);document.querySelectorAll('select').forEach(s=>s.selectedIndex=0);calc()}
-function finish(main,summary,interp,score,a,b,c,d){setText('mainResult',main);setText('summary',summary);setText('interpretation',interp);meter(score);setText('s1',a);setText('s2',b);setText('s3',c);setText('s4',d)}
-
-function calc(){
-  let tracked=num('input1'), success=num('input2'), current=num('input3'), longest=num('input4'), target=num('input5'), misses=num('input6');
-  tracked=Math.max(1,tracked); target=Math.max(1,target);
-  let rate=success/tracked*100;
-  let progress=clamp(success/target*100,0,100);
-  let consistency=clamp(rate*0.65 + Math.min(30,current*1.2) + Math.min(10,longest/10) - misses*1.5,0,100);
-  let forecast30=clamp(rate + current*0.5 - misses,0,100);
-  let status=rating(consistency);
-  finish(
-    current+' days',
-    'Your habit success rate is '+pct(rate)+' with '+success+' successful days out of '+tracked+'.',
-    consistency>=75?'Your habit is stable. Keep the streak easy to repeat and protect the cue.':consistency>=50?'Consistency is developing. Reduce friction and recover quickly after missed days.':'The habit is fragile. Lower the difficulty and focus on a minimum daily version.',
-    consistency,
-    pct(rate)+' success',
-    pct(progress)+' goal progress',
-    pct(forecast30)+' 30-day forecast',
-    status
-  );
-}
-
-legacyCalculate = calc;
-}
-function calculate() { legacyCalculate(); }
+    function calculate() {
+      clearError();
+      for (const id of ["mainResult", "s1", "s2", "s3", "s4"]) setText(id, "—");
+      setText("summary", "");
+      setText("interpretation", "");
+      byId("meterFill").style.width = "0%";
+      const fields = [1, 2, 3, 4, 5, 6].map(i => byId("input" + i));
+      for (const field of fields) {
+        if (!field.validity.valid || !Number.isInteger(field.valueAsNumber))
+          return invalidate(field.id, "Enter a whole number from " + field.min + " to 100,000 for " + field.labels[0].textContent.toLowerCase() + ".");
+      }
+      const [tracked, success, current, longest, target, missed] = fields.map(field => field.valueAsNumber);
+      if (success > tracked) return invalidate("input2", "Successful days cannot exceed tracked days.");
+      if (success + missed !== tracked) return invalidate("input6", "For these totals, missed days should be " + (tracked - success) + ".");
+      if (current > success || (!missed && current !== success))
+        return invalidate("input3", "Check the current streak. With no missed days it must equal all successful days.");
+      if (longest < current || longest > success)
+        return invalidate("input4", "The longest streak must be between the current streak and the number of successful days.");
+      // Before the final run, each missed day closes one run (possibly empty).
+      const earlier = success - current;
+      if (earlier > missed * longest || (current < longest && earlier < longest))
+        return invalidate("input4", "These streaks cannot fit your log. Check the longest run and the number of missed days.");
+      const days = n => formatNumber(n, 0) + (n === 1 ? " day" : " days");
+      const progress = Math.min(100, success * 100 / target);
+      const percent = n => n < 100 && n >= 99.995 ? "<100%" : formatPercent(n);
+      setText("mainResult", days(current));
+      setText("summary", success + " of " + tracked + " days completed.");
+      setText("interpretation", success >= target ? "Total goal reached." : "Goal: " + days(target) + " in total, including past successes.");
+      byId("meterFill").style.width = progress + "%";
+      setText("s1", percent(success * 100 / tracked));
+      setText("s2", percent(progress));
+      setText("s3", days(Math.max(0, target - success)));
+      setText("s4", days(longest + 1 - current));
+    }
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });
