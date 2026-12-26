@@ -609,6 +609,13 @@
       return value.trim().toLowerCase();
     }
 
+    function searchKey(value) {
+      return normalize(value).replace(/ä/g, "ae").replace(/ö/g, "oe")
+        .replace(/ü/g, "ue").replace(/ß/g, "ss").replace(/[\s‐‑–—-]+/g, " ");
+    }
+
+    const searchNames = tools.map(tool => searchKey(tool.name));
+
     function escapeHtml(value) {
       return value.replace(/[&<>"']/g, character => ({
         "&": "&amp;",
@@ -682,8 +689,10 @@
         return;
       }
 
-      currentMatches = tools.filter(tool =>
-        tool.name.toLowerCase().includes(query)
+      const terms = searchKey(query).split(" ").filter(Boolean);
+      currentMatches = tools.filter((tool, index) =>
+        tool.name.toLowerCase().includes(query) ||
+        (terms.length > 0 && terms.every(term => searchNames[index].includes(term)))
       );
 
       if (currentMatches.length === 0) {

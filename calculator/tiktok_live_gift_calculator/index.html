@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="The TikTok Live Gift Calculator estimates a creator’s net value from LIVE gifts by converting received coins or gift value through user-defined conversion " />
+  <meta name="description" content="Estimate TikTok LIVE gift earnings in USD. Enter the coin total, your value per coin and creator share to see the payout, deductions and earnings per coin." />
   <link rel="canonical" href="https://www.toolboxapp.cc/calculator/tiktok_live_gift_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/tiktok_live_gift_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/tiktok_live_gift_calculator/" />
@@ -12,12 +12,12 @@
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3030226322885854" crossorigin="anonymous"></script>
   <meta property="og:site_name" content="toolbox" />
   <meta property="og:title" content="TikTok Live Gift Calculator" />
-  <meta property="og:description" content="The TikTok Live Gift Calculator estimates a creator’s net value from LIVE gifts by converting received coins or gift value through user-defined conversion " />
+  <meta property="og:description" content="Estimate TikTok LIVE gift earnings in USD. Enter the coin total, your value per coin and creator share to see the payout, deductions and earnings per coin." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.toolboxapp.cc/calculator/tiktok_live_gift_calculator/" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="TikTok Live Gift Calculator" />
-  <meta name="twitter:description" content="The TikTok Live Gift Calculator estimates a creator’s net value from LIVE gifts by converting received coins or gift value through user-defined conversion " />
+  <meta name="twitter:description" content="Estimate TikTok LIVE gift earnings in USD. Enter the coin total, your value per coin and creator share to see the payout, deductions and earnings per coin." />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -34,7 +34,7 @@
         "@type": "WebApplication",
         "name": "TikTok Live Gift Calculator",
         "url": "https://www.toolboxapp.cc/calculator/tiktok_live_gift_calculator/",
-        "description": "The TikTok Live Gift Calculator estimates a creator’s net value from LIVE gifts by converting received coins or gift value through user-defined conversion ",
+        "description": "Estimate TikTok LIVE gift earnings in USD. Enter the coin total, your value per coin and creator share to see the payout, deductions and earnings per coin.",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "browserRequirements": "Requires JavaScript"
@@ -820,7 +820,7 @@
         <h2 class="panel-title">Calculator inputs</h2>
 
         <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="coins">Coins represented by gifts</label><div class="input-wrap"><input class="input-control" id="coins" type="number" value="50000" min="0" max="10000000000" step="1" inputmode="decimal"><span class="suffix">coins</span></div></div><div class="field"><label for="coinValue">Estimated value per coin</label><div class="input-wrap"><input class="input-control" id="coinValue" type="number" value="0.01" min="0" max="100" step="0.0001" inputmode="decimal"><span class="suffix">USD</span></div></div><div class="field"><label for="share">Creator share</label><div class="input-wrap"><input class="input-control" id="share" type="number" value="50" min="0" max="100" step="0.1" inputmode="decimal"><span class="suffix">%</span></div></div></div>
+        <div class="field-grid"><div class="field"><label for="coins">Coins represented by gifts</label><div class="input-wrap"><input class="input-control" id="coins" type="number" required value="50000" min="0" max="10000000000" step="1" inputmode="numeric"><span class="suffix">coins</span></div></div><div class="field"><label for="coinValue">Estimated value per coin</label><div class="input-wrap"><input class="input-control" id="coinValue" type="number" required value="0.01" min="0" max="100" step="0.0001" inputmode="decimal"><span class="suffix">USD</span></div></div><div class="field"><label for="share">Creator share</label><div class="input-wrap"><input class="input-control" id="share" type="number" required value="50" min="0" max="100" step="0.1" inputmode="decimal"><span class="suffix">%</span></div></div></div>
 
         <div class="actions">
 <button class="button button-secondary" id="resetButton" type="button">Reset</button>
@@ -842,7 +842,7 @@
             
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Estimated viewer value</span><strong id="viewerValue">—</strong></div><div class="result-row"><span>Estimated platform/other share</span><strong id="platformShare">—</strong></div><div class="result-row"><span>Creator value per coin</span><strong id="netPerCoin">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Estimated viewer value</span><strong id="viewerValue">—</strong></div><div class="result-row"><span>Remaining gift value</span><strong id="platformShare">—</strong></div><div class="result-row"><span>Creator value per coin</span><strong id="netPerCoin">—</strong></div></div>
           </div>
         </div>
       </div>
@@ -872,7 +872,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <span class="formula">Creator proceeds = Gift coins × Value per coin × (Creator share % ÷ 100)</span><p><strong>Variables:</strong> Use the values and units entered above. Percentages are converted to decimals in the calculation.</p>
+            <span class="formula">Creator proceeds = Gift coins × Value per coin × (Creator share % ÷ 100)</span><p><strong>Variables:</strong> Enter the coin value in USD to four decimal places. The calculator rounds the gross value and payout to cents, then subtracts the payout from the gross value to show the remainder. The per-coin figure uses the unrounded rate.</p>
             <h3>What the result means</h3>
             <p>The main result estimates the creator portion of the modeled gift value.</p>
             <p>Use documented account data where available because coin pricing and conversion mechanics may differ.</p>
@@ -967,10 +967,6 @@
     const errorMessage = document.getElementById("errorMessage");
     const byId = id => document.getElementById(id);
     const finite = value => Number.isFinite(Number(value));
-    const optionalNumber = (id, fallback = 0) => {
-      const value = byId(id)?.value.trim();
-      return value === "" ? fallback : Number(value);
-    };
     const formatNumber = (value, digits = 2) => Number(value).toLocaleString("en-US", { maximumFractionDigits: digits });
     const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("en-US", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
     const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
@@ -979,7 +975,30 @@
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){ clearError(); const coins=optionalNumber('coins'),cv=optionalNumber('coinValue'),share=optionalNumber('share'); if(coins<0)return invalidate('coins','Coins cannot be negative.'); if(cv<0)return invalidate('coinValue','Coin value cannot be negative.'); if(share<0||share>100)return invalidate('share','Creator share must be between 0% and 100%.'); const gross=coins*cv, net=gross*share/100; setText('mainResult',formatMoney(net)); setText('viewerValue',formatMoney(gross)); setText('platformShare',formatMoney(gross-net)); setText('netPerCoin',formatMoney(coins?net/coins:0,'USD',6)); }
+    function calculate() {
+      clearError();
+      const fields = [
+        ['coins', 'Enter a whole number of coins from 0 to 10,000,000,000.'],
+        ['coinValue', 'Enter a coin value from $0 to $100 with up to four decimal places.'],
+        ['share', 'Enter a creator share from 0 to 100% with up to one decimal place.']
+      ];
+      for (const [id, message] of fields) {
+        const input = byId(id);
+        if (!input.validity.valid || !Number.isFinite(input.valueAsNumber)) {
+          ['mainResult', 'viewerValue', 'platformShare', 'netPerCoin'].forEach(key => setText(key, '—'));
+          return invalidate(id, message);
+        }
+      }
+      const [coins, value, share] = fields.map(([id]) => byId(id).valueAsNumber);
+      // Keep ten-thousandths of a dollar and tenths of a percent exact through rounding.
+      const units = BigInt(coins) * BigInt(Math.round(value * 10000));
+      const grossCents = Number((units + 50n) / 100n);
+      const netCents = Number((units * BigInt(Math.round(share * 10)) + 50000n) / 100000n);
+      setText('mainResult', formatMoney(netCents / 100));
+      setText('viewerValue', formatMoney(grossCents / 100));
+      setText('platformShare', formatMoney((grossCents - netCents) / 100));
+      setText('netPerCoin', formatMoney(value * share / 100, 'USD', 7));
+    }
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });
