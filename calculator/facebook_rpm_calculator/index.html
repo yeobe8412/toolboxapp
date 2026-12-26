@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="The Facebook RPM Calculator expresses attributed revenue for every thousand impressions. Publishers, creators, and marketers can use it to normalize earnings across content or campaigns that generated different amounts of exposure." />
+  <meta name="description" content="Calculate Facebook revenue per 1,000 impressions (RPM) from your earnings and impression count. See earnings per impression and per million impressions in USD." />
   <link rel="canonical" href="https://www.toolboxapp.cc/calculator/facebook_rpm_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/facebook_rpm_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/facebook_rpm_calculator/" />
@@ -11,12 +11,12 @@
   <title>Facebook RPM Calculator | toolbox</title>
   <meta property="og:site_name" content="toolbox" />
   <meta property="og:title" content="Facebook RPM Calculator | toolbox" />
-  <meta property="og:description" content="The Facebook RPM Calculator expresses attributed revenue for every thousand impressions. Publishers, creators, and marketers can use it to normalize earnings across content or campaigns that generated different amounts of exposure." />
+  <meta property="og:description" content="Calculate Facebook revenue per 1,000 impressions (RPM) from your earnings and impression count. See earnings per impression and per million impressions in USD." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.toolboxapp.cc/calculator/facebook_rpm_calculator/" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Facebook RPM Calculator | toolbox" />
-  <meta name="twitter:description" content="The Facebook RPM Calculator expresses attributed revenue for every thousand impressions. Publishers, creators, and marketers can use it to normalize earnings across content or campaigns that generated different amounts of exposure." />
+  <meta name="twitter:description" content="Calculate Facebook revenue per 1,000 impressions (RPM) from your earnings and impression count. See earnings per impression and per million impressions in USD." />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -33,7 +33,7 @@
         "@type": "WebApplication",
         "name": "Facebook RPM Calculator",
         "url": "https://www.toolboxapp.cc/calculator/facebook_rpm_calculator/",
-        "description": "The Facebook RPM Calculator expresses attributed revenue for every thousand impressions. Publishers, creators, and marketers can use it to normalize earnings across content or campaigns that generated different amounts of exposure.",
+        "description": "Calculate Facebook revenue per 1,000 impressions (RPM) from your earnings and impression count. See earnings per impression and per million impressions in USD.",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "browserRequirements": "Requires JavaScript"
@@ -819,7 +819,7 @@
         <h2 class="panel-title">Revenue and delivery</h2>
 
         <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><label class="field" for="revenue"><span class="field-label">Attributed revenue</span><div class="input-wrap"><input class="input-control" id="revenue" type="number" value="3275" min="0" max="1000000000" step="0.01" inputmode="decimal" /><span class="unit">USD</span></div></label><label class="field" for="impressions"><span class="field-label">Impressions</span><div class="input-wrap"><input class="input-control" id="impressions" type="number" value="655000" min="0" max="1000000000000" step="1" inputmode="decimal" /><span class="unit">displays</span></div></label></div>
+        <div class="field-grid"><label class="field" for="revenue"><span class="field-label">Attributed revenue</span><div class="input-wrap"><input class="input-control" id="revenue" type="number" required value="3275" min="0" max="1000000000" step="0.01" inputmode="decimal" /><span class="unit">USD</span></div></label><label class="field" for="impressions"><span class="field-label">Impressions</span><div class="input-wrap"><input class="input-control" id="impressions" type="number" required value="655000" min="1" max="1000000000000" step="1" inputmode="numeric" /><span class="unit">count</span></div></label></div>
 
         <div class="actions">
 <button class="button button-secondary" id="resetButton" type="button">Reset</button>
@@ -859,7 +859,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <h3>1. Enter revenue attributed to the selected</h3><p>Enter revenue attributed to the selected Facebook content or campaign.</p><h3>2. Enter impressions for the same content,</h3><p>Enter impressions for the same content, attribution approach, and reporting window.</p><h3>3. Review RPM, revenue per individual impression,</h3><p>Review RPM, revenue per individual impression, and the million-impression equivalent.</p><h3>4. Compare RPM with CPM and other</h3><p>Compare RPM with CPM and other costs to assess whether monetization covers delivery expense.</p>
+            <h3>1. Choose a reporting period</h3><p>Enter revenue attributed to the selected Facebook content or campaign.</p><h3>2. Match the impressions</h3><p>Enter impressions for the same content, attribution approach, and reporting window.</p><h3>3. Check the three rates</h3><p>Review RPM, revenue per individual impression, and the million-impression equivalent.</p><h3>4. Compare revenue and cost</h3><p>Compare RPM with CPM and other costs to assess whether monetization covers delivery expense.</p>
           </div>
         </div>
       </article>
@@ -978,7 +978,25 @@
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){ clearError(); const r=optionalNumber('revenue'), i=optionalNumber('impressions'); if(r<0)return invalidate('revenue','Attributed revenue cannot be negative.'); if(i<=0)return invalidate('impressions','Impressions must be greater than zero.'); const rpm=r/i*1000; setText('mainResult',formatMoney(rpm)); setText('perimp',formatMoney(r/i,'USD',4)); setText('perMillion',formatMoney(r/i*1000000)); }
+    function calculate() {
+      clearError();
+      const fields = [
+        ["revenue", "Enter revenue in USD within the allowed range."],
+        ["impressions", "Enter a whole number of impressions greater than zero."]
+      ];
+      for (const [id, message] of fields) {
+        const input = byId(id);
+        if (!input.validity.valid || !Number.isFinite(input.valueAsNumber)) {
+          ["mainResult","perimp","perMillion"].forEach(key => setText(key, "—"));
+          return invalidate(id, message);
+        }
+      }
+      const [revenue, impressions] = fields.map(([id]) => byId(id).valueAsNumber);
+      const rpm = revenue / impressions * 1000;
+      setText("mainResult", formatMoney(rpm));
+      setText("perimp", formatMoney(revenue / impressions, "USD", 4));
+      setText("perMillion", formatMoney(rpm * 1000));
+    }
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Estima el coste total y el coste medio por unidad de los envíos de Amazon a partir de tus propios costes de transporte y preparación." />
+  <meta name="description" content="Calcula cuánto cuesta enviar pedidos de Amazon. Desglosa transporte, preparación y recargos en euros y compara el coste por unidad y por pedido." />
   <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/amazon_shipping_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/amazon_shipping_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/amazon_shipping_calculator/" />
@@ -12,12 +12,12 @@
   <title>Calculadora de envíos de Amazon | toolbox</title>
   <meta property="og:site_name" content="toolbox" />
   <meta property="og:title" content="Calculadora de envíos de Amazon | toolbox" />
-  <meta property="og:description" content="Estima el coste total y el coste medio por unidad de los envíos de Amazon a partir de tus propios costes de transporte y preparación." />
+  <meta property="og:description" content="Calcula cuánto cuesta enviar pedidos de Amazon. Desglosa transporte, preparación y recargos en euros y compara el coste por unidad y por pedido." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/amazon_shipping_calculator/" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Calculadora de envíos de Amazon | toolbox" />
-  <meta name="twitter:description" content="Estima el coste total y el coste medio por unidad de los envíos de Amazon a partir de tus propios costes de transporte y preparación." />
+  <meta name="twitter:description" content="Calcula cuánto cuesta enviar pedidos de Amazon. Desglosa transporte, preparación y recargos en euros y compara el coste por unidad y por pedido." />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -34,7 +34,7 @@
         "@type": "WebApplication",
         "name": "Calculadora de envíos de Amazon",
         "url": "https://www.toolboxapp.cc/es/calculator/amazon_shipping_calculator/",
-        "description": "Estima el coste total y el coste medio por unidad de los envíos de Amazon a partir de tus propios costes de transporte y preparación.",
+        "description": "Calcula cuánto cuesta enviar pedidos de Amazon. Desglosa transporte, preparación y recargos en euros y compara el coste por unidad y por pedido.",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "browserRequirements": "Requiere JavaScript"
@@ -867,7 +867,7 @@
         <h2 class="panel-title">Introduce los datos</h2>
 
         <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="units">Unidades enviadas</label><div class="input-wrap"><input class="input-control" id="units" type="number" value="240" min="1" max="100000000" step="1" /></div></div><div class="field"><label for="orders">Pedidos</label><div class="input-wrap"><input class="input-control" id="orders" type="number" value="180" min="1" max="100000000" step="1" /></div></div><div class="field"><label for="shipPerUnit">Transporte medio por unidad</label><div class="input-wrap"><input class="input-control" id="shipPerUnit" type="number" value="2.8" min="0" max="100000" step="0.01" /><span class="suffix">€</span></div></div><div class="field"><label for="packPerUnit">Preparación por unidad</label><div class="input-wrap"><input class="input-control" id="packPerUnit" type="number" value="0.55" min="0" max="100000" step="0.01" /><span class="suffix">€</span></div></div><div class="field"><label for="surchargePerOrder">Recargo medio por pedido</label><div class="input-wrap"><input class="input-control" id="surchargePerOrder" type="number" value="0.4" min="0" max="100000" step="0.01" /><span class="suffix">€</span></div></div></div>
+        <div class="field-grid"><div class="field"><label for="units">Unidades enviadas</label><div class="input-wrap"><input class="input-control" id="units" type="number" required value="240" min="1" max="100000000" step="1" /></div></div><div class="field"><label for="orders">Pedidos</label><div class="input-wrap"><input class="input-control" id="orders" type="number" required value="180" min="1" max="100000000" step="1" /></div></div><div class="field"><label for="shipPerUnit">Transporte medio por unidad</label><div class="input-wrap"><input class="input-control" id="shipPerUnit" type="number" required value="2.8" min="0" max="100000" step="0.01" /><span class="suffix">€</span></div></div><div class="field"><label for="packPerUnit">Preparación por unidad</label><div class="input-wrap"><input class="input-control" id="packPerUnit" type="number" required value="0.55" min="0" max="100000" step="0.01" /><span class="suffix">€</span></div></div><div class="field"><label for="surchargePerOrder">Recargo medio por pedido</label><div class="input-wrap"><input class="input-control" id="surchargePerOrder" type="number" required value="0.4" min="0" max="100000" step="0.01" /><span class="suffix">€</span></div></div></div>
 
         <div class="actions">
 <button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
@@ -1027,10 +1027,34 @@
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
     function calculate() {
- clearError(); const u=Number(byId("units").value), o=Number(byId("orders").value), s=Number(byId("shipPerUnit").value), p=Number(byId("packPerUnit").value), r=Number(byId("surchargePerOrder").value);
- if (!finite(u)||u<=0) return invalidate("units","Las unidades deben ser mayores que 0."); if(!finite(o)||o<=0) return invalidate("orders","Los pedidos deben ser mayores que 0."); if (![s,p,r].every(Number.isFinite)||s<0||p<0||r<0) return showError("Los costes deben ser valores no negativos.");
- const st=u*s, pt=u*p, rt=o*r, total=st+pt+rt; byId("mainResult").textContent=formatMoney(total,"EUR"); setText("transportTotal",formatMoney(st,"EUR")); setText("packingTotal",formatMoney(pt,"EUR")); setText("surchargeTotal",formatMoney(rt,"EUR")); setText("costPerUnit",formatMoney(total/u,"EUR")); setText("costPerOrder",formatMoney(total/o,"EUR"));
-}
+      clearError();
+      const fields = [
+        ["units", "Introduce un número entero de unidades mayor que cero."],
+        ["orders", "Introduce un número entero de pedidos mayor que cero."],
+        ["shipPerUnit", "Introduce el coste de transporte por unidad o escribe 0."],
+        ["packPerUnit", "Introduce el coste de preparación por unidad o escribe 0."],
+        ["surchargePerOrder", "Introduce el recargo por pedido o escribe 0."]
+      ];
+      for (const [id, message] of fields) {
+        const input = byId(id);
+        if (!input.validity.valid || !Number.isFinite(input.valueAsNumber)) {
+          ["mainResult","transportTotal","packingTotal","surchargeTotal","costPerUnit","costPerOrder"].forEach(key => setText(key, "—"));
+          return invalidate(id, message);
+        }
+      }
+      const [units, orders, shipPerUnit, packPerUnit, surchargePerOrder] = fields.map(([id]) => byId(id).valueAsNumber);
+      const transport = units * Math.round(shipPerUnit * 100);
+      const packing = units * Math.round(packPerUnit * 100);
+      const extra = orders * Math.round(surchargePerOrder * 100);
+      const total = transport + packing + extra;
+      const euros = cents => formatMoney(cents / 100, "EUR");
+      setText("mainResult", euros(total));
+      setText("transportTotal", euros(transport));
+      setText("packingTotal", euros(packing));
+      setText("surchargeTotal", euros(extra));
+      setText("costPerUnit", euros(total / units));
+      setText("costPerOrder", euros(total / orders));
+    }
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

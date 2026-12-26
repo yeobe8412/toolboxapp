@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Der Facebook-RPM-Rechner setzt erzielten Umsatz oder Erlös ins Verhältnis zu den Impressionen und zeigt den Erlös pro 1.000 Impressionen. Damit lassen sich" />
+  <meta name="description" content="Berechnen Sie den Facebook-RPM aus Erlös und Impressionen für denselben Zeitraum. Vergleichen Sie den Betrag pro Impression und pro 1.000 Impressionen." />
   <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/facebook_rpm_calculator/" />
   <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/facebook_rpm_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/facebook_rpm_calculator/" />
@@ -14,12 +14,12 @@
   <title>Facebook-RPM-Rechner | toolbox</title>
   <meta property="og:site_name" content="toolbox" />
   <meta property="og:title" content="Facebook-RPM-Rechner | toolbox" />
-  <meta property="og:description" content="Der Facebook-RPM-Rechner setzt erzielten Umsatz oder Erlös ins Verhältnis zu den Impressionen und zeigt den Erlös pro 1.000 Impressionen. Damit lassen sich" />
+  <meta property="og:description" content="Berechnen Sie den Facebook-RPM aus Erlös und Impressionen für denselben Zeitraum. Vergleichen Sie den Betrag pro Impression und pro 1.000 Impressionen." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/facebook_rpm_calculator/" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Facebook-RPM-Rechner | toolbox" />
-  <meta name="twitter:description" content="Der Facebook-RPM-Rechner setzt erzielten Umsatz oder Erlös ins Verhältnis zu den Impressionen und zeigt den Erlös pro 1.000 Impressionen. Damit lassen sich" />
+  <meta name="twitter:description" content="Berechnen Sie den Facebook-RPM aus Erlös und Impressionen für denselben Zeitraum. Vergleichen Sie den Betrag pro Impression und pro 1.000 Impressionen." />
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3030226322885854"
      crossorigin="anonymous"></script>
   <script type="application/ld+json">
@@ -38,7 +38,7 @@
         "@type": "WebApplication",
         "name": "Facebook-RPM-Rechner",
         "url": "https://www.toolboxapp.cc/de/calculator/facebook_rpm_calculator/",
-        "description": "Der Facebook-RPM-Rechner setzt erzielten Umsatz oder Erlös ins Verhältnis zu den Impressionen und zeigt den Erlös pro 1.000 Impressionen. Damit lassen sich",
+        "description": "Berechnen Sie den Facebook-RPM aus Erlös und Impressionen für denselben Zeitraum. Vergleichen Sie den Betrag pro Impression und pro 1.000 Impressionen.",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Alle",
         "browserRequirements": "JavaScript erforderlich"
@@ -822,8 +822,8 @@
         <h2 class="panel-title">Eingaben</h2>
 
         <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="revenue">Erlös</label><div class="input-wrap"><input class="input-control" id="revenue" type="number" value="980" min="0" max="100000000000" step="0.01" inputmode="decimal" /><span class="suffix">€</span></div></div>
-<div class="field"><label for="impressions">Impressionen</label><div class="input-wrap"><input class="input-control" id="impressions" type="number" value="275000" min="1" max="100000000000" step="1" inputmode="decimal" /></div></div></div>
+        <div class="field-grid"><div class="field"><label for="revenue">Erlös</label><div class="input-wrap"><input class="input-control" id="revenue" type="number" required value="980" min="0" max="100000000000" step="0.01" inputmode="decimal" /><span class="suffix">€</span></div></div>
+<div class="field"><label for="impressions">Impressionen</label><div class="input-wrap"><input class="input-control" id="impressions" type="number" required value="275000" min="1" max="100000000000" step="1" inputmode="numeric" /></div></div></div>
 
         <div class="actions">
 <button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
@@ -986,7 +986,25 @@
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError();const r=Number(byId('revenue').value),i=Number(byId('impressions').value);if(!finite(r)||r<0)return invalidate('revenue','Bitte einen gültigen Erlös eingeben.');if(!finite(i)||i<=0)return invalidate('impressions','Die Impressionen müssen größer als 0 sein.');const rpm=r/i*1000;setText('mainResult',formatMoney(rpm,'EUR',2));setText('stat1',formatMoney(r,'EUR',2));setText('stat2',formatNumber(i,0));setText('stat3',formatMoney(r/i,'EUR',4));}
+    function calculate() {
+      clearError();
+      const fields = [
+        ["revenue", "Bitte geben Sie einen gültigen Erlös in Euro ein."],
+        ["impressions", "Bitte geben Sie die Impressionen als ganze Zahl größer als null ein."]
+      ];
+      for (const [id, message] of fields) {
+        const input = byId(id);
+        if (!input.validity.valid || !Number.isFinite(input.valueAsNumber)) {
+          ["mainResult","stat1","stat2","stat3"].forEach(key => setText(key, "—"));
+          return invalidate(id, message);
+        }
+      }
+      const [revenue, impressions] = fields.map(([id]) => byId(id).valueAsNumber);
+      setText("mainResult", formatMoney(revenue / impressions * 1000));
+      setText("stat1", formatMoney(revenue));
+      setText("stat2", formatNumber(impressions, 0));
+      setText("stat3", formatMoney(revenue / impressions, "EUR", 4));
+    }
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });

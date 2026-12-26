@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Estima el importe neto de regalos de TikTok Live a partir de un valor bruto y un porcentaje neto configurable." />
+  <meta name="description" content="Estima cuánto recibes por los regalos de TikTok LIVE en USD. Introduce el valor bruto y tu porcentaje para ver el importe neto y las deducciones." />
   <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/tiktok_live_gift_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/tiktok_live_gift_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/tiktok_live_gift_calculator/" />
@@ -11,12 +11,12 @@
   <title>Calculadora de regalos de TikTok Live | toolbox</title>
   <meta property="og:site_name" content="toolbox" />
   <meta property="og:title" content="Calculadora de regalos de TikTok Live | toolbox" />
-  <meta property="og:description" content="Estima el importe neto de regalos de TikTok Live a partir de un valor bruto y un porcentaje neto configurable." />
+  <meta property="og:description" content="Estima cuánto recibes por los regalos de TikTok LIVE en USD. Introduce el valor bruto y tu porcentaje para ver el importe neto y las deducciones." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/tiktok_live_gift_calculator/" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Calculadora de regalos de TikTok Live | toolbox" />
-  <meta name="twitter:description" content="Estima el importe neto de regalos de TikTok Live a partir de un valor bruto y un porcentaje neto configurable." />
+  <meta name="twitter:description" content="Estima cuánto recibes por los regalos de TikTok LIVE en USD. Introduce el valor bruto y tu porcentaje para ver el importe neto y las deducciones." />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -33,7 +33,7 @@
         "@type": "WebApplication",
         "name": "Calculadora de regalos de TikTok Live",
         "url": "https://www.toolboxapp.cc/es/calculator/tiktok_live_gift_calculator/",
-        "description": "Estima el importe neto de regalos de TikTok Live a partir de un valor bruto y un porcentaje neto configurable.",
+        "description": "Estima cuánto recibes por los regalos de TikTok LIVE en USD. Introduce el valor bruto y tu porcentaje para ver el importe neto y las deducciones.",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "browserRequirements": "Requiere JavaScript"
@@ -855,7 +855,7 @@
       <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Calculadora de regalos de TikTok Live a favoritos" aria-pressed="false">☆</button>
     </div>
     <p class="intro">
-      Esta calculadora convierte un valor bruto estimado de regalos recibidos durante un directo de TikTok en un importe neto para el creador usando un porcentaje configurable. Es útil cuando dispones de un valor monetario de referencia y quieres separar el volumen visible de regalos del importe que realmente deseas reconocer en una previsión de ingresos.</p><p class="intro">La conversión entre monedas virtuales, regalos, saldos y pagos puede depender de reglas de plataforma, país, fecha y elegibilidad. Por eso el cálculo no presupone una equivalencia oficial entre monedas virtuales y dinero: tú introduces el valor bruto que quieras analizar y el porcentaje neto que corresponda a tu escenario. El resultado sirve para presupuestar, comparar directos y evaluar sensibilidad, no para anticipar un pago exacto de la plataforma.
+      ¿Cuánto te queda de los regalos de un directo? Si el valor bruto es de 250 USD y recibes el 50 %, tu parte es de 125 USD. Cambia ambos datos para estimar otro reparto. Introduce el valor en dólares, no el número de monedas o diamantes. El porcentaje del ejemplo es orientativo. Comprueba el reparto en tu cuenta antes de estimar tus ingresos.
     </p>
     <noscript>
       <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
@@ -866,7 +866,7 @@
         <h2 class="panel-title">Datos del cálculo</h2>
 
         <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="gross">Valor bruto estimado de regalos</label><div class="input-wrap"><input class="input-control" id="gross" type="number" value="250" min="0" max="100000000" step="0.01" /><span class="suffix">USD</span></div></div><div class="field"><label for="share">Porcentaje neto para el creador</label><div class="input-wrap"><input class="input-control" id="share" type="number" value="50" min="0" max="100" step="0.1" /><span class="suffix">%</span></div></div></div>
+        <div class="field-grid"><div class="field"><label for="gross">Valor bruto estimado de regalos</label><div class="input-wrap"><input class="input-control" id="gross" type="number" required value="250" min="0" max="100000000" step="0.01" /><span class="suffix">USD</span></div></div><div class="field"><label for="share">Porcentaje neto para el creador</label><div class="input-wrap"><input class="input-control" id="share" type="number" required value="50" min="0" max="100" step="0.1" /><span class="suffix">%</span></div></div></div>
 
         <div class="actions">
 <button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
@@ -1025,7 +1025,28 @@
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError();const g=optionalNumber("gross",0),s=optionalNumber("share",0);if(g<0)return invalidate("gross","El valor bruto no puede ser negativo.");if(s<0||s>100)return invalidate("share","El porcentaje debe estar entre 0 y 100.");const net=g*s/100;setText("mainResult",formatMoney(net,"USD",2));setText("statGross",formatMoney(g,"USD",2));setText("statShare",formatPercent(s,1));setText("statDeduction",formatMoney(g-net,"USD",2));}
+    function calculate() {
+      clearError();
+      const fields = [
+        ["gross", "Introduce el valor de los regalos en USD, con dos decimales como máximo."],
+        ["share", "Introduce un porcentaje de 0 a 100 con un decimal como máximo."]
+      ];
+      for (const [id, message] of fields) {
+        const input = byId(id);
+        if (!input.validity.valid || !Number.isFinite(input.valueAsNumber)) {
+          ["mainResult","statGross","statShare","statDeduction"].forEach(key => setText(key, "—"));
+          return invalidate(id, message);
+        }
+      }
+      const [gross, share] = fields.map(([id]) => byId(id).valueAsNumber);
+      // Round the payout once and assign the remaining cents to deductions.
+      const cents = Math.round(gross * 100);
+      const net = Math.round(cents * Math.round(share * 10) / 1000);
+      setText("mainResult", formatMoney(net / 100));
+      setText("statGross", formatMoney(gross));
+      setText("statShare", share.toLocaleString("es-ES", { maximumFractionDigits: 1 }) + " %");
+      setText("statDeduction", formatMoney((cents - net) / 100));
+    }
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });
