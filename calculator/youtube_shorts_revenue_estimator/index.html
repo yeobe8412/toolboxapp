@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="The YouTube Shorts Revenue Estimator projects earnings from short-form video views using a creator-selected revenue per thousand views (RPM). It is designe" />
+  <meta name="description" content="Estimate YouTube Shorts revenue from engaged views, RPM and the number of months. Compare total earnings, the monthly average and the annualized amount." />
   <link rel="canonical" href="https://www.toolboxapp.cc/calculator/youtube_shorts_revenue_estimator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/youtube_shorts_revenue_estimator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/youtube_shorts_revenue_estimator/" />
@@ -11,12 +11,12 @@
   <title>YouTube Shorts Revenue Estimator</title>
   <meta property="og:site_name" content="toolbox" />
   <meta property="og:title" content="YouTube Shorts Revenue Estimator" />
-  <meta property="og:description" content="The YouTube Shorts Revenue Estimator projects earnings from short-form video views using a creator-selected revenue per thousand views (RPM). It is designe" />
+  <meta property="og:description" content="Estimate YouTube Shorts revenue from engaged views, RPM and the number of months. Compare total earnings, the monthly average and the annualized amount." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.toolboxapp.cc/calculator/youtube_shorts_revenue_estimator/" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="YouTube Shorts Revenue Estimator" />
-  <meta name="twitter:description" content="The YouTube Shorts Revenue Estimator projects earnings from short-form video views using a creator-selected revenue per thousand views (RPM). It is designe" />
+  <meta name="twitter:description" content="Estimate YouTube Shorts revenue from engaged views, RPM and the number of months. Compare total earnings, the monthly average and the annualized amount." />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -33,7 +33,7 @@
         "@type": "WebApplication",
         "name": "YouTube Shorts Revenue Estimator",
         "url": "https://www.toolboxapp.cc/calculator/youtube_shorts_revenue_estimator/",
-        "description": "The YouTube Shorts Revenue Estimator projects earnings from short-form video views using a creator-selected revenue per thousand views (RPM). It is designe",
+        "description": "Estimate YouTube Shorts revenue from engaged views, RPM and the number of months. Compare total earnings, the monthly average and the annualized amount.",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "browserRequirements": "Requires JavaScript"
@@ -808,9 +808,7 @@
       <h1 class="page-title">YouTube Shorts Revenue Estimator</h1>
       <button class="favorite-button" id="favoriteButton" type="button" aria-label="Add YouTube Shorts Revenue Estimator to favorites" aria-pressed="false">☆</button>
     </div>
-    <p class="intro">
-      The YouTube Shorts Revenue Estimator projects earnings from short-form video views using a creator-selected revenue per thousand views (RPM). It is designed for creators, agencies, and channel managers who need a fast scenario estimate rather than a promise of platform payout.<br><br>Shorts revenue can vary widely with viewer location, music usage, advertiser demand, seasonality, and the creator's share of the Shorts revenue pool. Use the estimate to compare traffic scenarios, set publishing targets, or test how a higher RPM would affect monthly revenue.
-    </p>
+    <p class="intro">Estimate YouTube Shorts revenue from engaged views, RPM and the number of months. Compare total earnings, the monthly average and the annualized amount. Use engaged views from YouTube Analytics for the same period as your Shorts RPM. The public view count may be higher.</p>
     <noscript>
       <p class="noscript-notice">This calculator requires JavaScript to update results. Enable JavaScript in your browser, then reload this page.</p>
     </noscript>
@@ -820,7 +818,7 @@
         <h2 class="panel-title">Calculator inputs</h2>
 
         <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="views">Shorts views</label><div class="input-wrap"><input class="input-control" id="views" type="number" value="1000000" min="0" max="100000000000" step="1" inputmode="decimal" /><span class="suffix">views</span></div></div><div class="field"><label for="rpm">Estimated Shorts RPM</label><div class="input-wrap"><input class="input-control" id="rpm" type="number" value="0.06" min="0" max="1000" step="0.01" inputmode="decimal" /><span class="suffix">$ / 1K</span></div></div><div class="field"><label for="months">Projection period</label><div class="input-wrap"><input class="input-control" id="months" type="number" value="1" min="1" max="120" step="1" inputmode="decimal" /><span class="suffix">months</span></div></div></div>
+        <div class="field-grid"><div class="field"><label for="views">Engaged views in the period</label><div class="input-wrap"><input class="input-control" id="views" type="number" required inputmode="numeric" value="1000000" min="0" max="100000000000" step="1" /><span class="suffix">views</span></div></div><div class="field"><label for="rpm">Estimated Shorts RPM</label><div class="input-wrap"><input class="input-control" id="rpm" type="number" required inputmode="decimal" value="0.06" min="0" max="1000" step="0.0001" /><span class="suffix">$ / 1K</span></div></div><div class="field"><label for="months">Projection period</label><div class="input-wrap"><input class="input-control" id="months" type="number" required inputmode="numeric" value="1" min="1" max="120" step="1" /><span class="suffix">months</span></div></div></div>
 
         <div class="actions">
 <button class="button button-secondary" id="resetButton" type="button">Reset</button>
@@ -860,7 +858,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <p><strong>1. Enter total views</strong><br>Use the number of eligible Shorts views expected during the projection period.</p><p><strong>2. Set an RPM assumption</strong><br>Enter estimated creator revenue for every 1,000 views. Use your channel analytics when available.</p><p><strong>3. Choose the period</strong><br>Specify how many months the entered views cover.</p><p><strong>4. Review the estimate</strong><br>Compare total, monthly, per-view, and annualized figures. Adjust RPM to model a range.</p>
+            <p><strong>1. Enter total views</strong><br>Use the number of engaged views of Shorts expected during the projection period.</p><p><strong>2. Set an RPM assumption</strong><br>Enter estimated creator revenue for every 1,000 views. Use your channel analytics when available.</p><p><strong>3. Choose the period</strong><br>Specify how many months the entered views cover.</p><p><strong>4. Review the estimate</strong><br>Compare total, monthly, per-view, and annualized figures. Adjust RPM to model a range.</p>
           </div>
         </div>
       </article>
@@ -872,7 +870,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <span class="formula">Revenue = (Views ÷ 1,000) × RPM<br>Average monthly revenue = Revenue ÷ Months<br>Annualized revenue = Average monthly revenue × 12</span><p>RPM means revenue per 1,000 views after the creator’s applicable share. The model assumes the same RPM across all entered views and does not separately model music licensing, geography, invalid traffic, or tax.</p>
+            <span class="formula">Revenue = (Engaged views ÷ 1,000) × RPM<br>Average monthly revenue = Revenue ÷ Months<br>Annualized revenue = Average monthly revenue × 12</span><p>RPM means revenue per 1,000 views after the creator’s applicable share. The model assumes the same RPM across all entered views and does not separately model music licensing, geography, invalid traffic, or tax.</p>
             <h3>What the result means</h3>
             <p>The main result is the projected creator revenue for the entered views and RPM assumption.</p>
             <p>Actual Shorts payouts can differ materially from this estimate.</p>
@@ -979,7 +977,36 @@
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError();const views=optionalNumber('views'),rpm=optionalNumber('rpm'),months=optionalNumber('months');if(views<0)return invalidate('views','Views cannot be negative.');if(rpm<0)return invalidate('rpm','RPM cannot be negative.');if(months<=0)return invalidate('months','Projection period must be at least 1 month.');const revenue=views/1000*rpm,monthly=revenue/months;setText('mainResult',formatMoney(revenue));setText('monthlyRevenue',formatMoney(monthly));setText('revenuePerView',formatMoney(views?revenue/views:0,'USD',6));setText('annualizedRevenue',formatMoney(monthly*12));}
+    function clearResults() {
+      ["mainResult", "monthlyRevenue", "annualizedRevenue", "revenuePerView"].forEach(id => setText(id, '—'));
+    }
+
+    function calculate() {
+      clearError();
+      const fields = ["views", "rpm", "months"];
+      const messages = ["Enter a nonnegative whole number of engaged views.", "Enter a nonnegative RPM with up to four decimal places.", "Enter a whole number of months from 1 to 120."];
+      for (const [i, id] of fields.entries()) {
+        const input = byId(id);
+        if (!input.validity.valid || !Number.isFinite(input.valueAsNumber)) {
+          clearResults();
+          return invalidate(id, input.validity.rangeOverflow ? input.validationMessage : messages[i]);
+        }
+      }
+      const [views, rpm, months] = fields.map(id => byId(id).valueAsNumber);
+      // RPM in ten-thousandths per 1,000 views. Round only the final amount of each output.
+      const rate = BigInt(Math.round(rpm * 10000));
+      const units = rate * BigInt(views);
+      function money(amount, divisor = 1n) {
+        const scale = 100000n * divisor;
+        const cents = (amount + scale / 2n) / scale;
+        const decimal = String(cents / 100n) + '.' + String(cents % 100n).padStart(2, '0');
+        return formatMoney(decimal, 'USD');
+      }
+      setText('mainResult', money(units));
+      setText('monthlyRevenue', money(units, BigInt(months)));
+      setText('annualizedRevenue', money(units * 12n, BigInt(months)));
+      setText('revenuePerView', formatMoney(rpm / 1000, 'USD', 7));
+    }
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });
@@ -990,6 +1017,7 @@
     document.querySelectorAll(".input-control").forEach(input => {
       input.addEventListener("input", () => {
         clearTimeout(autoTimer);
+        clearResults();
         autoTimer = setTimeout(calculate, 200);
       });
       input.addEventListener("change", calculate);
