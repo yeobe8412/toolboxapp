@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Lernwiederholung planen: Fortschritt, verbleibende Themen, Gesamtzeit und täglichen Zeitbedarf berechnen." />
+  <meta name="description" content="Verteilen Sie die noch offenen Themen auf Ihre Lerntage. Berechnen Sie die Lernzeit pro Tag und sehen Sie, an wie vielen Tagen ein zusätzliches Thema ansteht." />
   <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/student_revision_calculator/" />
   <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/student_revision_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/student_revision_calculator/" />
@@ -11,15 +11,15 @@
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/student_revision_calculator/" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-  <title>Wiederholungsplan-Rechner | toolbox</title>
+  <title>Lernzeit zum Wiederholen offener Themen | toolbox</title>
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Wiederholungsplan-Rechner | toolbox" />
-  <meta property="og:description" content="Lernwiederholung planen: Fortschritt, verbleibende Themen, Gesamtzeit und täglichen Zeitbedarf berechnen." />
+  <meta property="og:title" content="Lernzeit zum Wiederholen offener Themen | toolbox" />
+  <meta property="og:description" content="Verteilen Sie die noch offenen Themen auf Ihre Lerntage. Berechnen Sie die Lernzeit pro Tag und sehen Sie, an wie vielen Tagen ein zusätzliches Thema ansteht." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/student_revision_calculator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Wiederholungsplan-Rechner | toolbox" />
-  <meta name="twitter:description" content="Lernwiederholung planen: Fortschritt, verbleibende Themen, Gesamtzeit und täglichen Zeitbedarf berechnen." />
+  <meta name="twitter:title" content="Lernzeit zum Wiederholen offener Themen | toolbox" />
+  <meta name="twitter:description" content="Verteilen Sie die noch offenen Themen auf Ihre Lerntage. Berechnen Sie die Lernzeit pro Tag und sehen Sie, an wie vielen Tagen ein zusätzliches Thema ansteht." />
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3030226322885854"
      crossorigin="anonymous"></script>
   <script type="application/ld+json">
@@ -31,14 +31,14 @@
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://www.toolboxapp.cc/de/" },
           { "@type": "ListItem", "position": 2, "name": "Lernen & Noten", "item": "https://www.toolboxapp.cc/de/categories/learning-grades/" },
-          { "@type": "ListItem", "position": 3, "name": "Wiederholungsplan-Rechner", "item": "https://www.toolboxapp.cc/de/calculator/student_revision_calculator/" }
+          { "@type": "ListItem", "position": 3, "name": "Lernzeit zum Wiederholen offener Themen", "item": "https://www.toolboxapp.cc/de/calculator/student_revision_calculator/" }
         ]
       },
       {
         "@type": "WebApplication",
-        "name": "Wiederholungsplan-Rechner",
+        "name": "Lernzeit zum Wiederholen offener Themen",
         "url": "https://www.toolboxapp.cc/de/calculator/student_revision_calculator/",
-        "description": "Lernwiederholung planen: Fortschritt, verbleibende Themen, Gesamtzeit und täglichen Zeitbedarf berechnen.",
+        "description": "Verteilen Sie die noch offenen Themen auf Ihre Lerntage. Berechnen Sie die Lernzeit pro Tag und sehen Sie, an wie vielen Tagen ein zusätzliches Thema ansteht.",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Alle",
         "browserRequirements": "JavaScript erforderlich"
@@ -46,7 +46,36 @@
     ]
   }
   </script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Warum wird die Restzeit gleichmäßig verteilt?", "acceptedAnswer": {"@type": "Answer", "text": "Der Rechner liefert einen neutralen Durchschnitt pro verbleibendem Lerntag. Sie können einzelne Tage trotzdem bewusst unterschiedlich planen."}}, {"@type": "Question", "name": "Was trage ich bei unterschiedlich schwierigen Themen ein?", "acceptedAnswer": {"@type": "Answer", "text": "Verwenden Sie eine realistische durchschnittliche Minutenangabe oder rechnen Sie schwierige Themen separat mit einem höheren Zeitbedarf."}}, {"@type": "Question", "name": "Kann ich Pausentage berücksichtigen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Tragen Sie bei den verbleibenden Lerntagen nur die Tage ein, an denen Sie tatsächlich wiederholen möchten."}}, {"@type": "Question", "name": "Was bedeutet ein sehr hoher Minutenwert pro Tag?", "acceptedAnswer": {"@type": "Answer", "text": "Ihre aktuelle Annahme zu Themenumfang, Zeit je Thema oder verbleibenden Tagen führt zu hoher täglicher Belastung. Sie können die Planung durch mehr Lerntage oder Priorisierung anpassen."}}, {"@type": "Question", "name": "Ist das dasselbe wie Spaced Repetition?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Dieser Rechner verteilt eine Restmenge zeitlich. Spaced Repetition plant Wiederholungsintervalle abhängig vom Lernverlauf."}}]}</script>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Wie verteile ich 7 Themen auf 3 Tage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An einem Tag bearbeiten Sie 3 Themen, an den beiden anderen Tagen jeweils 2. Legen Sie den längeren Block auf den Tag mit der meisten freien Zeit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was bedeuten Tage mit null Themen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Es sind mehr Lerntage als offene Themen verfügbar. Die freien Tage können Sie als Reserve nutzen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was passiert, wenn alle Themen fertig sind?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Die verbleibende Lernzeit beträgt null. Für weitere Durchgänge können Sie den Wiederholungsplan verwenden."
+      }
+    }
+  ]
+}</script>
 
   <style>
     :root {
@@ -805,26 +834,24 @@
 
   <main class="page">
     <div class="breadcrumb">
-      <a href="/de/">Startseite</a> / <a href="/de/categories/learning-grades/">Lernen & Noten</a> / Wiederholungsplan-Rechner
+      <a href="/de/">Startseite</a> / <a href="/de/categories/learning-grades/">Lernen & Noten</a> / Lernzeit zum Wiederholen offener Themen
     </div>
 
     <div class="title-row">
-      <h1 class="page-title">Wiederholungsplan-Rechner</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Wiederholungsplan-Rechner zu Favoriten hinzufügen" aria-pressed="false">☆</button>
+      <h1 class="page-title">Lernzeit zum Wiederholen offener Themen</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Lernzeit zum Wiederholen offener Themen zu Favoriten hinzufügen" aria-pressed="false">☆</button>
     </div>
-    <p class="intro">
-      Dieser Wiederholungsplan-Rechner unterstützt Sie dabei, die verbleibende Lernarbeit bis zu einem Zieltermin einzuschätzen. Sie geben an, wie viele Themen bereits wiederholt wurden, wie viele insgesamt anstehen, wie viele Minuten Sie pro Thema benötigen und wie viele Lerntage noch verfügbar sind.<br><br>Aus diesen Angaben berechnet das Tool den Fortschritt, die verbleibende Gesamtzeit und den durchschnittlichen täglichen Zeitbedarf. Die Schätzung eignet sich vor allem für eine grobe Lernplanung; besonders schwierige Themen können zusätzlichen Puffer erfordern.
-    </p>
+    <p class="intro">Verteilen Sie die noch offenen Themen auf Ihre Lerntage. Berechnen Sie die Lernzeit pro Tag und sehen Sie, an wie vielen Tagen ein zusätzliches Thema ansteht.</p>
     <noscript>
       <p class="noscript-notice">Dieser Rechner benötigt JavaScript, um die Ergebnisse zu aktualisieren. Aktivieren Sie JavaScript in Ihrem Browser und laden Sie die Seite anschließend neu.</p>
     </noscript>
 
-    <section class="calculator" aria-label="Wiederholungsplan-Rechner">
+    <section class="calculator" aria-label="Lernzeit zum Wiederholen offener Themen">
       <div class="panel input-panel">
         <h2 class="panel-title">Eingaben</h2>
 
         <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="reviewed">Bereits wiederholt</label><div class="input-wrap"><input class="input-control" id="reviewed" type="number" value="18" min="0" max="10000" step="1" /><span class="suffix">Themen</span></div></div><div class="field"><label for="topics">Themen insgesamt</label><div class="input-wrap"><input class="input-control" id="topics" type="number" value="45" min="1" max="10000" step="1" /><span class="suffix">Themen</span></div></div><div class="field"><label for="minutes">Ø Minuten je Thema</label><div class="input-wrap"><input class="input-control" id="minutes" type="number" value="25" min="0" max="10000" step="1" /><span class="suffix">Min</span></div></div><div class="field"><label for="days">Verbleibende Lerntage</label><div class="input-wrap"><input class="input-control" id="days" type="number" value="9" min="1" max="3650" step="1" /><span class="suffix">Tage</span></div></div></div>
+        <div class="field-grid"><div class="field"><label for="reviewed">Bereits wiederholt</label><div class="input-wrap"><input class="input-control" id="reviewed" type="number" required inputmode="numeric" value="18" min="0" max="10000" step="1" /><span class="suffix">Themen</span></div></div><div class="field"><label for="topics">Themen insgesamt</label><div class="input-wrap"><input class="input-control" id="topics" type="number" required inputmode="numeric" value="45" min="1" max="10000" step="1" /><span class="suffix">Themen</span></div></div><div class="field"><label for="minutes">Ø Minuten je Thema</label><div class="input-wrap"><input class="input-control" id="minutes" type="number" required inputmode="numeric" value="25" min="1" max="10000" step="1" /><span class="suffix">Min</span></div></div><div class="field"><label for="days">Verbleibende Lerntage</label><div class="input-wrap"><input class="input-control" id="days" type="number" required inputmode="numeric" value="9" min="1" max="3650" step="1" /><span class="suffix">Tage</span></div></div></div>
 
         <div class="actions">
 <button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
@@ -842,11 +869,11 @@
           <div class="result-main">
           <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Nötige Wiederholungszeit pro Tag</div>
+          <div class="result-label" id="resultLabel">Durchschnittliche Lernzeit pro Tag</div>
             
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Fortschritt</span><strong id="stat1">—</strong></div><div class="result-row"><span>Noch offene Themen</span><strong id="stat2">—</strong></div><div class="result-row"><span>Gesamte Restzeit</span><strong id="stat3">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Fortschritt</span><strong id="stat1">—</strong></div><div class="result-row"><span>Noch offene Themen</span><strong id="stat2">—</strong></div><div class="result-row"><span>Gesamte Restzeit</span><strong id="stat3">—</strong></div><div class="result-row"><span>Themen pro Lerntag</span><strong id="plan">—</strong></div></div>
           </div>
         </div>
       </div>
@@ -864,7 +891,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <p><strong>1. Geben</strong> Geben Sie ein, wie viele Themen Sie bereits wiederholt haben.</p><p><strong>2. Tragen</strong> Tragen Sie die Gesamtzahl der Themen ein, die bis zum Zieltermin bearbeitet werden sollen.</p><p><strong>3. Schätzen</strong> Schätzen Sie die durchschnittliche Wiederholungszeit pro Thema.</p><p><strong>4. Geben</strong> Geben Sie die verbleibenden Lerntage an. Der Rechner verteilt die Restzeit gleichmäßig auf diese Tage.</p><p><strong>5. Planen</strong> Planen Sie zusätzlich Puffer für schwierige Themen, Probeklausuren oder unerwartete Ausfälle ein.</p>
+            <p>Zählen Sie die bereits wiederholten Themen und alle Themen auf Ihrer Liste. Geben Sie die Minuten pro Thema und die tatsächlich verfügbaren Lerntage ein. Lassen Sie freie Tage und den Prüfungstag außen vor.</p>
           </div>
         </div>
       </article>
@@ -876,10 +903,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <p class="formula">Restzeit = (Themen insgesamt − bereits wiederholte Themen) × Minuten je Thema. Täglicher Zeitbedarf = Restzeit ÷ verbleibende Lerntage.</p>
-            <h3>Was das Ergebnis bedeutet</h3>
-            <p>Die Hauptzahl zeigt, wie viele Minuten pro Lerntag im Durchschnitt für die noch offenen Themen eingeplant werden müssten.</p>
-            <p>Eine gleichmäßige Verteilung ist nur ein Planungsmodell; je nach Schwierigkeit kann eine ungleichmäßige Gewichtung sinnvoller sein.</p>
+            <span class="formula">Minuten pro Tag = (alle Themen − wiederholte Themen) × Minuten je Thema ÷ Lerntage</span><p>Die Zeit ist ein Tagesdurchschnitt. Die Aufteilung darunter zählt ganze Themen. Bleibt beim Teilen ein Rest, kommt an entsprechend vielen Tagen ein Thema hinzu.</p>
           </div>
         </div>
       </article>
@@ -891,7 +915,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <p><strong>Gegeben:</strong> 18 von 45 Themen wiederholt, 25 Minuten je Thema, 9 Lerntage verbleibend.</p><p><strong>Berechnung:</strong> Offen: 27 Themen. 27 × 25 = 675 Minuten. 675 ÷ 9 = 75 Minuten pro Tag.</p><p><strong>Ergebnis:</strong> Es sollten im Durchschnitt 75 Minuten Wiederholungszeit pro Lerntag eingeplant werden.</p>
+            <p>Von 45 Themen sind 18 schon wiederholt. Bei 25 Minuten je Thema bleiben 675 Minuten. Auf 9 Tage verteilt sind das täglich 3 Themen oder 75 Minuten.</p>
           </div>
         </div>
       </article>
@@ -903,7 +927,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">Warum wird die Restzeit gleichmäßig verteilt?</h3><p>Der Rechner liefert einen neutralen Durchschnitt pro verbleibendem Lerntag. Sie können einzelne Tage trotzdem bewusst unterschiedlich planen.</p></div><div class="faq-item"><h3 class="faq-question">Was trage ich bei unterschiedlich schwierigen Themen ein?</h3><p>Verwenden Sie eine realistische durchschnittliche Minutenangabe oder rechnen Sie schwierige Themen separat mit einem höheren Zeitbedarf.</p></div><div class="faq-item"><h3 class="faq-question">Kann ich Pausentage berücksichtigen?</h3><p>Ja. Tragen Sie bei den verbleibenden Lerntagen nur die Tage ein, an denen Sie tatsächlich wiederholen möchten.</p></div><div class="faq-item"><h3 class="faq-question">Was bedeutet ein sehr hoher Minutenwert pro Tag?</h3><p>Ihre aktuelle Annahme zu Themenumfang, Zeit je Thema oder verbleibenden Tagen führt zu hoher täglicher Belastung. Sie können die Planung durch mehr Lerntage oder Priorisierung anpassen.</p></div><div class="faq-item"><h3 class="faq-question">Ist das dasselbe wie Spaced Repetition?</h3><p>Nein. Dieser Rechner verteilt eine Restmenge zeitlich. Spaced Repetition plant Wiederholungsintervalle abhängig vom Lernverlauf.</p></div>
+            <div class="faq-item"><h3 class="faq-question">Wie verteile ich 7 Themen auf 3 Tage?</h3><p>An einem Tag bearbeiten Sie 3 Themen, an den beiden anderen Tagen jeweils 2. Legen Sie den längeren Block auf den Tag mit der meisten freien Zeit.</p></div><div class="faq-item"><h3 class="faq-question">Was bedeuten Tage mit null Themen?</h3><p>Es sind mehr Lerntage als offene Themen verfügbar. Die freien Tage können Sie als Reserve nutzen.</p></div><div class="faq-item"><h3 class="faq-question">Was passiert, wenn alle Themen fertig sind?</h3><p>Die verbleibende Lernzeit beträgt null. Für weitere Durchgänge können Sie den Wiederholungsplan verwenden.</p></div>
           </div>
         </div>
       </article>
@@ -915,7 +939,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/de/calculator/spaced_repetition_calculator/"><span>Spaced Repetition Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/student_reading_calculator/"><span>Student Reading Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/student_study_time_estimator/"><span>Student Study Time Estimator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/study_time_required_calculator/"><span>Study Time Required Calculator</span><span aria-hidden="true">→</span></a></div>
+            <div class="related-tools"><a class="related-link" href="/de/calculator/study_revision_calculator/"><span>Wiederholungsplan mit mehreren Durchgängen</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/spaced_repetition_calculator/"><span>Spaced-Repetition-Rechner</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/student_reading_calculator/"><span>Lese-Fortschrittsrechner</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/student_study_time_estimator/"><span>Lernzeit für Studierende schätzen</span><span aria-hidden="true">→</span></a></div>
           </div>
         </div>
       </article>
@@ -932,7 +956,7 @@
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Wiederholungsplan-Rechner",
+      name: "Lernzeit zum Wiederholen offener Themen",
       url: window.location.pathname
     };
 
@@ -951,8 +975,8 @@
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
       favoriteButton.setAttribute("aria-label", isFavorite
-        ? `Wiederholungsplan-Rechner aus Favoriten entfernen`
-        : `Wiederholungsplan-Rechner zu Favoriten hinzufügen`);
+        ? `Lernzeit zum Wiederholen offener Themen aus Favoriten entfernen`
+        : `Lernzeit zum Wiederholen offener Themen zu Favoriten hinzufügen`);
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -985,7 +1009,45 @@
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError(); const r=optionalNumber("reviewed"),t=optionalNumber("topics"),m=optionalNumber("minutes"),d=optionalNumber("days"); if(![r,t,m,d].every(Number.isFinite)) return invalidate("reviewed","Bitte gültige Zahlen eingeben."); if(t<=0||r<0||r>t||m<0||d<=0) return invalidate("reviewed","Themen, Zeit und Lerntage müssen sinnvoll angegeben werden."); const rem=t-r,pct=r/t*100,total=rem*m,daily=total/d; setText("mainResult",formatNumber(daily,0)+" Min/Tag"); setText("stat1",formatPercent(pct,1)); setText("stat2",formatNumber(rem,0)+" Themen"); setText("stat3",formatNumber(total/60,2)+" Std.");}
+    function clearResults() {
+      document.querySelectorAll('#mainResult, .result-breakdown strong').forEach(node => { node.textContent = '—'; });
+    }
+
+    function distribute(count, days) {
+      const each = Math.floor(count / days);
+      const extra = count % days;
+      const group = (n, amount) => formatNumber(n) + (n === 1 ? ' Tag' : ' Tage') + ' × ' + formatNumber(amount);
+      if (count === 0) return 'Alles erledigt';
+      return extra ? group(extra, each + 1) + ' + ' + group(days - extra, each) : group(days, each);
+    }
+
+    function duration(value) {
+      return value > 0 && value < 0.01 ? '< 0,01' : formatNumber(value, 2);
+    }
+
+    function calculate() {
+      clearError();
+      clearResults();
+      const fields = ["reviewed", "topics", "minutes", "days"];
+      for (const id of fields) {
+        const input = byId(id);
+        if (!input.validity.valid || !Number.isFinite(input.valueAsNumber)) {
+          const label = document.querySelector('label[for="' + id + '"]').textContent;
+          const kind = input.step === '1' ? 'eine ganze Zahl' : 'eine Zahl mit höchstens einer Nachkommastelle';
+          return invalidate(id, label + ': Bitte geben Sie ' + kind + ' zwischen ' +
+            formatNumber(input.min) + ' und ' + formatNumber(input.max) + ' ein.');
+        }
+      }
+      const [reviewed, topics, minutes, days] = fields.map(id => byId(id).valueAsNumber);
+      if (reviewed > topics) return invalidate('reviewed', 'Die Zahl der wiederholten Themen darf die Gesamtzahl nicht überschreiten.');
+      const remaining = topics - reviewed;
+      const time = remaining * minutes;
+      setText('mainResult', duration(time / days) + ' Min./Tag');
+      setText('stat1', formatPercent(100 * reviewed / topics, 2));
+      setText('stat2', formatNumber(remaining) + (remaining === 1 ? ' Thema' : ' Themen'));
+      setText('stat3', duration(time / 60) + ' Std.');
+      setText('plan', distribute(remaining, days));
+    }
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });
@@ -996,6 +1058,7 @@
     document.querySelectorAll(".input-control").forEach(input => {
       input.addEventListener("input", () => {
         clearTimeout(autoTimer);
+        clearResults();
         autoTimer = setTimeout(calculate, 200);
       });
       input.addEventListener("change", calculate);

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Hausaufgabenfortschritt und verbleibende Bearbeitungszeit aus Aufgabenanzahl und Zeit je Aufgabe berechnen." />
+  <meta name="description" content="Wie lange dauern die restlichen Hausaufgaben? Berechnen Sie die offenen Aufgaben und die benötigte Zeit in Stunden und Minuten." />
   <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/student_homework_calculator/" />
   <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/student_homework_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/student_homework_calculator/" />
@@ -11,15 +11,15 @@
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/student_homework_calculator/" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-  <title>Hausaufgaben-Fortschrittsrechner | toolbox</title>
+  <title>Restzeit für Hausaufgaben berechnen | toolbox</title>
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Hausaufgaben-Fortschrittsrechner | toolbox" />
-  <meta property="og:description" content="Hausaufgabenfortschritt und verbleibende Bearbeitungszeit aus Aufgabenanzahl und Zeit je Aufgabe berechnen." />
+  <meta property="og:title" content="Restzeit für Hausaufgaben berechnen | toolbox" />
+  <meta property="og:description" content="Wie lange dauern die restlichen Hausaufgaben? Berechnen Sie die offenen Aufgaben und die benötigte Zeit in Stunden und Minuten." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/student_homework_calculator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Hausaufgaben-Fortschrittsrechner | toolbox" />
-  <meta name="twitter:description" content="Hausaufgabenfortschritt und verbleibende Bearbeitungszeit aus Aufgabenanzahl und Zeit je Aufgabe berechnen." />
+  <meta name="twitter:title" content="Restzeit für Hausaufgaben berechnen | toolbox" />
+  <meta name="twitter:description" content="Wie lange dauern die restlichen Hausaufgaben? Berechnen Sie die offenen Aufgaben und die benötigte Zeit in Stunden und Minuten." />
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3030226322885854"
      crossorigin="anonymous"></script>
   <script type="application/ld+json">
@@ -31,14 +31,14 @@
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://www.toolboxapp.cc/de/" },
           { "@type": "ListItem", "position": 2, "name": "Lernen & Noten", "item": "https://www.toolboxapp.cc/de/categories/learning-grades/" },
-          { "@type": "ListItem", "position": 3, "name": "Hausaufgaben-Fortschrittsrechner", "item": "https://www.toolboxapp.cc/de/calculator/student_homework_calculator/" }
+          { "@type": "ListItem", "position": 3, "name": "Restzeit für Hausaufgaben berechnen", "item": "https://www.toolboxapp.cc/de/calculator/student_homework_calculator/" }
         ]
       },
       {
         "@type": "WebApplication",
-        "name": "Hausaufgaben-Fortschrittsrechner",
+        "name": "Restzeit für Hausaufgaben berechnen",
         "url": "https://www.toolboxapp.cc/de/calculator/student_homework_calculator/",
-        "description": "Hausaufgabenfortschritt und verbleibende Bearbeitungszeit aus Aufgabenanzahl und Zeit je Aufgabe berechnen.",
+        "description": "Wie lange dauern die restlichen Hausaufgaben? Berechnen Sie die offenen Aufgaben und die benötigte Zeit in Stunden und Minuten.",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Alle",
         "browserRequirements": "JavaScript erforderlich"
@@ -46,7 +46,36 @@
     ]
   }
   </script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Soll ich nur vollständig erledigte Aufgaben zählen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, wenn Sie einen klaren Fortschrittswert möchten. Teilweise bearbeitete Aufgaben können sonst den Prozentwert verzerren."}}, {"@type": "Question", "name": "Wie schätze ich die Minuten pro Aufgabe?", "acceptedAnswer": {"@type": "Answer", "text": "Nutzen Sie am besten den Durchschnitt aus einigen bereits bearbeiteten, vergleichbaren Aufgaben. Bei stark schwankender Schwierigkeit sollten Sie großzügiger planen."}}, {"@type": "Question", "name": "Was bedeutet 100 % Fortschritt?", "acceptedAnswer": {"@type": "Answer", "text": "Alle im Aufgabenpaket gezählten Aufgaben sind als erledigt markiert. Die geschätzte Restzeit fällt dann auf 0."}}, {"@type": "Question", "name": "Berücksichtigt die Restzeit Pausen?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Sie basiert nur auf der eingegebenen Bearbeitungszeit pro Aufgabe."}}, {"@type": "Question", "name": "Kann ich damit mehrere Fächer zusammen planen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, wenn die Aufgaben ähnlich sind. Bei sehr unterschiedlichen Fächern sind getrennte Berechnungen meist aussagekräftiger."}}]}</script>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Wie plane ich unterschiedlich schwere Aufgaben?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Berechnen Sie kurze und lange Aufgaben getrennt. Addieren Sie die beiden Restzeiten."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Sind Pausen enthalten?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nur wenn Sie diese bereits in die durchschnittliche Dauer einrechnen. Planen Sie längere Pausen separat."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wann beträgt die Restzeit null?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sobald alle Aufgaben erledigt sind. Bei offenen Aufgaben setzt die Schätzung eine positive Bearbeitungszeit voraus."
+      }
+    }
+  ]
+}</script>
 
   <style>
     :root {
@@ -805,26 +834,24 @@
 
   <main class="page">
     <div class="breadcrumb">
-      <a href="/de/">Startseite</a> / <a href="/de/categories/learning-grades/">Lernen & Noten</a> / Hausaufgaben-Fortschrittsrechner
+      <a href="/de/">Startseite</a> / <a href="/de/categories/learning-grades/">Lernen & Noten</a> / Restzeit für Hausaufgaben berechnen
     </div>
 
     <div class="title-row">
-      <h1 class="page-title">Hausaufgaben-Fortschrittsrechner</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Hausaufgaben-Fortschrittsrechner zu Favoriten hinzufügen" aria-pressed="false">☆</button>
+      <h1 class="page-title">Restzeit für Hausaufgaben berechnen</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Restzeit für Hausaufgaben berechnen zu Favoriten hinzufügen" aria-pressed="false">☆</button>
     </div>
-    <p class="intro">
-      Mit diesem Hausaufgaben-Rechner können Sie abschätzen, welcher Anteil eines Aufgabenpakets bereits erledigt ist und wie viel Bearbeitungszeit voraussichtlich noch benötigt wird. Dazu tragen Sie die Gesamtzahl der Aufgaben, die bereits erledigten Aufgaben und die durchschnittliche Zeit pro verbleibender Aufgabe ein.<br><br>Die Zeitangabe ist eine Planungshilfe und kein Leistungsmaß. Wenn einzelne Aufgaben sehr unterschiedlich schwierig sind, ist es sinnvoll, eine realistische Durchschnittszeit zu verwenden oder die Schätzung später anzupassen.
-    </p>
+    <p class="intro">Wie lange dauern die restlichen Hausaufgaben? Berechnen Sie die offenen Aufgaben und die benötigte Zeit in Stunden und Minuten.</p>
     <noscript>
       <p class="noscript-notice">Dieser Rechner benötigt JavaScript, um die Ergebnisse zu aktualisieren. Aktivieren Sie JavaScript in Ihrem Browser und laden Sie die Seite anschließend neu.</p>
     </noscript>
 
-    <section class="calculator" aria-label="Hausaufgaben-Fortschrittsrechner">
+    <section class="calculator" aria-label="Restzeit für Hausaufgaben berechnen">
       <div class="panel input-panel">
         <h2 class="panel-title">Eingaben</h2>
 
         <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="done">Erledigte Aufgaben</label><div class="input-wrap"><input class="input-control" id="done" type="number" value="12" min="0" max="10000" step="1" /><span class="suffix">Aufgaben</span></div></div><div class="field"><label for="total">Aufgaben insgesamt</label><div class="input-wrap"><input class="input-control" id="total" type="number" value="20" min="1" max="10000" step="1" /><span class="suffix">Aufgaben</span></div></div><div class="field"><label for="minutes">Ø Minuten je Aufgabe</label><div class="input-wrap"><input class="input-control" id="minutes" type="number" value="18" min="0" max="10000" step="1" /><span class="suffix">Min</span></div></div></div>
+        <div class="field-grid"><div class="field"><label for="done">Erledigte Aufgaben</label><div class="input-wrap"><input class="input-control" id="done" type="number" required inputmode="numeric" value="12" min="0" max="10000" step="1" /><span class="suffix">Aufgaben</span></div></div><div class="field"><label for="total">Aufgaben insgesamt</label><div class="input-wrap"><input class="input-control" id="total" type="number" required inputmode="numeric" value="20" min="1" max="10000" step="1" /><span class="suffix">Aufgaben</span></div></div><div class="field"><label for="minutes">Ø Minuten je Aufgabe</label><div class="input-wrap"><input class="input-control" id="minutes" type="number" required inputmode="numeric" value="18" min="1" max="10000" step="1" /><span class="suffix">Min</span></div></div></div>
 
         <div class="actions">
 <button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
@@ -846,7 +873,7 @@
             
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Noch offen</span><strong id="stat1">—</strong></div><div class="result-row"><span>Geschätzte Restzeit</span><strong id="stat2">—</strong></div><div class="result-row"><span>Restzeit in Stunden</span><strong id="stat3">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Noch offen</span><strong id="stat1">—</strong></div><div class="result-row"><span>Geschätzte Restzeit</span><strong id="stat2">—</strong></div><div class="result-row"><span>Restzeit in Dezimalstunden</span><strong id="stat3">—</strong></div><div class="result-row"><span>Restzeit in Stunden und Minuten</span><strong id="plan">—</strong></div></div>
           </div>
         </div>
       </div>
@@ -864,7 +891,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <p><strong>1. Geben</strong> Geben Sie an, wie viele Aufgaben bereits vollständig erledigt sind.</p><p><strong>2. Tragen</strong> Tragen Sie die Gesamtzahl der Aufgaben des aktuellen Pakets ein.</p><p><strong>3. Schätzen</strong> Schätzen Sie die durchschnittliche Bearbeitungszeit für eine noch offene Aufgabe.</p><p><strong>4. Nutzen</strong> Nutzen Sie Fortschritt und Restzeit, um die verbleibende Arbeit auf verfügbare Lernzeiten zu verteilen.</p>
+            <p>Zählen Sie nur vollständig erledigte Aufgaben. Tragen Sie anschließend die Gesamtzahl und die durchschnittliche Dauer einer noch offenen Aufgabe ein. Für eine realistische Schätzung können Sie die Zeit für zwei oder drei ähnliche Aufgaben messen.</p>
           </div>
         </div>
       </article>
@@ -876,10 +903,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <p class="formula">Fortschritt (%) = erledigte Aufgaben ÷ Aufgaben insgesamt × 100. Restzeit = (Aufgaben insgesamt − erledigte Aufgaben) × Minuten je Aufgabe.</p>
-            <h3>Was das Ergebnis bedeutet</h3>
-            <p>Der Prozentwert zeigt den mengenmäßigen Fortschritt, während die Restzeit eine Schätzung des noch benötigten Zeitaufwands liefert.</p>
-            <p>Bei stark unterschiedlicher Aufgabenschwierigkeit kann die reale Restzeit deutlich vom Durchschnittswert abweichen.</p>
+            <span class="formula">Restzeit = (alle Aufgaben − erledigte Aufgaben) × Minuten je Aufgabe</span><p>Die Prozentzahl misst den Anteil erledigter Aufgaben. Bei unterschiedlich langen Aufgaben kann die Hälfte der Aufgaben deutlich mehr als die Hälfte der Zeit beanspruchen.</p>
           </div>
         </div>
       </article>
@@ -891,7 +915,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <p><strong>Gegeben:</strong> 12 von 20 Aufgaben erledigt, durchschnittlich 18 Minuten je offene Aufgabe.</p><p><strong>Berechnung:</strong> 12 ÷ 20 × 100 = 60,0 %. Offen sind 8 Aufgaben. 8 × 18 = 144 Minuten.</p><p><strong>Ergebnis:</strong> 60,0 % sind erledigt; die geschätzte Restzeit beträgt 144 Minuten beziehungsweise 2,40 Stunden.</p>
+            <p>Von 20 Aufgaben sind 12 erledigt. Das sind 60 %. Für die übrigen 8 Aufgaben brauchen Sie bei je 18 Minuten insgesamt 144 Minuten, also 2 Stunden und 24 Minuten.</p>
           </div>
         </div>
       </article>
@@ -903,7 +927,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">Soll ich nur vollständig erledigte Aufgaben zählen?</h3><p>Ja, wenn Sie einen klaren Fortschrittswert möchten. Teilweise bearbeitete Aufgaben können sonst den Prozentwert verzerren.</p></div><div class="faq-item"><h3 class="faq-question">Wie schätze ich die Minuten pro Aufgabe?</h3><p>Nutzen Sie am besten den Durchschnitt aus einigen bereits bearbeiteten, vergleichbaren Aufgaben. Bei stark schwankender Schwierigkeit sollten Sie großzügiger planen.</p></div><div class="faq-item"><h3 class="faq-question">Was bedeutet 100 % Fortschritt?</h3><p>Alle im Aufgabenpaket gezählten Aufgaben sind als erledigt markiert. Die geschätzte Restzeit fällt dann auf 0.</p></div><div class="faq-item"><h3 class="faq-question">Berücksichtigt die Restzeit Pausen?</h3><p>Nein. Sie basiert nur auf der eingegebenen Bearbeitungszeit pro Aufgabe.</p></div><div class="faq-item"><h3 class="faq-question">Kann ich damit mehrere Fächer zusammen planen?</h3><p>Ja, wenn die Aufgaben ähnlich sind. Bei sehr unterschiedlichen Fächern sind getrennte Berechnungen meist aussagekräftiger.</p></div>
+            <div class="faq-item"><h3 class="faq-question">Wie plane ich unterschiedlich schwere Aufgaben?</h3><p>Berechnen Sie kurze und lange Aufgaben getrennt. Addieren Sie die beiden Restzeiten.</p></div><div class="faq-item"><h3 class="faq-question">Sind Pausen enthalten?</h3><p>Nur wenn Sie diese bereits in die durchschnittliche Dauer einrechnen. Planen Sie längere Pausen separat.</p></div><div class="faq-item"><h3 class="faq-question">Wann beträgt die Restzeit null?</h3><p>Sobald alle Aufgaben erledigt sind. Bei offenen Aufgaben setzt die Schätzung eine positive Bearbeitungszeit voraus.</p></div>
           </div>
         </div>
       </article>
@@ -915,7 +939,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/de/calculator/student_lesson_calculator/"><span>Student Lesson Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/student_reading_calculator/"><span>Student Reading Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/student_revision_calculator/"><span>Student Revision Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/student_study_time_estimator/"><span>Student Study Time Estimator</span><span aria-hidden="true">→</span></a></div>
+            <div class="related-tools"><a class="related-link" href="/de/calculator/homework_homework_calculator/"><span>Hausaufgaben-Fortschritt in Prozent</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/student_lesson_calculator/"><span>Unterrichts-Fortschrittsrechner</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/student_reading_calculator/"><span>Lese-Fortschrittsrechner</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/student_revision_calculator/"><span>Lernzeit zum Wiederholen offener Themen</span><span aria-hidden="true">→</span></a></div>
           </div>
         </div>
       </article>
@@ -932,7 +956,7 @@
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Hausaufgaben-Fortschrittsrechner",
+      name: "Restzeit für Hausaufgaben berechnen",
       url: window.location.pathname
     };
 
@@ -951,8 +975,8 @@
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
       favoriteButton.setAttribute("aria-label", isFavorite
-        ? `Hausaufgaben-Fortschrittsrechner aus Favoriten entfernen`
-        : `Hausaufgaben-Fortschrittsrechner zu Favoriten hinzufügen`);
+        ? `Restzeit für Hausaufgaben berechnen aus Favoriten entfernen`
+        : `Restzeit für Hausaufgaben berechnen zu Favoriten hinzufügen`);
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -985,7 +1009,33 @@
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError(); const d=optionalNumber("done"),t=optionalNumber("total"),m=optionalNumber("minutes"); if(![d,t,m].every(Number.isFinite)) return invalidate("done","Bitte gültige Zahlen eingeben."); if(t<=0||d<0||d>t||m<0) return invalidate("done","Erledigte Aufgaben müssen zwischen 0 und der Gesamtzahl liegen."); const rem=t-d,pct=d/t*100,mins=rem*m; setText("mainResult",formatPercent(pct,1)); setText("stat1",formatNumber(rem,0)+" Aufgaben"); setText("stat2",formatNumber(mins,0)+" Min"); setText("stat3",formatNumber(mins/60,2)+" Std.");}
+    function clearResults() {
+      document.querySelectorAll('#mainResult, .result-breakdown strong').forEach(node => { node.textContent = '—'; });
+    }
+
+    function calculate() {
+      clearError();
+      clearResults();
+      const fields = ["done", "total", "minutes"];
+      for (const id of fields) {
+        const input = byId(id);
+        if (!input.validity.valid || !Number.isFinite(input.valueAsNumber)) {
+          const label = document.querySelector('label[for="' + id + '"]').textContent;
+          const kind = input.step === '1' ? 'eine ganze Zahl' : 'eine Zahl mit höchstens einer Nachkommastelle';
+          return invalidate(id, label + ': Bitte geben Sie ' + kind + ' zwischen ' +
+            formatNumber(input.min) + ' und ' + formatNumber(input.max) + ' ein.');
+        }
+      }
+      const [done, total, minutes] = fields.map(id => byId(id).valueAsNumber);
+      if (done > total) return invalidate('done', 'Die Zahl der erledigten Aufgaben darf die Gesamtzahl nicht überschreiten.');
+      const remaining = total - done;
+      const time = remaining * minutes;
+      setText('mainResult', formatPercent(100 * done / total, 2));
+      setText('stat1', formatNumber(remaining) + (remaining === 1 ? ' Aufgabe' : ' Aufgaben'));
+      setText('stat2', formatNumber(time) + ' Min.');
+      setText('stat3', formatNumber(time / 60, 2) + ' Std.');
+      setText('plan', formatNumber(Math.floor(time / 60)) + ' Std. ' + (time % 60) + ' Min.');
+    }
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });
@@ -996,6 +1046,7 @@
     document.querySelectorAll(".input-control").forEach(input => {
       input.addEventListener("input", () => {
         clearTimeout(autoTimer);
+        clearResults();
         autoTimer = setTimeout(calculate, 200);
       });
       input.addEventListener("change", calculate);
