@@ -4,7 +4,7 @@
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3030226322885854" crossorigin="anonymous"></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Measure a proposed pay raise in dollars and percent, then translate it into monthly, hourly, multi-year, and inflation-adjusted terms." />
+  <meta name="description" content="Compare current and proposed annual pay, including a recurring bonus. See the dollar change per month and hour, the percentage change and the effect of inflation." />
   <link rel="canonical" href="https://www.toolboxapp.cc/calculator/pay_raise_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/pay_raise_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/pay_raise_calculator/" />
@@ -13,12 +13,12 @@
   <title>Pay Raise Calculator | toolbox</title>
   <meta property="og:site_name" content="toolbox" />
   <meta property="og:title" content="Pay Raise Calculator | toolbox" />
-  <meta property="og:description" content="Measure a proposed pay raise in dollars and percent, then translate it into monthly, hourly, multi-year, and inflation-adjusted terms." />
+  <meta property="og:description" content="Compare current and proposed annual pay, including a recurring bonus. See the dollar change per month and hour, the percentage change and the effect of inflation." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.toolboxapp.cc/calculator/pay_raise_calculator/" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Pay Raise Calculator | toolbox" />
-  <meta name="twitter:description" content="Measure a proposed pay raise in dollars and percent, then translate it into monthly, hourly, multi-year, and inflation-adjusted terms." />
+  <meta name="twitter:description" content="Compare current and proposed annual pay, including a recurring bonus. See the dollar change per month and hour, the percentage change and the effect of inflation." />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -35,7 +35,7 @@
         "@type": "WebApplication",
         "name": "Pay Raise Calculator",
         "url": "https://www.toolboxapp.cc/calculator/pay_raise_calculator/",
-        "description": "Measure a proposed pay raise in dollars and percent, then translate it into monthly, hourly, multi-year, and inflation-adjusted terms.",
+        "description": "Compare current and proposed annual pay, including a recurring bonus. See the dollar change per month and hour, the percentage change and the effect of inflation.",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "browserRequirements": "Requires JavaScript"
@@ -43,7 +43,36 @@
     ]
   }
   </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What should I enter in the Pay Raise Calculator?","acceptedAnswer":{"@type":"Answer","text":"Use figures from the same time period and keep every monetary amount in the same currency."}},{"@type":"Question","name":"Does this tool include taxes?","acceptedAnswer":{"@type":"Answer","text":"No. Results are planning estimates before taxes unless an input explicitly accounts for them."}},{"@type":"Question","name":"Can I use a currency other than dollars?","acceptedAnswer":{"@type":"Answer","text":"Yes. The arithmetic is currency-neutral; treat the dollar symbol as your chosen currency and stay consistent."}},{"@type":"Question","name":"Why might my real result differ?","acceptedAnswer":{"@type":"Answer","text":"Taxes, benefit changes, and future raises are not included. Rounding and changing future inputs can also affect the outcome."}},{"@type":"Question","name":"How often should I update the estimate?","acceptedAnswer":{"@type":"Answer","text":"Recalculate whenever a major input changes so the comparison remains useful."}}]}</script>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Should I add a signing bonus?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Leave out one-time payments. The comparison repeats the annual bonus for every year, so including a signing bonus would overstate the difference."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does the real change differ from the raise minus inflation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The calculator divides the pay ratio by the price ratio to measure the change in purchasing power over one year."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How are hourly and monthly amounts calculated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The annual difference is divided by 52 times your weekly hours or by 12 months. The amounts are before taxes."
+      }
+    }
+  ]
+}</script>
 
   <style>
     :root {
@@ -810,9 +839,7 @@
       <h1 class="page-title">Pay Raise Calculator</h1>
       <button class="favorite-button" id="favoriteButton" type="button" aria-label="Add Pay Raise Calculator to favorites" aria-pressed="false">☆</button>
     </div>
-    <p class="intro">
-      Measure a proposed pay raise in dollars and percent, then translate it into monthly, hourly, multi-year, and inflation-adjusted terms.
-    </p>
+    <p class="intro">Compare current and proposed annual pay, including a recurring bonus. See the dollar change per month and hour, the percentage change and the effect of inflation.</p>
     <noscript>
       <p class="noscript-notice">This calculator requires JavaScript to update results. Enable JavaScript in your browser, then reload this page.</p>
     </noscript>
@@ -822,7 +849,7 @@
         <h2 class="panel-title">Your inputs</h2>
 
         <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="current">Current annual pay</label><div class="input-wrap has-prefix"><span class="input-prefix">$</span><input class="input-control" id="current" type="number" value="60000" min="0" max="1000000000" step="1000" inputmode="decimal" /></div></div>,<div class="field"><label for="newpay">New annual pay</label><div class="input-wrap has-prefix"><span class="input-prefix">$</span><input class="input-control" id="newpay" type="number" value="66000" min="0" max="1000000000" step="1000" inputmode="decimal" /></div></div>,<div class="field"><label for="bonus">New annual bonus (optional)</label><div class="input-wrap has-prefix"><span class="input-prefix">$</span><input class="input-control" id="bonus" type="number" value="0" min="0" max="1000000000" step="500" inputmode="decimal" /></div></div>,<div class="field"><label for="years">Years to compare</label><div class="input-wrap has-suffix"><input class="input-control" id="years" type="number" value="5" min="1" max="30" step="1" inputmode="decimal" /><span class="input-suffix">years</span></div></div>,<div class="field"><label for="hours">Work hours per week</label><div class="input-wrap has-suffix"><input class="input-control" id="hours" type="number" value="40" min="0.1" max="168" step="0.5" inputmode="decimal" /><span class="input-suffix">hours</span></div></div>,<div class="field"><label for="inflation">Inflation benchmark</label><div class="input-wrap has-suffix"><input class="input-control" id="inflation" type="number" value="3" min="-20" max="100" step="0.1" inputmode="decimal" /><span class="input-suffix">%</span></div></div></div>
+        <div class="field-grid"><div class="field"><label for="current">Current annual pay including bonus</label><div class="input-wrap has-prefix"><span class="input-prefix">$</span><input class="input-control" id="current" type="number" required inputmode="decimal" value="60000" min="0.01" max="1000000000" step="0.01" /></div></div><div class="field"><label for="newpay">New annual base pay</label><div class="input-wrap has-prefix"><span class="input-prefix">$</span><input class="input-control" id="newpay" type="number" required inputmode="decimal" value="66000" min="0" max="1000000000" step="0.01" /></div></div><div class="field"><label for="bonus">New annual bonus (optional)</label><div class="input-wrap has-prefix"><span class="input-prefix">$</span><input class="input-control" id="bonus" type="number" inputmode="decimal" value="0" min="0" max="1000000000" step="0.01" /></div></div><div class="field"><label for="years">Years to compare</label><div class="input-wrap has-suffix"><input class="input-control" id="years" type="number" required inputmode="numeric" value="5" min="1" max="30" step="1" /><span class="input-suffix">years</span></div></div><div class="field"><label for="hours">Work hours per week</label><div class="input-wrap has-suffix"><input class="input-control" id="hours" type="number" required inputmode="decimal" value="40" min="0.1" max="168" step="0.01" /><span class="input-suffix">hours</span></div></div><div class="field"><label for="inflation">Inflation benchmark</label><div class="input-wrap has-suffix"><input class="input-control" id="inflation" type="number" required inputmode="decimal" value="3" min="-20" max="100" step="0.01" /><span class="input-suffix">%</span></div></div></div>
 
         <div class="actions">
 <button class="button button-secondary" id="resetButton" type="button">Reset</button>
@@ -844,7 +871,7 @@
             
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-stat"><span>Raise percentage</span><strong id="percent">—</strong></div><div class="result-stat"><span>Monthly increase</span><strong id="monthlyIncrease">—</strong></div><div class="result-stat"><span>Hourly increase</span><strong id="hourlyIncrease">—</strong></div><div class="result-stat"><span>Increase across comparison</span><strong id="multiYear">—</strong></div><div class="result-stat"><span>Raise above inflation</span><strong id="realRaise">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-stat"><span>Raise percentage</span><strong id="percent">—</strong></div><div class="result-stat"><span>Monthly increase</span><strong id="monthlyIncrease">—</strong></div><div class="result-stat"><span>Hourly increase</span><strong id="hourlyIncrease">—</strong></div><div class="result-stat"><span>Increase across comparison</span><strong id="multiYear">—</strong></div><div class="result-stat"><span>Inflation-adjusted change</span><strong id="realRaise">—</strong></div></div>
           </div>
         </div>
       </div>
@@ -862,7 +889,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <ol><li>Enter the requested amounts and assumptions.</li><li>Keep time periods and units consistent.</li><li>Review the main result and the supporting comparisons.</li><li>Change one input at a time to test alternatives.</li></ol>
+            <p>Enter current annual compensation including any recurring bonus. Enter the proposed base pay and its annual bonus separately. Use the same weekly working hours for both jobs. Set the comparison period in whole years.</p>
           </div>
         </div>
       </article>
@@ -874,10 +901,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <p><strong>Annual increase = new pay + new bonus − current pay. Raise percentage = annual increase ÷ current pay × 100.</strong></p>
-            <h3>What the result means</h3>
-            <p>The main result summarizes the calculation using the values currently shown above. Supporting figures expose the most useful tradeoffs instead of hiding them in one total.</p>
-            <p>Taxes, benefit changes, and future raises are not included.</p>
+            <span class="formula">Annual change = proposed base pay + annual bonus − current total pay<br>Change (%) = annual change ÷ current total pay × 100<br>Real change (%) = ((new total ÷ current total) ÷ (1 + inflation ÷ 100) − 1) × 100</span>
           </div>
         </div>
       </article>
@@ -889,7 +913,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <p>Moving from $60,000 to $66,000 produces a $6,000 annual increase, a 10% raise, or $500 more per month before deductions.</p>
+            <p>Current pay of $60,000 and a new offer of $65,000 plus a $1,000 annual bonus give a $6,000 increase. That is $500 a month and 10% before inflation. At 3% inflation, the real increase is 6.80%. Over five years the nominal difference totals $30,000 if both amounts stay constant.</p>
           </div>
         </div>
       </article>
@@ -901,7 +925,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <div class="faq-item"><h3>What should I enter in the Pay Raise Calculator?</h3><p>Use figures from the same time period and keep every monetary amount in the same currency.</p></div><div class="faq-item"><h3>Does this tool include taxes?</h3><p>No. Results are planning estimates before taxes unless an input explicitly accounts for them.</p></div><div class="faq-item"><h3>Can I use a currency other than dollars?</h3><p>Yes. The arithmetic is currency-neutral; treat the dollar symbol as your chosen currency and stay consistent.</p></div><div class="faq-item"><h3>Why might my real result differ?</h3><p>Taxes, benefit changes, and future raises are not included. Rounding and changing future inputs can also affect the outcome.</p></div><div class="faq-item"><h3>How often should I update the estimate?</h3><p>Recalculate whenever a major input changes so the comparison remains useful.</p></div>
+            <div class="faq-item"><h3 class="faq-question">Should I add a signing bonus?</h3><p>Leave out one-time payments. The comparison repeats the annual bonus for every year, so including a signing bonus would overstate the difference.</p></div><div class="faq-item"><h3 class="faq-question">Why does the real change differ from the raise minus inflation?</h3><p>The calculator divides the pay ratio by the price ratio to measure the change in purchasing power over one year.</p></div><div class="faq-item"><h3 class="faq-question">How are hourly and monthly amounts calculated?</h3><p>The annual difference is divided by 52 times your weekly hours or by 12 months. The amounts are before taxes.</p></div>
           </div>
         </div>
       </article>
@@ -913,7 +937,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <div class="related-tools"><a href="/calculator/annual_bonus_calculator/">Annual Bonus Calculator</a><a href="/calculator/annual_commission_calculator/">Annual Commission Calculator</a><a href="/calculator/annual_net_pay_calculator/">Annual Net Pay Calculator</a><a href="/calculator/annual_overtime_calculator/">Annual Overtime Calculator</a></div>
+            <div class="related-tools"><a href="/calculator/salary_increase_calculator/">Salary Increase Calculator</a><a href="/calculator/hourly_to_salary_calculator/">Hourly to Salary Calculator</a><a href="/calculator/salary_to_hourly_calculator/">Salary to Hourly Calculator</a><a href="/calculator/annual_bonus_calculator/">Annual Bonus Calculator</a></div>
           </div>
         </div>
       </article>
@@ -981,7 +1005,36 @@
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError();const ids=["current","newpay","years","hours","inflation"];if(ids.some(id=>!finite(byId(id).value)))return invalidate("current","Enter valid required values.");const c=+byId("current").value,n=+byId("newpay").value,b=optionalNumber("bonus",0),y=+byId("years").value,h=+byId("hours").value,i=+byId("inflation").value;if(c<=0||n<0||b<0||y<=0||h<=0||i<=-100)return invalidate("current","Current pay, years, and hours must be positive.");const inc=n+b-c,pct=inc/c*100,real=((n+b)/c/(1+i/100)-1)*100;setText("mainResult",formatMoney(inc,"USD",0));setText("percent",formatPercent(pct,2));setText("monthlyIncrease",formatMoney(inc/12));setText("hourlyIncrease",formatMoney(inc/(52*h)));setText("multiYear",formatMoney(inc*y,"USD",0));setText("realRaise",formatPercent(real,2));}
+    function clearResults() {
+      document.querySelectorAll('#mainResult, .result-breakdown strong').forEach(node => { node.textContent = '—'; });
+    }
+
+    function calculate() {
+      clearError();
+      clearResults();
+      const fields = ["current", "newpay", "bonus", "years", "hours", "inflation"];
+      for (const id of fields) {
+        const input = byId(id);
+        if (!input.validity.valid || (input.value !== '' && !Number.isFinite(input.valueAsNumber))) {
+          const label = document.querySelector('label[for="' + id + '"]').textContent;
+          const hint = id === 'years' ? 'Enter a whole number of years from 1 to 30.' : 'Enter a value from ' + formatNumber(input.min) + ' to ' + formatNumber(input.max) + ' with up to two decimal places.';
+          return invalidate(id, label + ': ' + hint);
+        }
+      }
+      const [current, newpay, bonus, years, hours, inflation] = fields.map(id => byId(id).valueAsNumber || 0);
+      const cents = amount => Math.round(amount * 100);
+      const previous = cents(current);
+      const proposed = cents(newpay) + cents(bonus);
+      const change = proposed - previous;
+      const inflationFactor = 10000 + Math.round(inflation * 100);
+      const real = (proposed * 10000 - previous * inflationFactor) / (previous * inflationFactor);
+      setText('mainResult', formatMoney(change / 100));
+      setText('percent', formatPercent(change * 100 / previous, 2));
+      setText('monthlyIncrease', formatMoney(change / 1200));
+      setText('hourlyIncrease', formatMoney(change / (52 * cents(hours))));
+      setText('multiYear', formatMoney(change * years / 100));
+      setText('realRaise', formatPercent(real * 100, 2));
+    }
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });
@@ -992,6 +1045,7 @@
     document.querySelectorAll(".input-control").forEach(input => {
       input.addEventListener("input", () => {
         clearTimeout(autoTimer);
+        clearResults();
         autoTimer = setTimeout(calculate, 200);
       });
       input.addEventListener("change", calculate);

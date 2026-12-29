@@ -5,7 +5,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Berechnen Sie neues Jahresgehalt, zusätzlichen Monatsbetrag und absolute Erhöhung aus aktuellem Gehalt und prozentualer Gehaltserhöhung." />
+  <meta name="description" content="Berechnen Sie aus Ihrem Bruttojahresgehalt und einem Prozentsatz das neue Gehalt sowie die Differenz pro Monat und Jahr." />
   <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/pay_raise_calculator/" />
   <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/pay_raise_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/pay_raise_calculator/" />
@@ -13,15 +13,15 @@
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/pay_raise_calculator/" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-  <title>Gehaltserhöhungs-Rechner | toolbox</title>
+  <title>Gehaltserhöhung berechnen mit Prozentsatz | toolbox</title>
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Gehaltserhöhungs-Rechner | toolbox" />
-  <meta property="og:description" content="Berechnen Sie neues Jahresgehalt, zusätzlichen Monatsbetrag und absolute Erhöhung aus aktuellem Gehalt und prozentualer Gehaltserhöhung." />
+  <meta property="og:title" content="Gehaltserhöhung berechnen mit Prozentsatz | toolbox" />
+  <meta property="og:description" content="Berechnen Sie aus Ihrem Bruttojahresgehalt und einem Prozentsatz das neue Gehalt sowie die Differenz pro Monat und Jahr." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/pay_raise_calculator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Gehaltserhöhungs-Rechner | toolbox" />
-  <meta name="twitter:description" content="Berechnen Sie neues Jahresgehalt, zusätzlichen Monatsbetrag und absolute Erhöhung aus aktuellem Gehalt und prozentualer Gehaltserhöhung." />
+  <meta name="twitter:title" content="Gehaltserhöhung berechnen mit Prozentsatz | toolbox" />
+  <meta name="twitter:description" content="Berechnen Sie aus Ihrem Bruttojahresgehalt und einem Prozentsatz das neue Gehalt sowie die Differenz pro Monat und Jahr." />
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3030226322885854"
      crossorigin="anonymous"></script>
   <script type="application/ld+json">
@@ -33,14 +33,14 @@
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://www.toolboxapp.cc/de/" },
           { "@type": "ListItem", "position": 2, "name": "Jobs, Gehalt &amp; Personal", "item": "https://www.toolboxapp.cc/de/categories/jobs-pay-workforce/" },
-          { "@type": "ListItem", "position": 3, "name": "Gehaltserhöhungs-Rechner", "item": "https://www.toolboxapp.cc/de/calculator/pay_raise_calculator/" }
+          { "@type": "ListItem", "position": 3, "name": "Gehaltserhöhung berechnen mit Prozentsatz", "item": "https://www.toolboxapp.cc/de/calculator/pay_raise_calculator/" }
         ]
       },
       {
         "@type": "WebApplication",
-        "name": "Gehaltserhöhungs-Rechner",
+        "name": "Gehaltserhöhung berechnen mit Prozentsatz",
         "url": "https://www.toolboxapp.cc/de/calculator/pay_raise_calculator/",
-        "description": "Berechnen Sie neues Jahresgehalt, zusätzlichen Monatsbetrag und absolute Erhöhung aus aktuellem Gehalt und prozentualer Gehaltserhöhung.",
+        "description": "Berechnen Sie aus Ihrem Bruttojahresgehalt und einem Prozentsatz das neue Gehalt sowie die Differenz pro Monat und Jahr.",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Alle",
         "browserRequirements": "JavaScript erforderlich"
@@ -48,54 +48,36 @@
     ]
   }
   </script>
-  <script type="application/ld+json">
-{
+  <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Wie berechne ich eine feste Erhöhung in Euro?",
+      "name": "Wie gebe ich eine Kürzung ein?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Teilen Sie den gewünschten Euro-Mehrbetrag durch das aktuelle Jahresgehalt und multiplizieren Sie das Ergebnis mit 100. Diesen Prozentsatz können Sie anschließend eingeben."
+        "text": "Für eine Kürzung um 5 % geben Sie −5 ein. Eine Kürzung um 100 % ergibt ein Gehalt von null."
       }
     },
     {
       "@type": "Question",
-      "name": "Kann ich auch eine Gehaltskürzung berechnen?",
+      "name": "Sind Sonderzahlungen enthalten?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. Ein negativer Prozentsatz reduziert das Gehalt. Der Rechner verhindert lediglich Ergebnisse unter 0 €."
+        "text": "Nur wenn Sie diese in das Jahresbrutto einrechnen. Bei ungleichen Zahlungen ist der Monatswert ein Durchschnitt."
       }
     },
     {
       "@type": "Question",
-      "name": "Warum ist der monatliche Wert nur ein Durchschnitt?",
+      "name": "Was mache ich bei einem festen Gehaltsangebot?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ein Jahresgehalt wird hier durch 12 geteilt. Sonderzahlungen, 13. Gehalt oder ungleich verteilte Auszahlungen können reale Monatsabrechnungen abweichen lassen."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Zeigt der Rechner mein neues Nettogehalt?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Nein. Dafür wären persönliche steuerliche und sozialversicherungsrechtliche Angaben erforderlich."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Wie vergleiche ich eine Erhöhung mit Inflation?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sie können die Gehaltserhöhung zunächst separat berechnen. Für einen Kaufkraftvergleich müssten Sie sie anschließend einer Inflationsrate gegenüberstellen."
+        "text": "Wenn beide Jahresgehälter bekannt sind, können Sie mit dem Gehaltsvergleich den Prozentsatz ermitteln."
       }
     }
   ]
-}
-</script>
+}</script>
 
   <style>
     :root {
@@ -854,26 +836,24 @@
 
   <main class="page">
     <div class="breadcrumb">
-      <a href="/de/">Startseite</a> / <a href="/de/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a> / Gehaltserhöhungs-Rechner
+      <a href="/de/">Startseite</a> / <a href="/de/categories/jobs-pay-workforce/">Jobs, Gehalt &amp; Personal</a> / Gehaltserhöhung berechnen mit Prozentsatz
     </div>
 
     <div class="title-row">
-      <h1 class="page-title">Gehaltserhöhungs-Rechner</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Gehaltserhöhungs-Rechner zu Favoriten hinzufügen" aria-pressed="false">☆</button>
+      <h1 class="page-title">Gehaltserhöhung berechnen mit Prozentsatz</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Gehaltserhöhung berechnen mit Prozentsatz zu Favoriten hinzufügen" aria-pressed="false">☆</button>
     </div>
-    <p class="intro">
-      Mit dem Gehaltserhöhungs-Rechner sehen Sie, wie sich eine prozentuale Erhöhung auf Ihr Bruttojahresgehalt und den monatlichen Durchschnitt auswirkt. Sie geben das aktuelle Jahresgehalt und den vereinbarten oder gewünschten Erhöhungssatz ein.<br><br>Der Rechner eignet sich für Gehaltsgespräche, Angebotsvergleiche und Budgetplanung. Er zeigt Bruttowerte; wie viel davon netto ankommt, hängt von individuellen Steuer- und Abgabenfaktoren ab und kann nicht allein aus dem Erhöhungsprozentsatz abgeleitet werden.
-    </p>
+    <p class="intro">Berechnen Sie aus Ihrem Bruttojahresgehalt und einem Prozentsatz das neue Gehalt sowie die Differenz pro Monat und Jahr.</p>
     <noscript>
       <p class="noscript-notice">Dieser Rechner benötigt JavaScript, um die Ergebnisse zu aktualisieren. Aktivieren Sie JavaScript in Ihrem Browser und laden Sie die Seite anschließend neu.</p>
     </noscript>
 
-    <section class="calculator" aria-label="Gehaltserhöhungs-Rechner">
+    <section class="calculator" aria-label="Gehaltserhöhung berechnen mit Prozentsatz">
       <div class="panel input-panel">
         <h2 class="panel-title">Aktuelles Gehalt und Erhöhung</h2>
 
         <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="salary">Aktuelles Bruttojahresgehalt</label><div class="input-wrap"><input class="input-control" id="salary" type="number" value="50000" min="0" max="10000000" step="100" /><span class="suffix">€</span></div></div><div class="field"><label for="raise">Gehaltserhöhung</label><div class="input-wrap"><input class="input-control" id="raise" type="number" value="6" min="-100" max="1000" step="0.1" /><span class="suffix">%</span></div></div></div>
+        <div class="field-grid"><div class="field"><label for="salary">Aktuelles Bruttojahresgehalt</label><div class="input-wrap"><input class="input-control" id="salary" type="number" required inputmode="decimal" value="50000" min="0" max="10000000" step="0.01" /><span class="suffix">€</span></div></div><div class="field"><label for="raise">Gehaltserhöhung</label><div class="input-wrap"><input class="input-control" id="raise" type="number" required inputmode="decimal" value="6" min="-100" max="1000" step="0.01" /><span class="suffix">%</span></div></div></div>
 
         <div class="actions">
 <button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
@@ -895,7 +875,7 @@
             
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Mehrbetrag pro Jahr</span><strong id="annualIncrease">—</strong></div><div class="result-row"><span>Mehrbetrag pro Monat</span><strong id="monthlyIncrease">—</strong></div><div class="result-row"><span>Neuer Monatsdurchschnitt</span><strong id="newMonthly">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Differenz pro Jahr</span><strong id="annualIncrease">—</strong></div><div class="result-row"><span>Differenz pro Monat</span><strong id="monthlyIncrease">—</strong></div><div class="result-row"><span>Neuer Monatsdurchschnitt</span><strong id="newMonthly">—</strong></div></div>
           </div>
         </div>
       </div>
@@ -913,7 +893,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <ol><li>Geben Sie Ihr aktuelles Bruttojahresgehalt ein.</li><li>Tragen Sie die prozentuale Erhöhung ein. Für eine Kürzung können Sie auch einen negativen Wert verwenden, solange das Ergebnis nicht unter 0 fällt.</li><li>Prüfen Sie das neue Jahresgehalt.</li><li>Sehen Sie sich den absoluten Mehrbetrag pro Jahr und pro durchschnittlichem Monat an.</li></ol>
+            <p>Tragen Sie Ihr bisheriges Jahresbrutto ein. Geben Sie den Prozentsatz der Erhöhung an. Für eine Kürzung verwenden Sie einen negativen Wert. Die Monatsangaben beziehen sich auf zwölf gleich hohe Zahlungen.</p>
           </div>
         </div>
       </article>
@@ -925,10 +905,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <span class="formula">Erhöhungsbetrag = aktuelles Gehalt × (Erhöhung / 100)<br>Neues Gehalt = aktuelles Gehalt + Erhöhungsbetrag</span><p>Monatswerte werden durch Division der Jahreswerte durch 12 berechnet.</p>
-            <h3>Was das Ergebnis bedeutet</h3>
-            <p>Das Hauptergebnis zeigt das neue Bruttojahresgehalt nach Anwendung der eingegebenen prozentualen Veränderung.</p>
-            <p>Eine prozentuale Bruttoerhöhung führt nicht automatisch zur gleichen prozentualen Nettoerhöhung.</p>
+            <span class="formula">Änderung pro Jahr = Jahresbrutto × Prozentsatz ÷ 100<br>Neues Jahresbrutto = bisheriges Jahresbrutto + Änderung<br>Monatliche Differenz = Änderung ÷ 12</span>
           </div>
         </div>
       </article>
@@ -940,7 +917,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <p><strong>Gegeben:</strong> 50.000 € Jahresgehalt und 6 % Erhöhung.</p><p><strong>Berechnung:</strong> Erhöhungsbetrag = 50.000 × 0,06 = 3.000 €. Neues Gehalt = 53.000 €. Monatlicher Mehrbetrag = 3.000 / 12 = 250 €.</p><p><strong>Ergebnis:</strong> Das neue Bruttojahresgehalt beträgt 53.000 €, also durchschnittlich 250 € mehr brutto pro Monat.</p>
+            <p>Bei 50.000 € Jahresbrutto und 6 % Erhöhung kommen jährlich 3.000 € hinzu. Das neue Brutto beträgt 53.000 € im Jahr. Bei zwölf Zahlungen sind das im Durchschnitt 4.416,67 € im Monat, also 250 € mehr.</p>
           </div>
         </div>
       </article>
@@ -952,7 +929,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">Wie berechne ich eine feste Erhöhung in Euro?</h3><p>Teilen Sie den gewünschten Euro-Mehrbetrag durch das aktuelle Jahresgehalt und multiplizieren Sie das Ergebnis mit 100. Diesen Prozentsatz können Sie anschließend eingeben.</p></div><div class="faq-item"><h3 class="faq-question">Kann ich auch eine Gehaltskürzung berechnen?</h3><p>Ja. Ein negativer Prozentsatz reduziert das Gehalt. Der Rechner verhindert lediglich Ergebnisse unter 0 €.</p></div><div class="faq-item"><h3 class="faq-question">Warum ist der monatliche Wert nur ein Durchschnitt?</h3><p>Ein Jahresgehalt wird hier durch 12 geteilt. Sonderzahlungen, 13. Gehalt oder ungleich verteilte Auszahlungen können reale Monatsabrechnungen abweichen lassen.</p></div><div class="faq-item"><h3 class="faq-question">Zeigt der Rechner mein neues Nettogehalt?</h3><p>Nein. Dafür wären persönliche steuerliche und sozialversicherungsrechtliche Angaben erforderlich.</p></div><div class="faq-item"><h3 class="faq-question">Wie vergleiche ich eine Erhöhung mit Inflation?</h3><p>Sie können die Gehaltserhöhung zunächst separat berechnen. Für einen Kaufkraftvergleich müssten Sie sie anschließend einer Inflationsrate gegenüberstellen.</p></div>
+            <div class="faq-item"><h3 class="faq-question">Wie gebe ich eine Kürzung ein?</h3><p>Für eine Kürzung um 5 % geben Sie −5 ein. Eine Kürzung um 100 % ergibt ein Gehalt von null.</p></div><div class="faq-item"><h3 class="faq-question">Sind Sonderzahlungen enthalten?</h3><p>Nur wenn Sie diese in das Jahresbrutto einrechnen. Bei ungleichen Zahlungen ist der Monatswert ein Durchschnitt.</p></div><div class="faq-item"><h3 class="faq-question">Was mache ich bei einem festen Gehaltsangebot?</h3><p>Wenn beide Jahresgehälter bekannt sind, können Sie mit dem Gehaltsvergleich den Prozentsatz ermitteln.</p></div>
           </div>
         </div>
       </article>
@@ -964,7 +941,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/de/calculator/hourly_to_salary_calculator/"><span>Hourly to Salary Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/salary_to_hourly_calculator/"><span>Salary to Hourly Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/annual_bonus_calculator/"><span>Annual Bonus Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/annual_pay_calculator/"><span>Annual Pay Calculator</span><span aria-hidden="true">→</span></a></div>
+            <div class="related-tools"><a class="related-link" href="/de/calculator/salary_increase_calculator/"><span>Gehaltsvergleich zwischen altem und neuem Gehalt</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/hourly_to_salary_calculator/"><span>Stundenlohn in Jahresgehalt umrechnen</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/salary_to_hourly_calculator/"><span>Jahresgehalt in Stundenlohn umrechnen</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/annual_bonus_calculator/"><span>Jahresbonus berechnen</span><span aria-hidden="true">→</span></a></div>
           </div>
         </div>
       </article>
@@ -981,7 +958,7 @@
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Gehaltserhöhungs-Rechner",
+      name: "Gehaltserhöhung berechnen mit Prozentsatz",
       url: window.location.pathname
     };
 
@@ -1000,8 +977,8 @@
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
       favoriteButton.setAttribute("aria-label", isFavorite
-        ? `Gehaltserhöhungs-Rechner aus Favoriten entfernen`
-        : `Gehaltserhöhungs-Rechner zu Favoriten hinzufügen`);
+        ? `Gehaltserhöhung berechnen mit Prozentsatz aus Favoriten entfernen`
+        : `Gehaltserhöhung berechnen mit Prozentsatz zu Favoriten hinzufügen`);
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -1034,7 +1011,35 @@
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError(); const salary=Number(byId("salary").value), raise=Number(byId("raise").value); if(!finite(salary)||salary<0) return invalidate("salary","Bitte geben Sie ein nichtnegatives Jahresgehalt ein."); if(!finite(raise)) return invalidate("raise","Bitte geben Sie einen gültigen Prozentsatz ein."); const inc=salary*raise/100, newSalary=salary+inc; if(newSalary<0) return invalidate("raise","Die Änderung darf das Gehalt nicht unter 0 € senken."); setText("mainResult",formatMoney(newSalary)); setText("annualIncrease",formatMoney(inc)); setText("monthlyIncrease",formatMoney(inc/12)); setText("newMonthly",formatMoney(newSalary/12));}
+    function clearResults() {
+      document.querySelectorAll('#mainResult, .result-breakdown strong').forEach(node => { node.textContent = '—'; });
+    }
+
+    function calculate() {
+      clearError();
+      clearResults();
+      const fields = ["salary", "raise"];
+      for (const id of fields) {
+        const input = byId(id);
+        if (!input.validity.valid || (input.value !== '' && !Number.isFinite(input.valueAsNumber))) {
+          const label = document.querySelector('label[for="' + id + '"]').textContent;
+          const hint = 'Geben Sie einen Wert zwischen ' + formatNumber(input.min) + ' und ' + formatNumber(input.max) + ' mit höchstens zwei Nachkommastellen ein.';
+          return invalidate(id, label + ': ' + hint);
+        }
+      }
+      const [salary, raise] = fields.map(id => byId(id).valueAsNumber || 0);
+      const cents = amount => Math.round(amount * 100);
+      // Multiply cents by basis points, then round the change once to the nearest cent.
+      const base = cents(salary);
+      const scaled = BigInt(base) * BigInt(Math.round(raise * 100));
+      const adjustment = Number((scaled + (scaled < 0n ? -5000n : 5000n)) / 10000n);
+      const change = adjustment;
+      const next = base + change;
+      setText('mainResult', formatMoney(next / 100, 'EUR'));
+      setText('annualIncrease', formatMoney(change / 100, 'EUR'));
+      setText('monthlyIncrease', formatMoney(change / 1200, 'EUR'));
+      setText('newMonthly', formatMoney(next / 1200, 'EUR'));
+    }
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });
@@ -1045,6 +1050,7 @@
     document.querySelectorAll(".input-control").forEach(input => {
       input.addEventListener("input", () => {
         clearTimeout(autoTimer);
+        clearResults();
         autoTimer = setTimeout(calculate, 200);
       });
       input.addEventListener("change", calculate);

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Der Gehaltssteigerungs-Rechner vergleicht ein bisheriges mit einem neuen Jahresgehalt und berechnet sowohl den absoluten Mehrbetrag als auch die prozentual" />
+  <meta name="description" content="Vergleichen Sie zwei Bruttojahresgehälter. Ermitteln Sie den prozentualen Unterschied und die jährliche und monatliche Differenz in Euro." />
   <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/salary_increase_calculator/" />
   <link rel="alternate" hreflang="de" href="https://www.toolboxapp.cc/de/calculator/salary_increase_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/salary_increase_calculator/" />
@@ -11,15 +11,15 @@
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/salary_increase_calculator/" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-  <title>Gehaltssteigerungs-Rechner | toolbox</title>
+  <title>Gehaltsvergleich zwischen altem und neuem Gehalt | toolbox</title>
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="Gehaltssteigerungs-Rechner | toolbox" />
-  <meta property="og:description" content="Der Gehaltssteigerungs-Rechner vergleicht ein bisheriges mit einem neuen Jahresgehalt und berechnet sowohl den absoluten Mehrbetrag als auch die prozentual" />
+  <meta property="og:title" content="Gehaltsvergleich zwischen altem und neuem Gehalt | toolbox" />
+  <meta property="og:description" content="Vergleichen Sie zwei Bruttojahresgehälter. Ermitteln Sie den prozentualen Unterschied und die jährliche und monatliche Differenz in Euro." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/salary_increase_calculator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Gehaltssteigerungs-Rechner | toolbox" />
-  <meta name="twitter:description" content="Der Gehaltssteigerungs-Rechner vergleicht ein bisheriges mit einem neuen Jahresgehalt und berechnet sowohl den absoluten Mehrbetrag als auch die prozentual" />
+  <meta name="twitter:title" content="Gehaltsvergleich zwischen altem und neuem Gehalt | toolbox" />
+  <meta name="twitter:description" content="Vergleichen Sie zwei Bruttojahresgehälter. Ermitteln Sie den prozentualen Unterschied und die jährliche und monatliche Differenz in Euro." />
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3030226322885854"
      crossorigin="anonymous"></script>
   <script type="application/ld+json">
@@ -31,14 +31,14 @@
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://www.toolboxapp.cc/de/" },
           { "@type": "ListItem", "position": 2, "name": "Jobs, Gehalt & Personal", "item": "https://www.toolboxapp.cc/de/categories/jobs-pay-workforce/" },
-          { "@type": "ListItem", "position": 3, "name": "Gehaltssteigerungs-Rechner", "item": "https://www.toolboxapp.cc/de/calculator/salary_increase_calculator/" }
+          { "@type": "ListItem", "position": 3, "name": "Gehaltsvergleich zwischen altem und neuem Gehalt", "item": "https://www.toolboxapp.cc/de/calculator/salary_increase_calculator/" }
         ]
       },
       {
         "@type": "WebApplication",
-        "name": "Gehaltssteigerungs-Rechner",
+        "name": "Gehaltsvergleich zwischen altem und neuem Gehalt",
         "url": "https://www.toolboxapp.cc/de/calculator/salary_increase_calculator/",
-        "description": "Der Gehaltssteigerungs-Rechner vergleicht ein bisheriges mit einem neuen Jahresgehalt und berechnet sowohl den absoluten Mehrbetrag als auch die prozentual",
+        "description": "Vergleichen Sie zwei Bruttojahresgehälter. Ermitteln Sie den prozentualen Unterschied und die jährliche und monatliche Differenz in Euro.",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Alle",
         "browserRequirements": "JavaScript erforderlich"
@@ -46,54 +46,36 @@
     ]
   }
   </script>
-  <script type="application/ld+json">
-{
+  <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Kann der Rechner auch eine Gehaltssenkung anzeigen?",
+      "name": "Warum muss das bisherige Gehalt positiv sein?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. Liegt das neue Gehalt unter dem bisherigen, werden Mehrbetrag und Prozentwert negativ."
+        "text": "Das bisherige Gehalt ist der Bezugswert der Prozentrechnung. Bei null ist der prozentuale Unterschied nicht definiert."
       }
     },
     {
       "@type": "Question",
-      "name": "Warum braucht das bisherige Gehalt einen Wert über 0?",
+      "name": "Wie wird ein niedrigeres Angebot angezeigt?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Die prozentuale Veränderung verwendet das bisherige Gehalt als Nenner. Bei 0 wäre die Prozentberechnung nicht definiert."
+        "text": "Ein Minuszeichen zeigt eine Kürzung an. Bei einem neuen Gehalt von null beträgt die Änderung −100 %."
       }
     },
     {
       "@type": "Question",
-      "name": "Ist der monatliche Unterschied netto oder brutto?",
+      "name": "Ist die Monatsdifferenz der Nettobetrag?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Brutto. Er wird lediglich als Jahresdifferenz geteilt durch zwölf berechnet."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Soll ich Bonuszahlungen einbeziehen?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Nur wenn Sie in beiden Gehaltswerten dieselbe Vergütungsdefinition verwenden. Sonst ist der Vergleich verzerrt."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Worin unterscheidet sich das vom Pay Raise Calculator?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Die Begriffe überschneiden sich stark. Dieser Rechner startet explizit mit altem und neuem Gehalt, während andere Raise-Rechner häufig eine vorgegebene Erhöhungsrate auf ein Ausgangsgehalt anwenden."
+        "text": "Die Differenz bezieht sich auf das Brutto und wird durch zwölf geteilt. Steuern und Abgaben bleiben unberücksichtigt."
       }
     }
   ]
-}
-</script>
+}</script>
 
   <style>
     :root {
@@ -853,26 +835,24 @@
 
   <main class="page">
     <div class="breadcrumb">
-      <a href="/de/">Startseite</a> / <a href="/de/categories/jobs-pay-workforce/">Jobs, Gehalt & Personal</a> / Gehaltssteigerungs-Rechner
+      <a href="/de/">Startseite</a> / <a href="/de/categories/jobs-pay-workforce/">Jobs, Gehalt & Personal</a> / Gehaltsvergleich zwischen altem und neuem Gehalt
     </div>
 
     <div class="title-row">
-      <h1 class="page-title">Gehaltssteigerungs-Rechner</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Gehaltssteigerungs-Rechner zu Favoriten hinzufügen" aria-pressed="false">☆</button>
+      <h1 class="page-title">Gehaltsvergleich zwischen altem und neuem Gehalt</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Gehaltsvergleich zwischen altem und neuem Gehalt zu Favoriten hinzufügen" aria-pressed="false">☆</button>
     </div>
-    <p class="intro">
-      Der Gehaltssteigerungs-Rechner vergleicht ein bisheriges mit einem neuen Jahresgehalt und berechnet sowohl den absoluten Mehrbetrag als auch die prozentuale Erhöhung. So lässt sich schnell erkennen, wie groß eine angebotene oder geplante Gehaltsanpassung relativ zur Ausgangsbasis ist.</p><p class="intro">Die Rechnung arbeitet mit Bruttobeträgen. Nettoeffekte können je nach Steuern, Sozialabgaben, Bonusstruktur und weiteren Vergütungsbestandteilen deutlich abweichen.
-    </p>
+    <p class="intro">Vergleichen Sie zwei Bruttojahresgehälter. Ermitteln Sie den prozentualen Unterschied und die jährliche und monatliche Differenz in Euro.</p>
     <noscript>
       <p class="noscript-notice">Dieser Rechner benötigt JavaScript, um die Ergebnisse zu aktualisieren. Aktivieren Sie JavaScript in Ihrem Browser und laden Sie die Seite anschließend neu.</p>
     </noscript>
 
-    <section class="calculator" aria-label="Gehaltssteigerungs-Rechner">
+    <section class="calculator" aria-label="Gehaltsvergleich zwischen altem und neuem Gehalt">
       <div class="panel input-panel">
         <h2 class="panel-title">Eingaben</h2>
 
         <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="oldSalary">Bisheriges Jahresgehalt</label><div class="input-wrap"><input class="input-control" id="oldSalary" type="number" value="52000" min="0" max="10000000" step="100" /><span class="suffix">€</span></div></div><div class="field"><label for="newSalary">Neues Jahresgehalt</label><div class="input-wrap"><input class="input-control" id="newSalary" type="number" value="56000" min="0" max="10000000" step="100" /><span class="suffix">€</span></div></div></div>
+        <div class="field-grid"><div class="field"><label for="oldSalary">Bisheriges Jahresgehalt</label><div class="input-wrap"><input class="input-control" id="oldSalary" type="number" required inputmode="decimal" value="52000" min="0.01" max="10000000" step="0.01" /><span class="suffix">€</span></div></div><div class="field"><label for="newSalary">Neues Jahresgehalt</label><div class="input-wrap"><input class="input-control" id="newSalary" type="number" required inputmode="decimal" value="56000" min="0" max="10000000" step="0.01" /><span class="suffix">€</span></div></div></div>
 
         <div class="actions">
 <button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
@@ -890,11 +870,11 @@
           <div class="result-main">
           <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Prozentuale Gehaltssteigerung</div>
+          <div class="result-label" id="resultLabel">Gehaltsänderung in Prozent</div>
             
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Absoluter Mehrbetrag</span><strong id="increaseAmount">—</strong></div><div class="result-row"><span>Mehrbetrag pro Monat</span><strong id="monthlyDiff">—</strong></div><div class="result-row"><span>Neues Jahresgehalt</span><strong id="newSalaryOut">—</strong></div></div>
+            <div class="result-breakdown"><div class="result-row"><span>Differenz pro Jahr</span><strong id="increaseAmount">—</strong></div><div class="result-row"><span>Differenz pro Monat</span><strong id="monthlyDiff">—</strong></div><div class="result-row"><span>Neues Jahresgehalt</span><strong id="newSalaryOut">—</strong></div></div>
           </div>
         </div>
       </div>
@@ -912,7 +892,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <p><strong>1. Schritt</strong><br>Bisheriges Bruttojahresgehalt eingeben.</p><p><strong>2. Schritt</strong><br>Neues oder angebotenes Bruttojahresgehalt eintragen.</p><p><strong>3. Schritt</strong><br>Prozentuale Veränderung als Hauptwert ablesen.</p><p><strong>4. Schritt</strong><br>Absoluten Jahres- und Monatsunterschied für die praktische Einordnung prüfen.</p>
+            <p>Geben Sie das bisherige und das angebotene Jahresbrutto ein. Berücksichtigen Sie Sonderzahlungen bei beiden Beträgen auf dieselbe Weise. Wenn sich Ihre Arbeitszeit ändert, vergleichen Sie zusätzlich den Stundenlohn.</p>
           </div>
         </div>
       </article>
@@ -924,10 +904,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <span class="formula">Gehaltssteigerung = neues Gehalt − bisheriges Gehalt<br>Gehaltssteigerung (%) = (neues Gehalt − bisheriges Gehalt) / bisheriges Gehalt × 100</span>
-            <h3>Was das Ergebnis bedeutet</h3>
-            <p>Ein positiver Prozentwert zeigt eine Erhöhung, ein negativer Wert eine Gehaltssenkung. Der absolute Mehrbetrag ergänzt die relative Veränderung um einen konkreten Eurobetrag.</p>
-            <p>Variable Vergütung, Bonus, Aktienoptionen und geldwerte Vorteile sind nur enthalten, wenn sie in beiden Vergleichswerten bereits berücksichtigt wurden.</p>
+            <span class="formula">Differenz = neues Jahresgehalt − bisheriges Jahresgehalt<br>Änderung in Prozent = Differenz ÷ bisheriges Jahresgehalt × 100<br>Monatliche Differenz = Differenz ÷ 12</span>
           </div>
         </div>
       </article>
@@ -939,7 +916,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <p><strong>Gegeben:</strong> bisher 58.000 €, neu 62.350 €.</p><p><strong>Berechnung:</strong> Mehrbetrag = 4.350 €. Prozent = 4.350 / 58.000 × 100 = 7,5 %. Monatlicher Bruttounterschied = 362,50 €.</p><p><strong>Ergebnis:</strong> Die Gehaltssteigerung beträgt 7,50 %.</p>
+            <p>Von 52.000 € auf 56.000 € steigt das Gehalt um 4.000 € pro Jahr. Bezogen auf 52.000 € entspricht das 7,69 %. Die monatliche Differenz beträgt im Durchschnitt 333,33 €.</p>
           </div>
         </div>
       </article>
@@ -951,7 +928,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">Kann der Rechner auch eine Gehaltssenkung anzeigen?</h3><p>Ja. Liegt das neue Gehalt unter dem bisherigen, werden Mehrbetrag und Prozentwert negativ.</p></div><div class="faq-item"><h3 class="faq-question">Warum braucht das bisherige Gehalt einen Wert über 0?</h3><p>Die prozentuale Veränderung verwendet das bisherige Gehalt als Nenner. Bei 0 wäre die Prozentberechnung nicht definiert.</p></div><div class="faq-item"><h3 class="faq-question">Ist der monatliche Unterschied netto oder brutto?</h3><p>Brutto. Er wird lediglich als Jahresdifferenz geteilt durch zwölf berechnet.</p></div><div class="faq-item"><h3 class="faq-question">Soll ich Bonuszahlungen einbeziehen?</h3><p>Nur wenn Sie in beiden Gehaltswerten dieselbe Vergütungsdefinition verwenden. Sonst ist der Vergleich verzerrt.</p></div><div class="faq-item"><h3 class="faq-question">Worin unterscheidet sich das vom Pay Raise Calculator?</h3><p>Die Begriffe überschneiden sich stark. Dieser Rechner startet explizit mit altem und neuem Gehalt, während andere Raise-Rechner häufig eine vorgegebene Erhöhungsrate auf ein Ausgangsgehalt anwenden.</p></div>
+            <div class="faq-item"><h3 class="faq-question">Warum muss das bisherige Gehalt positiv sein?</h3><p>Das bisherige Gehalt ist der Bezugswert der Prozentrechnung. Bei null ist der prozentuale Unterschied nicht definiert.</p></div><div class="faq-item"><h3 class="faq-question">Wie wird ein niedrigeres Angebot angezeigt?</h3><p>Ein Minuszeichen zeigt eine Kürzung an. Bei einem neuen Gehalt von null beträgt die Änderung −100 %.</p></div><div class="faq-item"><h3 class="faq-question">Ist die Monatsdifferenz der Nettobetrag?</h3><p>Die Differenz bezieht sich auf das Brutto und wird durch zwölf geteilt. Steuern und Abgaben bleiben unberücksichtigt.</p></div>
           </div>
         </div>
       </article>
@@ -963,7 +940,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/de/calculator/pay_raise_calculator/"><span>Pay Raise Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/raise_percentage_calculator/"><span>Raise Percentage Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/monthly_raise_calculator/"><span>Monthly Raise Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/annual_salary_calculator/"><span>Annual Salary Calculator</span><span aria-hidden="true">→</span></a></div>
+            <div class="related-tools"><a class="related-link" href="/de/calculator/pay_raise_calculator/"><span>Gehaltserhöhung berechnen mit Prozentsatz</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/hourly_to_salary_calculator/"><span>Stundenlohn in Jahresgehalt umrechnen</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/salary_to_hourly_calculator/"><span>Jahresgehalt in Stundenlohn umrechnen</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/annual_bonus_calculator/"><span>Jahresbonus berechnen</span><span aria-hidden="true">→</span></a></div>
           </div>
         </div>
       </article>
@@ -980,7 +957,7 @@
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "Gehaltssteigerungs-Rechner",
+      name: "Gehaltsvergleich zwischen altem und neuem Gehalt",
       url: window.location.pathname
     };
 
@@ -999,8 +976,8 @@
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
       favoriteButton.setAttribute("aria-label", isFavorite
-        ? `Gehaltssteigerungs-Rechner aus Favoriten entfernen`
-        : `Gehaltssteigerungs-Rechner zu Favoriten hinzufügen`);
+        ? `Gehaltsvergleich zwischen altem und neuem Gehalt aus Favoriten entfernen`
+        : `Gehaltsvergleich zwischen altem und neuem Gehalt zu Favoriten hinzufügen`);
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -1033,7 +1010,31 @@
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){ clearError(); const oldv=optionalNumber("oldSalary"), newv=optionalNumber("newSalary"); if(oldv<=0) return invalidate("oldSalary","Das bisherige Jahresgehalt muss größer als 0 sein."); const diff=newv-oldv, pct=diff/oldv*100; setText("mainResult",formatPercent(pct)); setText("increaseAmount",formatMoney(diff)); setText("monthlyDiff",formatMoney(diff/12)); setText("newSalaryOut",formatMoney(newv)); }
+    function clearResults() {
+      document.querySelectorAll('#mainResult, .result-breakdown strong').forEach(node => { node.textContent = '—'; });
+    }
+
+    function calculate() {
+      clearError();
+      clearResults();
+      const fields = ["oldSalary", "newSalary"];
+      for (const id of fields) {
+        const input = byId(id);
+        if (!input.validity.valid || (input.value !== '' && !Number.isFinite(input.valueAsNumber))) {
+          const label = document.querySelector('label[for="' + id + '"]').textContent;
+          const hint = 'Geben Sie einen Wert zwischen ' + formatNumber(input.min) + ' und ' + formatNumber(input.max) + ' mit höchstens zwei Nachkommastellen ein.';
+          return invalidate(id, label + ': ' + hint);
+        }
+      }
+      const [oldSalary, newSalary] = fields.map(id => byId(id).valueAsNumber || 0);
+      const cents = amount => Math.round(amount * 100);
+      const previous = cents(oldSalary);
+      const change = cents(newSalary) - previous;
+      setText('mainResult', formatPercent(100 * change / previous, 2));
+      setText('increaseAmount', formatMoney(change / 100));
+      setText('monthlyDiff', formatMoney(change / 1200));
+      setText('newSalaryOut', formatMoney(newSalary));
+    }
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });
@@ -1044,6 +1045,7 @@
     document.querySelectorAll(".input-control").forEach(input => {
       input.addEventListener("input", () => {
         clearTimeout(autoTimer);
+        clearResults();
         autoTimer = setTimeout(calculate, 200);
       });
       input.addEventListener("change", calculate);

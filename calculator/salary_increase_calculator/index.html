@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="The Salary Increase Calculator shows how a raise changes annual, monthly, biweekly, weekly, and hourly gross pay. It accepts either a percentage increase o" />
+  <meta name="description" content="Calculate your new annual salary after a percentage raise and a fixed adjustment. Check the monthly change and your new hourly equivalent." />
   <link rel="canonical" href="https://www.toolboxapp.cc/calculator/salary_increase_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/salary_increase_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/salary_increase_calculator/" />
@@ -12,12 +12,12 @@
   <title>Salary Increase Calculator | toolbox</title>
   <meta property="og:site_name" content="toolbox" />
   <meta property="og:title" content="Salary Increase Calculator | toolbox" />
-  <meta property="og:description" content="The Salary Increase Calculator shows how a raise changes annual, monthly, biweekly, weekly, and hourly gross pay. It accepts either a percentage increase or a fixed annual increase" />
+  <meta property="og:description" content="Calculate your new annual salary after a percentage raise and a fixed adjustment. Check the monthly change and your new hourly equivalent." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.toolboxapp.cc/calculator/salary_increase_calculator/" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Salary Increase Calculator | toolbox" />
-  <meta name="twitter:description" content="The Salary Increase Calculator shows how a raise changes annual, monthly, biweekly, weekly, and hourly gross pay. It accepts either a percentage increase or a fixed annual increase" />
+  <meta name="twitter:description" content="Calculate your new annual salary after a percentage raise and a fixed adjustment. Check the monthly change and your new hourly equivalent." />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -34,7 +34,7 @@
         "@type": "WebApplication",
         "name": "Salary Increase Calculator",
         "url": "https://www.toolboxapp.cc/calculator/salary_increase_calculator/",
-        "description": "The Salary Increase Calculator shows how a raise changes annual, monthly, biweekly, weekly, and hourly gross pay. It accepts either a percentage increase o",
+        "description": "Calculate your new annual salary after a percentage raise and a fixed adjustment. Check the monthly change and your new hourly equivalent.",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "browserRequirements": "Requires JavaScript"
@@ -42,7 +42,36 @@
     ]
   }
   </script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Should bonuses be included?", "acceptedAnswer": {"@type": "Answer", "text": "Use base salary unless the raise specifically changes guaranteed bonus pay. Variable compensation is better reviewed separately."}}, {"@type": "Question", "name": "What is the fixed increase field for?", "acceptedAnswer": {"@type": "Answer", "text": "It adds a flat annual dollar amount on top of the percentage calculation."}}, {"@type": "Question", "name": "Why might my paycheck increase by less?", "acceptedAnswer": {"@type": "Answer", "text": "Taxes, benefit deductions, retirement contributions, and partial-year timing can reduce the net change."}}, {"@type": "Question", "name": "Can this calculate a salary cut?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Enter a negative percentage or fixed amount, but ensure the resulting salary remains meaningful."}}, {"@type": "Question", "name": "How is this different from a raise percentage calculator?", "acceptedAnswer": {"@type": "Answer", "text": "This tool starts with a known percentage or fixed raise and calculates new pay; a raise percentage calculator derives the percentage from old and new salaries."}}]}</script>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which adjustment comes first?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The percentage applies to your starting salary. The fixed amount is added afterward and does not receive the percentage raise."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I enter a pay cut?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Enter a negative percentage or fixed amount. The resulting salary cannot be negative."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the hourly figure include overtime?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It assumes the same weekly hours for 52 weeks. It does not add overtime premiums or benefits."
+      }
+    }
+  ]
+}</script>
 
   <style>
     :root {
@@ -809,9 +838,7 @@
       <h1 class="page-title">Salary Increase Calculator</h1>
       <button class="favorite-button" id="favoriteButton" type="button" aria-label="Add Salary Increase Calculator to favorites" aria-pressed="false">☆</button>
     </div>
-    <p class="intro">
-      <p>The Salary Increase Calculator shows how a raise changes annual, monthly, biweekly, weekly, and hourly gross pay. It accepts either a percentage increase or a fixed annual increase and reports both the new salary and the dollar change.</p><p>Employees can use it to evaluate an offer, prepare for a compensation discussion, or translate an annual raise into paycheck-scale amounts. Employers can use the same outputs for budget scenarios. Taxes, deductions, overtime, and benefits are not included.</p>
-    </p>
+    <p class="intro">Calculate your new annual salary after a percentage raise and a fixed adjustment. Check the monthly change and your new hourly equivalent.</p>
     <noscript>
       <p class="noscript-notice">This calculator requires JavaScript to update results. Enable JavaScript in your browser, then reload this page.</p>
     </noscript>
@@ -821,7 +848,7 @@
         <h2 class="panel-title">Calculator inputs</h2>
 
         <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="currentSalary">Current annual salary</label><div class="input-wrap"><input class="input-control" id="currentSalary" type="number" value="65000" min="0" max="100000000" step="500" inputmode="decimal" /><span class="suffix">USD</span></div></div><div class="field"><label for="increasePercent">Increase percentage</label><div class="input-wrap"><input class="input-control" id="increasePercent" type="number" value="6" min="-100" max="1000" step="0.1" inputmode="decimal" /><span class="suffix">%</span></div></div><div class="field"><label for="fixedIncrease">Additional fixed increase</label><div class="input-wrap"><input class="input-control" id="fixedIncrease" type="number" value="0" min="-100000000" max="100000000" step="100" inputmode="decimal" /><span class="suffix">USD</span></div></div><div class="field"><label for="hoursWeek">Hours per week</label><div class="input-wrap"><input class="input-control" id="hoursWeek" type="number" value="40" min="0.1" max="168" step="0.1" inputmode="decimal" /><span class="suffix">hours</span></div></div></div>
+        <div class="field-grid"><div class="field"><label for="currentSalary">Current annual salary</label><div class="input-wrap"><input class="input-control" id="currentSalary" type="number" required inputmode="decimal" value="65000" min="0" max="100000000" step="0.01" /><span class="suffix">USD</span></div></div><div class="field"><label for="increasePercent">Increase percentage</label><div class="input-wrap"><input class="input-control" id="increasePercent" type="number" required inputmode="decimal" value="6" min="-100" max="1000" step="0.01" /><span class="suffix">%</span></div></div><div class="field"><label for="fixedIncrease">Fixed annual adjustment (optional)</label><div class="input-wrap"><input class="input-control" id="fixedIncrease" type="number" inputmode="decimal" value="0" min="-100000000" max="100000000" step="0.01" /><span class="suffix">USD</span></div></div><div class="field"><label for="hoursWeek">Hours per week</label><div class="input-wrap"><input class="input-control" id="hoursWeek" type="number" required inputmode="decimal" value="40" min="0.1" max="168" step="0.01" /><span class="suffix">hours</span></div></div></div>
 
         <div class="actions">
 <button class="button button-secondary" id="resetButton" type="button">Reset</button>
@@ -839,7 +866,7 @@
           <div class="result-main">
           <div class="result-eyebrow">Result</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Calculated result</div>
+          <div class="result-label" id="resultLabel">New annual salary</div>
             
           </div>
           <div class="result-details">
@@ -861,7 +888,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <p><strong>1. Enter current salary</strong><br>Use annual gross base pay.</p><p><strong>2. Enter the percentage raise</strong><br>Use a negative percentage only when modeling a reduction.</p><p><strong>3. Add any fixed increase</strong><br>This can represent an additional flat annual adjustment.</p><p><strong>4. Set weekly hours</strong><br>The value is used only for the hourly equivalent.</p><p><strong>5. Review the new pay levels</strong><br>Compare the annual increase with its monthly and hourly equivalents.</p>
+            <p>Enter your gross annual salary and percentage change. Add any fixed annual adjustment separately. Enter zero for a component that does not apply. Use your regular weekly hours to convert annual pay to an hourly amount.</p>
           </div>
         </div>
       </article>
@@ -873,10 +900,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <span class="formula">Percentage increase = Current salary × Increase percentage<br>Total annual change = Percentage increase + Fixed increase<br>New salary = Current salary + Total annual change<br>Hourly equivalent = New salary ÷ (Weekly hours × 52)</span><p>All values are gross pay before taxes, deductions, bonuses, and benefits.</p>
-            <h3>What the result means</h3>
-            <p>The main result is the new annual base salary after both percentage and fixed adjustments.</p>
-            <p>Actual paycheck changes depend on payroll frequency, withholding, deductions, and the effective date of the raise.</p>
+            <span class="formula">Annual change = current salary × (percentage ÷ 100) + fixed adjustment<br>New salary = current salary + annual change<br>Hourly pay = new salary ÷ (52 × weekly hours)</span>
           </div>
         </div>
       </article>
@@ -888,7 +912,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <p><strong>Given:</strong> Current salary $65,000, a 6% raise, no fixed increase, and 40 hours per week.</p><p><strong>Calculation:</strong> Annual change = $65,000 × 0.06 = $3,900. New salary = $68,900. Monthly change = $3,900 ÷ 12 = $325. Hourly equivalent = $68,900 ÷ 2,080 = $33.13.</p><p><strong>Result:</strong> The new annual salary is $68,900, an increase of $325 per month before deductions.</p>
+            <p>A 6% increase on $65,000 adds $3,900. A further $600 brings the annual change to $4,500 and the new salary to $69,500. The increase averages $375 per month. At 40 hours per week the new hourly equivalent is $33.41.</p>
           </div>
         </div>
       </article>
@@ -900,7 +924,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">Should bonuses be included?</h3><p>Use base salary unless the raise specifically changes guaranteed bonus pay. Variable compensation is better reviewed separately.</p></div><div class="faq-item"><h3 class="faq-question">What is the fixed increase field for?</h3><p>It adds a flat annual dollar amount on top of the percentage calculation.</p></div><div class="faq-item"><h3 class="faq-question">Why might my paycheck increase by less?</h3><p>Taxes, benefit deductions, retirement contributions, and partial-year timing can reduce the net change.</p></div><div class="faq-item"><h3 class="faq-question">Can this calculate a salary cut?</h3><p>Yes. Enter a negative percentage or fixed amount, but ensure the resulting salary remains meaningful.</p></div><div class="faq-item"><h3 class="faq-question">How is this different from a raise percentage calculator?</h3><p>This tool starts with a known percentage or fixed raise and calculates new pay; a raise percentage calculator derives the percentage from old and new salaries.</p></div>
+            <div class="faq-item"><h3 class="faq-question">Which adjustment comes first?</h3><p>The percentage applies to your starting salary. The fixed amount is added afterward and does not receive the percentage raise.</p></div><div class="faq-item"><h3 class="faq-question">Can I enter a pay cut?</h3><p>Yes. Enter a negative percentage or fixed amount. The resulting salary cannot be negative.</p></div><div class="faq-item"><h3 class="faq-question">Does the hourly figure include overtime?</h3><p>It assumes the same weekly hours for 52 weeks. It does not add overtime premiums or benefits.</p></div>
           </div>
         </div>
       </article>
@@ -912,7 +936,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/calculator/raise_percentage_calculator/"><span>Raise Percentage Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/calculator/monthly_salary_calculator/"><span>Monthly Salary Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/calculator/net_pay_calculator/"><span>Net Pay Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/calculator/remote_work_salary_calculator/"><span>Remote Work Salary Calculator</span><span aria-hidden="true">→</span></a></div>
+            <div class="related-tools"><a class="related-link" href="/calculator/pay_raise_calculator/"><span>Pay Raise Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/calculator/hourly_to_salary_calculator/"><span>Hourly to Salary Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/calculator/salary_to_hourly_calculator/"><span>Salary to Hourly Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/calculator/annual_bonus_calculator/"><span>Annual Bonus Calculator</span><span aria-hidden="true">→</span></a></div>
           </div>
         </div>
       </article>
@@ -980,7 +1004,37 @@
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError(); const s=optionalNumber("currentSalary"),p=optionalNumber("increasePercent")/100,f=optionalNumber("fixedIncrease"),h=optionalNumber("hoursWeek"); if(h<=0)return invalidate("hoursWeek","Hours per week must be greater than zero."); const change=s*p+f, n=s+change, mc=change/12, hr=n/(h*52); setText("mainResult",formatMoney(n)); setText("resultLabel","New annual salary"); setText("newSalary",formatMoney(n)); setText("annualChange",formatMoney(change)); setText("monthlyChange",formatMoney(mc)); setText("hourlyNew",formatMoney(hr)+"/hr");}
+    function clearResults() {
+      document.querySelectorAll('#mainResult, .result-breakdown strong').forEach(node => { node.textContent = '—'; });
+    }
+
+    function calculate() {
+      clearError();
+      clearResults();
+      const fields = ["currentSalary", "increasePercent", "fixedIncrease", "hoursWeek"];
+      for (const id of fields) {
+        const input = byId(id);
+        if (!input.validity.valid || (input.value !== '' && !Number.isFinite(input.valueAsNumber))) {
+          const label = document.querySelector('label[for="' + id + '"]').textContent;
+          const hint = 'Enter a value from ' + formatNumber(input.min) + ' to ' + formatNumber(input.max) + ' with up to two decimal places.';
+          return invalidate(id, label + ': ' + hint);
+        }
+      }
+      const [currentSalary, increasePercent, fixedIncrease, hoursWeek] = fields.map(id => byId(id).valueAsNumber || 0);
+      const cents = amount => Math.round(amount * 100);
+      // Multiply cents by basis points, then round the change once to the nearest cent.
+      const base = cents(currentSalary);
+      const scaled = BigInt(base) * BigInt(Math.round(increasePercent * 100));
+      const adjustment = Number((scaled + (scaled < 0n ? -5000n : 5000n)) / 10000n);
+      const change = adjustment + cents(fixedIncrease);
+      const next = base + change;
+      if (next < 0) return invalidate("fixedIncrease", "The combined adjustment cannot reduce the salary below zero.");
+      setText('mainResult', formatMoney(next / 100));
+      setText('newSalary', formatMoney(next / 100));
+      setText('annualChange', formatMoney(change / 100));
+      setText('monthlyChange', formatMoney(change / 1200));
+      setText('hourlyNew', formatMoney(next / (52 * cents(hoursWeek))) + '/hr');
+    }
     document.querySelectorAll(".adsbygoogle").forEach(() => { try { (adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {} });
 
     resetButton.addEventListener("click", () => {
@@ -992,6 +1046,7 @@
     document.querySelectorAll(".input-control").forEach(input => {
       input.addEventListener("input", () => {
         clearTimeout(autoTimer);
+        clearResults();
         autoTimer = setTimeout(calculate, 200);
       });
       input.addEventListener("change", calculate);
