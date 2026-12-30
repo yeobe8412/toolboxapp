@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Calcula el RPM de YouTube, es decir, los ingresos obtenidos por cada mil visualizaciones a partir de ingresos y vistas totales." />
+  <meta name="description" content="Calcula el RPM de YouTube con tus ingresos y visualizaciones. Consulta cuánto ganas por vista y por cada mil, y qué vistas cuentan en Shorts." />
   <link rel="canonical" href="https://www.toolboxapp.cc/es/calculator/youtube_rpm_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/youtube_rpm_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/youtube_rpm_calculator/" />
@@ -12,12 +12,12 @@
   <title>Calculadora de RPM de YouTube | toolbox</title>
   <meta property="og:site_name" content="toolbox" />
   <meta property="og:title" content="Calculadora de RPM de YouTube | toolbox" />
-  <meta property="og:description" content="Calcula el RPM de YouTube, es decir, los ingresos obtenidos por cada mil visualizaciones a partir de ingresos y vistas totales." />
+  <meta property="og:description" content="Calcula el RPM de YouTube con tus ingresos y visualizaciones. Consulta cuánto ganas por vista y por cada mil, y qué vistas cuentan en Shorts." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.toolboxapp.cc/es/calculator/youtube_rpm_calculator/" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Calculadora de RPM de YouTube | toolbox" />
-  <meta name="twitter:description" content="Calcula el RPM de YouTube, es decir, los ingresos obtenidos por cada mil visualizaciones a partir de ingresos y vistas totales." />
+  <meta name="twitter:description" content="Calcula el RPM de YouTube con tus ingresos y visualizaciones. Consulta cuánto ganas por vista y por cada mil, y qué vistas cuentan en Shorts." />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -34,7 +34,7 @@
         "@type": "WebApplication",
         "name": "Calculadora de RPM de YouTube",
         "url": "https://www.toolboxapp.cc/es/calculator/youtube_rpm_calculator/",
-        "description": "Calcula el RPM de YouTube, es decir, los ingresos obtenidos por cada mil visualizaciones a partir de ingresos y vistas totales.",
+        "description": "Calcula el RPM de YouTube con tus ingresos y visualizaciones. Consulta cuánto ganas por vista y por cada mil, y qué vistas cuentan en Shorts.",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "browserRequirements": "Requiere JavaScript"
@@ -42,54 +42,45 @@
     ]
   }
   </script>
-  <script type="application/ld+json">
-{
+  <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "inLanguage": "es",
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "¿Cuál es la diferencia entre RPM y CPM?",
+      "name": "¿Cuentan las vistas sin anuncios?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "El RPM mide ingresos del creador por mil vistas según el numerador elegido; el CPM suele expresar un coste o precio por mil impresiones publicitarias."
+        "text": "Sí. Para vídeos largos, incluye todas las visualizaciones de los vídeos seleccionados. Si solo cuentas las monetizadas, el RPM será mayor de lo que corresponde."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Debo usar vistas monetizadas o vistas totales?",
+      "name": "¿Qué dato uso para Shorts?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Para un RPM de canal comparable suele usarse el conjunto de vistas definido para ese análisis. Lo esencial es no cambiar de denominador al comparar periodos."
+        "text": "Usa las visualizaciones interesadas (engaged views) y los ingresos de esos Shorts. Calcula por separado el RPM de los vídeos largos."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Puedo incluir patrocinios en los ingresos?",
+      "name": "¿Incluyo los patrocinios?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí, si tu objetivo es calcular un RPM global de monetización. Si quieres compararlo con un RPM de plataforma, conviene separar fuentes."
+        "text": "Para comparar con YouTube Studio, excluye los pagos directos de marcas externas. Usa la parte de los ingresos de YouTube que te corresponde."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Qué pasa si hay cero vistas?",
+      "name": "¿Cómo combino varios vídeos?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No se puede calcular RPM porque implicaría dividir entre cero."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Un RPM alto significa necesariamente más ingresos totales?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Los ingresos totales dependen también del volumen de vistas; un RPM alto con poco tráfico puede generar menos dinero que un RPM menor con mucha audiencia."
+        "text": "Suma los ingresos y las vistas antes de calcular el RPM. Una media simple de los RPM daría el mismo peso a vídeos con audiencias muy distintas."
       }
     }
   ]
-}
-</script>
+}</script>
 
   <style>
     :root {
@@ -855,9 +846,7 @@
       <h1 class="page-title">Calculadora de RPM de YouTube</h1>
       <button class="favorite-button" id="favoriteButton" type="button" aria-label="Añadir Calculadora de RPM de YouTube a favoritos" aria-pressed="false">☆</button>
     </div>
-    <p class="intro">
-      Esta calculadora obtiene el RPM (revenue per mille) de YouTube a partir de los ingresos y el número de visualizaciones. El RPM expresa cuánto ingreso se genera, de media, por cada mil vistas del conjunto analizado y permite comparar periodos o contenidos con volúmenes de audiencia distintos.<br><br>Es una métrica de rendimiento de ingresos, no una tarifa publicitaria. Puede incorporar los ingresos que decidas incluir en el numerador siempre que seas consistente al comparar resultados. Por ejemplo, si un análisis usa ingresos totales del canal y otro solo publicidad, ambos RPM no serán directamente comparables aunque la fórmula sea la misma.
-    </p>
+    <p class="intro">¿Cuánto ganaste por cada mil vistas? Introduce tu parte de los ingresos de YouTube y las vistas de los mismos vídeos y fechas. Para Shorts, usa las visualizaciones interesadas (engaged views).</p>
     <noscript>
       <p class="noscript-notice">Esta calculadora necesita JavaScript para actualizar los resultados. Activa JavaScript en tu navegador y vuelve a cargar esta página.</p>
     </noscript>
@@ -867,7 +856,7 @@
         <h2 class="panel-title">Ingresos y visualizaciones</h2>
 
         <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="revenue">Ingresos del periodo</label><div class="input-wrap"><input class="input-control" id="revenue" type="number" value="1250" min="0" max="100000000000" step="0.01" inputmode="decimal" /><span class="suffix">€</span></div></div><div class="field"><label for="views">Visualizaciones</label><div class="input-wrap"><input class="input-control" id="views" type="number" value="500000" min="1" max="100000000000" step="1" inputmode="decimal" /></div></div></div>
+        <div class="field-grid"><div class="field"><label for="revenue">Ingresos del periodo</label><div class="input-wrap"><input class="input-control" id="revenue" type="number" required value="1250" min="0" max="100000000000" step="0.01" inputmode="decimal" /><span class="suffix">€</span></div></div><div class="field"><label for="views">Visualizaciones</label><div class="input-wrap"><input class="input-control" id="views" type="number" required value="500000" min="1" max="100000000000" step="1" inputmode="numeric" /></div></div></div>
 
         <div class="actions">
 <button class="button button-secondary" id="resetButton" type="button">Restablecer</button>
@@ -934,7 +923,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <p><strong>Datos:</strong> 2.160 € de ingresos y 800.000 visualizaciones.</p><p><strong>Cálculo:</strong> 2.160 ÷ 800.000 × 1.000 = 2,70 €.</p><p><strong>Resultado:</strong> el RPM es de 2,70 € por cada 1.000 vistas.</p>
+            <p><strong>Datos:</strong> 1.250 € de ingresos y 500.000 visualizaciones.</p><p><strong>Cálculo:</strong> 1.250 ÷ 500.000 × 1.000 = 2,50 €.</p><p><strong>Resultado:</strong> el RPM es de 2,50 € por cada 1.000 vistas.</p>
           </div>
         </div>
       </article>
@@ -946,7 +935,11 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">¿Cuál es la diferencia entre RPM y CPM?</h3><p>El RPM mide ingresos del creador por mil vistas según el numerador elegido; el CPM suele expresar un coste o precio por mil impresiones publicitarias.</p></div><div class="faq-item"><h3 class="faq-question">¿Debo usar vistas monetizadas o vistas totales?</h3><p>Para un RPM de canal comparable suele usarse el conjunto de vistas definido para ese análisis. Lo esencial es no cambiar de denominador al comparar periodos.</p></div><div class="faq-item"><h3 class="faq-question">¿Puedo incluir patrocinios en los ingresos?</h3><p>Sí, si tu objetivo es calcular un RPM global de monetización. Si quieres compararlo con un RPM de plataforma, conviene separar fuentes.</p></div><div class="faq-item"><h3 class="faq-question">¿Qué pasa si hay cero vistas?</h3><p>No se puede calcular RPM porque implicaría dividir entre cero.</p></div><div class="faq-item"><h3 class="faq-question">¿Un RPM alto significa necesariamente más ingresos totales?</h3><p>No. Los ingresos totales dependen también del volumen de vistas; un RPM alto con poco tráfico puede generar menos dinero que un RPM menor con mucha audiencia.</p></div>
+            <div class="faq-item"><h3 class="faq-question">¿Cuentan las vistas sin anuncios?</h3><p>Sí. Para vídeos largos, incluye todas las visualizaciones de los vídeos seleccionados. Si solo cuentas las monetizadas, el RPM será mayor de lo que corresponde.</p></div>
+          <div class="faq-item"><h3 class="faq-question">¿Qué dato uso para Shorts?</h3><p>Usa las visualizaciones interesadas (engaged views) y los ingresos de esos Shorts. Calcula por separado el RPM de los vídeos largos.</p></div>
+          <div class="faq-item"><h3 class="faq-question">¿Incluyo los patrocinios?</h3><p>Para comparar con YouTube Studio, excluye los pagos directos de marcas externas. Usa la parte de los ingresos de YouTube que te corresponde.</p></div>
+          <div class="faq-item"><h3 class="faq-question">¿Cómo combino varios vídeos?</h3><p>Suma los ingresos y las vistas antes de calcular el RPM. Una media simple de los RPM daría el mismo peso a vídeos con audiencias muy distintas.</p></div>
+          <p><a href="https://support.google.com/youtube/answer/9314357?hl=es">Ayuda de YouTube · RPM y CPM</a></p>
           </div>
         </div>
       </article>
@@ -958,7 +951,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/es/calculator/youtube_earnings_estimator/"><span><strong>YouTube Earnings Estimator</strong><br><small style="color:#888">Convierte rendimiento y audiencia en una estimación de ingresos.</small></span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/youtube_cpm_calculator/"><span><strong>YouTube CPM Calculator</strong><br><small style="color:#888">Compara ingresos por mil vistas con costes por mil impresiones.</small></span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/youtube_shorts_earnings_estimator/"><span><strong>YouTube Shorts Earnings Estimator</strong><br><small style="color:#888">Aplica un RPM supuesto específicamente a visualizaciones de Shorts.</small></span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/youtube_return_on_investment_calculator/"><span><strong>YouTube Return on Investment Calculator</strong><br><small style="color:#888">Evalúa si los ingresos obtenidos compensan los costes.</small></span><span aria-hidden="true">→</span></a></div>
+            <div class="related-tools"><a class="related-link" href="/es/calculator/youtube_earnings_estimator/"><span><strong>Estimador de ingresos de YouTube</strong><br><small style="color:#888">Convierte rendimiento y audiencia en una estimación de ingresos.</small></span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/youtube_cpm_calculator/"><span><strong>Calculadora de CPM de YouTube</strong><br><small style="color:#888">Compara ingresos por mil vistas con costes por mil impresiones.</small></span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/youtube_shorts_earnings_estimator/"><span><strong>Estimador de ingresos de YouTube Shorts</strong><br><small style="color:#888">Aplica un RPM supuesto específicamente a las visualizaciones interesadas de Shorts.</small></span><span aria-hidden="true">→</span></a><a class="related-link" href="/es/calculator/youtube_return_on_investment_calculator/"><span><strong>Calculadora de rentabilidad de YouTube</strong><br><small style="color:#888">Evalúa si los ingresos obtenidos compensan los costes.</small></span><span aria-hidden="true">→</span></a></div>
           </div>
         </div>
       </article>
@@ -1013,32 +1006,49 @@
     const resetButton = document.getElementById("resetButton");
     const errorMessage = document.getElementById("errorMessage");
     const byId = id => document.getElementById(id);
-    const finite = value => Number.isFinite(Number(value));
-    const optionalNumber = (id, fallback = 0) => {
-      const value = byId(id)?.value.trim();
-      return value === "" ? fallback : Number(value);
-    };
     const formatNumber = (value, digits = 2) => Number(value).toLocaleString("es-ES", { maximumFractionDigits: digits });
     const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("es-ES", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError();const r=optionalNumber("revenue"),v=optionalNumber("views");if(!finite(r)||r<0)return invalidate("revenue","Introduce ingresos válidos.");if(!finite(v)||v<=0)return invalidate("views","Las visualizaciones deben ser mayores que cero.");const rpm=r/v*1000;setText("mainResult",formatMoney(rpm,"EUR",2));setText("perView",formatMoney(r/v,"EUR",4));setText("per100k",formatMoney(rpm*100,"EUR",2));setText("viewsOut",formatNumber(v,0));}
+    function calculate() {
+      clearError();
+      document.querySelectorAll('#mainResult, .result-breakdown strong').forEach(node => { node.textContent = '—'; });
+      const revenue = byId('revenue');
+      const count = byId('views');
+      const views = count.valueAsNumber;
+      if (!revenue.validity.valid || !/^([0-9]+([.][0-9]{0,2})?|[.][0-9]{1,2})$/.test(revenue.value)) {
+        return invalidate('revenue', 'Introduce ingresos entre 0 y 100.000.000.000 € con dos decimales como máximo.');
+      }
+      if (!count.validity.valid || !Number.isSafeInteger(views) || !/^[0-9]+([.]0+)?$/.test(count.value)) {
+        return invalidate('views', 'Introduce un número entero de vistas entre 1 y 100.000.000.000.');
+      }
+      // Round each ratio directly from cents, including half-cent ties.
+      const cents = BigInt(Math.round(revenue.valueAsNumber * 100));
+      const divisor = BigInt(views);
+      function amount(scale, digits = 2) {
+        const numerator = cents * scale * 10n ** BigInt(digits - 2);
+        if (numerator > 0n && numerator < divisor) digits = 13;
+        const scaled = cents * scale * 10n ** BigInt(digits - 2);
+        const rounded = (scaled + divisor / 2n) / divisor;
+        const raw = String(rounded).padStart(digits + 1, '0');
+        return formatMoney(raw.slice(0, -digits) + '.' + raw.slice(-digits), 'EUR', digits);
+      }
+      setText('mainResult', amount(1000n));
+      setText('viewsOut', formatNumber(views, 0));
+      setText('perView', amount(1n, 4));
+      setText('per100k', amount(100000n));
+    }
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });
       clearError();
       calculate();
     });
-    let autoTimer;
     document.querySelectorAll(".input-control").forEach(input => {
-      input.addEventListener("input", () => {
-        clearTimeout(autoTimer);
-        autoTimer = setTimeout(calculate, 200);
-      });
+      input.addEventListener("input", calculate);
       input.addEventListener("change", calculate);
     });
 

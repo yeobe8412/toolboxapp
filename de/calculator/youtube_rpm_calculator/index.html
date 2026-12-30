@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Berechne deinen durchschnittlichen Erlös pro tausend Videoaufrufe aus Einnahmen und Aufrufzahlen." />
+  <meta name="description" content="Berechne deinen YouTube-RPM aus Einnahmen und Aufrufen. Vergleiche den Erlös pro Aufruf und pro 1.000 Aufrufe und erfahre, welche Aufrufe bei Shorts zählen." />
   <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/youtube_rpm_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/youtube_rpm_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/youtube_rpm_calculator/" />
@@ -15,13 +15,51 @@
   <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="YouTube-RPM berechnen" />
-  <meta property="og:description" content="Berechne deinen durchschnittlichen Erlös pro tausend Videoaufrufe aus Einnahmen und Aufrufzahlen." />
+  <meta property="og:description" content="Berechne deinen YouTube-RPM aus Einnahmen und Aufrufen. Vergleiche den Erlös pro Aufruf und pro 1.000 Aufrufe und erfahre, welche Aufrufe bei Shorts zählen." />
   <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/youtube_rpm_calculator/" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="YouTube-RPM berechnen" />
-  <meta name="twitter:description" content="Berechne deinen durchschnittlichen Erlös pro tausend Videoaufrufe aus Einnahmen und Aufrufzahlen." />
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Vertrieb, Marketing & Zielgruppen","item":"https://www.toolboxapp.cc/de/calculator/categories/sales-marketing-audience/"},{"@type":"ListItem","position":3,"name":"YouTube-RPM berechnen","item":"https://www.toolboxapp.cc/de/calculator/youtube_rpm_calculator/"}]},{"@type":"WebApplication","name":"YouTube-RPM berechnen","description":"Berechne deinen durchschnittlichen Erlös pro tausend Videoaufrufe aus Einnahmen und Aufrufzahlen.","url":"https://www.toolboxapp.cc/de/calculator/youtube_rpm_calculator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Wie berechne ich den RPM des gesamten Kanals?","acceptedAnswer":{"@type":"Answer","text":"Teile die Gesamteinnahmen durch alle Aufrufe und multipliziere mit 1.000. So zählen größere Videos entsprechend stärker."}},{"@type":"Question","name":"Was unterscheidet CPM und RPM?","acceptedAnswer":{"@type":"Answer","text":"CPM bezieht sich auf Werbeimpressionen, RPM auf Videoaufrufe."}},{"@type":"Question","name":"Welche Aufrufe zählen?","acceptedAnswer":{"@type":"Answer","text":"Nutze alle Aufrufe der betrachteten Videos."}},{"@type":"Question","name":"Kann ich Sponsoring einbeziehen?","acceptedAnswer":{"@type":"Answer","text":"Ja, wenn du einen Gesamterlös je tausend Aufrufe ermitteln möchtest."}},{"@type":"Question","name":"Bedeutet höherer RPM mehr Gesamterlös?","acceptedAnswer":{"@type":"Answer","text":"Das hängt auch von der Zahl der Aufrufe ab."}}]}</script>
+  <meta name="twitter:description" content="Berechne deinen YouTube-RPM aus Einnahmen und Aufrufen. Vergleiche den Erlös pro Aufruf und pro 1.000 Aufrufe und erfahre, welche Aufrufe bei Shorts zählen." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Vertrieb, Marketing & Zielgruppen","item":"https://www.toolboxapp.cc/de/calculator/categories/sales-marketing-audience/"},{"@type":"ListItem","position":3,"name":"YouTube-RPM berechnen","item":"https://www.toolboxapp.cc/de/calculator/youtube_rpm_calculator/"}]},{"@type":"WebApplication","name":"YouTube-RPM berechnen","description":"Berechne deinen YouTube-RPM aus Einnahmen und Aufrufen. Vergleiche den Erlös pro Aufruf und pro 1.000 Aufrufe und erfahre, welche Aufrufe bei Shorts zählen.","url":"https://www.toolboxapp.cc/de/calculator/youtube_rpm_calculator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "de",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Zählen Aufrufe ohne Werbung?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Bei längeren Videos zählen auch Aufrufe ohne Werbeeinblendung. Wer nur monetarisierte Wiedergaben berücksichtigt, überschätzt den RPM."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Welchen Wert brauche ich für Shorts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Verwende die aktiven Wiedergaben (Engaged views) und die Einnahmen derselben Shorts. Berechne den RPM längerer Videos separat."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Zählt Sponsoring zum RPM?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Für den Vergleich mit YouTube Studio lässt du direkte Zahlungen externer Sponsoren weg. Verwende deinen Anteil an den YouTube-Einnahmen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie fasse ich mehrere Videos zusammen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Addiere zuerst die Einnahmen und die Aufrufe aller ausgewählten Videos. Ein einfacher Mittelwert der RPM würde kleine und große Videos gleich gewichten."
+      }
+    }
+  ]
+}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -785,14 +823,14 @@
     <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a> / YouTube-RPM berechnen</div>
     <div class="title-row"><h1 class="page-title">YouTube-RPM berechnen</h1>
       <button class="favorite-button" id="favoriteButton" type="button" aria-label="YouTube-RPM berechnen zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
-    <p class="intro">Berechne deinen durchschnittlichen Erlös pro tausend Videoaufrufe aus Einnahmen und Aufrufzahlen.</p>
+    <p class="intro">Wie viel verdienst du pro 1.000 Aufrufe? Trage deinen Anteil an den YouTube-Einnahmen und die Aufrufe derselben Videos im selben Zeitraum ein. Nutze bei Shorts die aktiven Wiedergaben (Engaged views).</p>
     <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
     <section class="calculator" aria-label="YouTube-RPM berechnen">
       <div class="panel input-panel">
         <h2 class="panel-title">Eingaben</h2>
 
 
-        <div class="field-grid"><div class="field"><label for="revenue">Einnahmen</label><div class="input-wrap"><input class="input-control" id="revenue" type="number" value="1250" min="0" max="100000000000" step="0.01" inputmode="decimal" /><span class="suffix">€</span></div></div><div class="field"><label for="views">Aufrufe</label><div class="input-wrap"><input class="input-control" id="views" type="number" value="500000" min="1" max="100000000000" step="1" inputmode="decimal" /></div></div></div>
+        <div class="field-grid"><div class="field"><label for="revenue">Einnahmen</label><div class="input-wrap"><input class="input-control" id="revenue" type="number" required value="1250" min="0" max="100000000000" step="0.01" inputmode="decimal" /><span class="suffix">€</span></div></div><div class="field"><label for="views">Aufrufe</label><div class="input-wrap"><input class="input-control" id="views" type="number" required value="500000" min="1" max="100000000000" step="1" inputmode="numeric" /></div></div></div>
 
         <div class="actions">
 <button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
@@ -845,11 +883,11 @@
       <article class="accordion">
         <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
         <div class="accordion-content"><div class="accordion-content-inner">
-          <div class="faq-item"><h3 class="faq-question">Wie berechne ich den RPM des gesamten Kanals?</h3><p>Teile die Gesamteinnahmen durch alle Aufrufe und multipliziere mit 1.000. So zählen größere Videos entsprechend stärker.</p></div>
-          <div class="faq-item"><h3 class="faq-question">Was unterscheidet CPM und RPM?</h3><p>CPM bezieht sich auf Werbeimpressionen, RPM auf Videoaufrufe.</p></div>
-          <div class="faq-item"><h3 class="faq-question">Welche Aufrufe zählen?</h3><p>Nutze alle Aufrufe der betrachteten Videos.</p></div>
-          <div class="faq-item"><h3 class="faq-question">Kann ich Sponsoring einbeziehen?</h3><p>Ja, wenn du einen Gesamterlös je tausend Aufrufe ermitteln möchtest.</p></div>
-          <div class="faq-item"><h3 class="faq-question">Bedeutet höherer RPM mehr Gesamterlös?</h3><p>Das hängt auch von der Zahl der Aufrufe ab.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Zählen Aufrufe ohne Werbung?</h3><p>Ja. Bei längeren Videos zählen auch Aufrufe ohne Werbeeinblendung. Wer nur monetarisierte Wiedergaben berücksichtigt, überschätzt den RPM.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Welchen Wert brauche ich für Shorts?</h3><p>Verwende die aktiven Wiedergaben (Engaged views) und die Einnahmen derselben Shorts. Berechne den RPM längerer Videos separat.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Zählt Sponsoring zum RPM?</h3><p>Für den Vergleich mit YouTube Studio lässt du direkte Zahlungen externer Sponsoren weg. Verwende deinen Anteil an den YouTube-Einnahmen.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Wie fasse ich mehrere Videos zusammen?</h3><p>Addiere zuerst die Einnahmen und die Aufrufe aller ausgewählten Videos. Ein einfacher Mittelwert der RPM würde kleine und große Videos gleich gewichten.</p></div>
+          <p><a href="https://support.google.com/youtube/answer/9314357?hl=de">YouTube-Hilfe · RPM und CPM</a></p>
         </div></div>
       </article>
       <article class="accordion">
@@ -908,32 +946,49 @@
     const resetButton = document.getElementById("resetButton");
     const errorMessage = document.getElementById("errorMessage");
     const byId = id => document.getElementById(id);
-    const finite = value => Number.isFinite(Number(value));
-    const optionalNumber = (id, fallback = 0) => {
-      const value = byId(id)?.value.trim();
-      return value === "" ? fallback : Number(value);
-    };
     const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
     const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError();const r=optionalNumber("revenue"),v=optionalNumber("views");if(!finite(r)||r<0)return invalidate("revenue","Gib gültige Einnahmen ein.");if(!finite(v)||v<=0)return invalidate("views","Die Zahl der Aufrufe muss positiv sein.");const rpm=r/v*1000;setText("mainResult",formatMoney(rpm,"EUR",2));setText("perView",formatMoney(r/v,"EUR",4));setText("per100k",formatMoney(rpm*100,"EUR",2));setText("viewsOut",formatNumber(v,0));}
+    function calculate() {
+      clearError();
+      document.querySelectorAll('#mainResult, .result-breakdown strong').forEach(node => { node.textContent = '—'; });
+      const revenue = byId('revenue');
+      const count = byId('views');
+      const views = count.valueAsNumber;
+      if (!revenue.validity.valid || !/^([0-9]+([.][0-9]{0,2})?|[.][0-9]{1,2})$/.test(revenue.value)) {
+        return invalidate('revenue', 'Gib Einnahmen von 0 bis 100.000.000.000 € mit höchstens zwei Nachkommastellen ein.');
+      }
+      if (!count.validity.valid || !Number.isSafeInteger(views) || !/^[0-9]+([.]0+)?$/.test(count.value)) {
+        return invalidate('views', 'Gib eine ganze Zahl von 1 bis 100.000.000.000 Aufrufen ein.');
+      }
+      // Round each ratio directly from cents, including half-cent ties.
+      const cents = BigInt(Math.round(revenue.valueAsNumber * 100));
+      const divisor = BigInt(views);
+      function amount(scale, digits = 2) {
+        const numerator = cents * scale * 10n ** BigInt(digits - 2);
+        if (numerator > 0n && numerator < divisor) digits = 13;
+        const scaled = cents * scale * 10n ** BigInt(digits - 2);
+        const rounded = (scaled + divisor / 2n) / divisor;
+        const raw = String(rounded).padStart(digits + 1, '0');
+        return formatMoney(raw.slice(0, -digits) + '.' + raw.slice(-digits), 'EUR', digits);
+      }
+      setText('mainResult', amount(1000n));
+      setText('viewsOut', formatNumber(views, 0));
+      setText('perView', amount(1n, 4));
+      setText('per100k', amount(100000n));
+    }
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });
       clearError();
       calculate();
     });
-    let autoTimer;
     document.querySelectorAll(".input-control").forEach(input => {
-      input.addEventListener("input", () => {
-        clearTimeout(autoTimer);
-        autoTimer = setTimeout(calculate, 200);
-      });
+      input.addEventListener("input", calculate);
       input.addEventListener("change", calculate);
     });
 

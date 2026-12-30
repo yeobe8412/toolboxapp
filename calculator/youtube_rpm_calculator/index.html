@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Calculate YouTube revenue per thousand views (RPM) from total creator revenue and total views for the same reporting period." />
+  <meta name="description" content="Calculate YouTube RPM from creator revenue and views. Compare revenue per view and per 1,000 views, and see which view count to use for Shorts." />
   <link rel="canonical" href="https://www.toolboxapp.cc/calculator/youtube_rpm_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/youtube_rpm_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/youtube_rpm_calculator/" />
@@ -12,12 +12,12 @@
   <title>YouTube RPM Calculator | toolbox</title>
   <meta property="og:site_name" content="toolbox" />
   <meta property="og:title" content="YouTube RPM Calculator | toolbox" />
-  <meta property="og:description" content="Calculate YouTube revenue per thousand views (RPM) from total creator revenue and total views for the same reporting period." />
+  <meta property="og:description" content="Calculate YouTube RPM from creator revenue and views. Compare revenue per view and per 1,000 views, and see which view count to use for Shorts." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.toolboxapp.cc/calculator/youtube_rpm_calculator/" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="YouTube RPM Calculator | toolbox" />
-  <meta name="twitter:description" content="Calculate YouTube revenue per thousand views (RPM) from total creator revenue and total views for the same reporting period." />
+  <meta name="twitter:description" content="Calculate YouTube RPM from creator revenue and views. Compare revenue per view and per 1,000 views, and see which view count to use for Shorts." />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -34,7 +34,7 @@
         "@type": "WebApplication",
         "name": "YouTube RPM Calculator",
         "url": "https://www.toolboxapp.cc/calculator/youtube_rpm_calculator/",
-        "description": "Calculate YouTube revenue per thousand views (RPM) from total creator revenue and total views for the same reporting period.",
+        "description": "Calculate YouTube RPM from creator revenue and views. Compare revenue per view and per 1,000 views, and see which view count to use for Shorts.",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "browserRequirements": "Requires JavaScript"
@@ -42,7 +42,45 @@
     ]
   }
   </script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the YouTube RPM Calculator result represent?", "acceptedAnswer": {"@type": "Answer", "text": "RPM summarizes how much revenue the creator retained for every 1,000 views across the included revenue sources."}}, {"@type": "Question", "name": "Which reporting period should I use?", "acceptedAnswer": {"@type": "Answer", "text": "Use one consistent period for every input. A calendar month, campaign window, or rolling 28-day period can work, but do not combine figures from different date ranges."}}, {"@type": "Question", "name": "Can I use forecast values instead of historical data?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Forecast inputs turn the calculator into a planning model. Label the result as an estimate and update it when actual channel data becomes available."}}, {"@type": "Question", "name": "How should I handle zero or unusually small values?", "acceptedAnswer": {"@type": "Answer", "text": "A zero may be valid for counts or revenue, but a denominator such as days, views, cost, or rate must be greater than zero when the formula requires division. Very small inputs can also create unstable percentages, so review the raw figures."}}, {"@type": "Question", "name": "Why might YouTube Analytics show a different number?", "acceptedAnswer": {"@type": "Answer", "text": "RPM differs from advertiser CPM because RPM uses creator revenue after YouTube’s share and includes all views, including non-monetized views."}}]}</script>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "en",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which views count toward video RPM?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Count every view of the selected long-form videos, even if no ad ran. Using only monetized playbacks inflates the result."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which number should I use for Shorts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use engaged views from YouTube Analytics with the corresponding Shorts revenue. Calculate long-form video RPM separately."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do sponsorship payments count?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Leave direct payments from outside sponsors out when comparing with YouTube Studio. Include your YouTube revenue after the platform takes its share."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I combine two videos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Add their revenue and add their views before calculating RPM. A simple average gives a small video as much weight as a large one."
+      }
+    }
+  ]
+}</script>
 
   <style>
     :root {
@@ -808,9 +846,7 @@
       <h1 class="page-title">YouTube RPM Calculator</h1>
       <button class="favorite-button" id="favoriteButton" type="button" aria-label="Add YouTube RPM Calculator to favorites" aria-pressed="false">☆</button>
     </div>
-    <p class="intro">
-      <p>Calculate YouTube revenue per thousand views (RPM) from total creator revenue and total views for the same reporting period. The YouTube RPM Calculator is designed for channel owners, marketers, analysts, and creators who need a quick, consistent way to turn YouTube performance assumptions into a usable planning figure.</p><p>Use the result to compare scenarios, set a target, or check whether a campaign expectation is internally consistent. For stronger decisions, replace the example defaults with figures from the same YouTube Analytics period and document any assumptions used.</p>
-    </p>
+    <p class="intro">How much did you earn per 1,000 views? Enter your share of YouTube revenue and the views for the same videos and dates. For Shorts, use engaged views.</p>
     <noscript>
       <p class="noscript-notice">This calculator requires JavaScript to update results. Enable JavaScript in your browser, then reload this page.</p>
     </noscript>
@@ -820,7 +856,7 @@
         <h2 class="panel-title">Enter your YouTube data</h2>
 
         <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="revenue">Total creator revenue</label><div class="input-wrap"><input class="input-control" id="revenue" type="number" value="750" min="0" max="100000000000" step="0.01" inputmode="decimal" /><span class="suffix">USD</span></div></div><div class="field"><label for="views">Total views</label><div class="input-wrap"><input class="input-control" id="views" type="number" value="250000" min="1" max="100000000000" step="1" inputmode="decimal" /><span class="suffix">views</span></div></div></div>
+        <div class="field-grid"><div class="field"><label for="revenue">Total creator revenue</label><div class="input-wrap"><input class="input-control" id="revenue" type="number" required value="750" min="0" max="100000000000" step="0.01" inputmode="decimal" /><span class="suffix">USD</span></div></div><div class="field"><label for="views">Total views</label><div class="input-wrap"><input class="input-control" id="views" type="number" required value="250000" min="1" max="100000000000" step="1" inputmode="numeric" /><span class="suffix">views</span></div></div></div>
 
         <div class="actions">
 <button class="button button-secondary" id="resetButton" type="button">Reset</button>
@@ -860,7 +896,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <h3>1. Enter total creator revenue</h3><p>Use a value measured or forecast for the same reporting period as the other inputs. Keep the displayed unit in mind.</p><h3>2. Enter total views</h3><p>Use a value measured or forecast for the same reporting period as the other inputs. Keep the displayed unit in mind.</p><h3>3. Review the result</h3><p>Check the primary estimate and the supporting figures. Change any input to update the calculation automatically.</p><h3>4. Test another scenario</h3><p>Adjust one assumption at a time to see which factor has the strongest effect, or select Reset to restore the example values.</p>
+            <p>Choose a date range in YouTube Studio. Enter your estimated revenue in USD, including any YouTube Premium or membership revenue in that report. Then enter the matching view count.</p><p>To see why RPM can fall as views rise, keep revenue at $750 and change views from 250,000 to 300,000. RPM drops from $3.00 to $2.50. Reset restores the original example.</p>
           </div>
         </div>
       </article>
@@ -899,7 +935,11 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">What does the YouTube RPM Calculator result represent?</h3><p>RPM summarizes how much revenue the creator retained for every 1,000 views across the included revenue sources.</p></div><div class="faq-item"><h3 class="faq-question">Which reporting period should I use?</h3><p>Use one consistent period for every input. A calendar month, campaign window, or rolling 28-day period can work, but do not combine figures from different date ranges.</p></div><div class="faq-item"><h3 class="faq-question">Can I use forecast values instead of historical data?</h3><p>Yes. Forecast inputs turn the calculator into a planning model. Label the result as an estimate and update it when actual channel data becomes available.</p></div><div class="faq-item"><h3 class="faq-question">How should I handle zero or unusually small values?</h3><p>A zero may be valid for counts or revenue, but a denominator such as days, views, cost, or rate must be greater than zero when the formula requires division. Very small inputs can also create unstable percentages, so review the raw figures.</p></div><div class="faq-item"><h3 class="faq-question">Why might YouTube Analytics show a different number?</h3><p>RPM differs from advertiser CPM because RPM uses creator revenue after YouTube’s share and includes all views, including non-monetized views.</p></div>
+            <div class="faq-item"><h3 class="faq-question">Which views count toward video RPM?</h3><p>Count every view of the selected long-form videos, even if no ad ran. Using only monetized playbacks inflates the result.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Which number should I use for Shorts?</h3><p>Use engaged views from YouTube Analytics with the corresponding Shorts revenue. Calculate long-form video RPM separately.</p></div>
+          <div class="faq-item"><h3 class="faq-question">Do sponsorship payments count?</h3><p>Leave direct payments from outside sponsors out when comparing with YouTube Studio. Include your YouTube revenue after the platform takes its share.</p></div>
+          <div class="faq-item"><h3 class="faq-question">How do I combine two videos?</h3><p>Add their revenue and add their views before calculating RPM. A simple average gives a small video as much weight as a large one.</p></div>
+          <p><a href="https://support.google.com/youtube/answer/9314357?hl=en">YouTube Help · RPM and CPM</a></p>
           </div>
         </div>
       </article>
@@ -966,32 +1006,49 @@
     const resetButton = document.getElementById("resetButton");
     const errorMessage = document.getElementById("errorMessage");
     const byId = id => document.getElementById(id);
-    const finite = value => Number.isFinite(Number(value));
-    const optionalNumber = (id, fallback = 0) => {
-      const value = byId(id)?.value.trim();
-      return value === "" ? fallback : Number(value);
-    };
     const formatNumber = (value, digits = 2) => Number(value).toLocaleString("en-US", { maximumFractionDigits: digits });
     const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("en-US", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){const rev=optionalNumber("revenue"), views=optionalNumber("views"); if(rev<0)return invalidate("revenue","Revenue cannot be negative."); if(views<=0)return invalidate("views","Views must be greater than 0."); const rpm=(rev/views)*1000; setText("mainResult",formatMoney(rpm)); setText("revenueOut",formatMoney(rev)); setText("viewsOut",formatNumber(views,0)); setText("rpvOut",formatMoney(rev/views,"USD",4)); clearError();}
+    function calculate() {
+      clearError();
+      document.querySelectorAll('#mainResult, .result-breakdown strong').forEach(node => { node.textContent = '—'; });
+      const revenue = byId('revenue');
+      const count = byId('views');
+      const views = count.valueAsNumber;
+      if (!revenue.validity.valid || !/^([0-9]+([.][0-9]{0,2})?|[.][0-9]{1,2})$/.test(revenue.value)) {
+        return invalidate('revenue', 'Enter revenue from $0 to $100,000,000,000 with up to two decimal places.');
+      }
+      if (!count.validity.valid || !Number.isSafeInteger(views) || !/^[0-9]+([.]0+)?$/.test(count.value)) {
+        return invalidate('views', 'Enter a whole number of views from 1 to 100,000,000,000.');
+      }
+      // Round each ratio directly from cents, including half-cent ties.
+      const cents = BigInt(Math.round(revenue.valueAsNumber * 100));
+      const divisor = BigInt(views);
+      function amount(scale, digits = 2) {
+        const numerator = cents * scale * 10n ** BigInt(digits - 2);
+        if (numerator > 0n && numerator < divisor) digits = 13;
+        const scaled = cents * scale * 10n ** BigInt(digits - 2);
+        const rounded = (scaled + divisor / 2n) / divisor;
+        const raw = String(rounded).padStart(digits + 1, '0');
+        return formatMoney(raw.slice(0, -digits) + '.' + raw.slice(-digits), 'USD', digits);
+      }
+      setText('mainResult', amount(1000n));
+      setText('viewsOut', formatNumber(views, 0));
+      setText('rpvOut', amount(1n, 4));
+      setText('revenueOut', formatMoney(revenue.valueAsNumber));
+    }
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });
       clearError();
       calculate();
     });
-    let autoTimer;
     document.querySelectorAll(".input-control").forEach(input => {
-      input.addEventListener("input", () => {
-        clearTimeout(autoTimer);
-        autoTimer = setTimeout(calculate, 200);
-      });
+      input.addEventListener("input", calculate);
       input.addEventListener("change", calculate);
     });
 
