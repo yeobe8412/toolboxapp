@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="The YouTube CPM Calculator calculates gross revenue per thousand views and, when monetized playback data is available, revenue per thousand monetized playb" />
+  <meta name="description" content="Calculate YouTube CPM from ad spend and ad impressions. Compare it with playback-based CPM for videos that show more than one ad." />
   <link rel="canonical" href="https://www.toolboxapp.cc/calculator/youtube_cpm_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/youtube_cpm_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/youtube_cpm_calculator/" />
@@ -12,37 +12,89 @@
   <title>YouTube CPM Calculator</title>
   <meta property="og:site_name" content="toolbox" />
   <meta property="og:title" content="YouTube CPM Calculator" />
-  <meta property="og:description" content="The YouTube CPM Calculator calculates gross revenue per thousand views and, when monetized playback data is available, revenue per thousand monetized playbacks. It also separates C" />
+  <meta property="og:description" content="Calculate YouTube CPM from ad spend and ad impressions. Compare it with playback-based CPM for videos that show more than one ad." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.toolboxapp.cc/calculator/youtube_cpm_calculator/" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="YouTube CPM Calculator" />
-  <meta name="twitter:description" content="The YouTube CPM Calculator calculates gross revenue per thousand views and, when monetized playback data is available, revenue per thousand monetized playbacks. It also separates C" />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.toolboxapp.cc/" },
-          { "@type": "ListItem", "position": 2, "name": "Sales, Marketing &amp; Audience", "item": "https://www.toolboxapp.cc/categories/sales-marketing-audience/" },
-          { "@type": "ListItem", "position": 3, "name": "YouTube CPM Calculator", "item": "https://www.toolboxapp.cc/calculator/youtube_cpm_calculator/" }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "name": "YouTube CPM Calculator",
-        "url": "https://www.toolboxapp.cc/calculator/youtube_cpm_calculator/",
-        "description": "The YouTube CPM Calculator calculates gross revenue per thousand views and, when monetized playback data is available, revenue per thousand monetized playb",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requires JavaScript"
+  <meta name="twitter:description" content="Calculate YouTube CPM from ad spend and ad impressions. Compare it with playback-based CPM for videos that show more than one ad." />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.toolboxapp.cc/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sales, Marketing & Audience",
+          "item": "https://www.toolboxapp.cc/categories/sales-marketing-audience/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "YouTube CPM Calculator",
+          "item": "https://www.toolboxapp.cc/calculator/youtube_cpm_calculator/"
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "name": "YouTube CPM Calculator",
+      "url": "https://www.toolboxapp.cc/calculator/youtube_cpm_calculator/",
+      "description": "Calculate YouTube CPM from ad spend and ad impressions. Compare it with playback-based CPM for videos that show more than one ad.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en"
+    }
+  ]
+}</script>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why can playback-based CPM be higher?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If two ads appear in one playback, they add two ad impressions but only one monetized playback. Dividing the same spend by fewer playbacks gives a higher rate."
       }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this the same as advertiser CPM?", "acceptedAnswer": {"@type": "Answer", "text": "Not necessarily. Advertiser CPM can refer to ad spend per thousand ad impressions, while this calculation uses the revenue and view base you enter."}}, {"@type": "Question", "name": "What is the difference between CPM and RPM?", "acceptedAnswer": {"@type": "Answer", "text": "CPM generally refers to a thousand-unit advertising rate. RPM often uses creator revenue per thousand total views after the platform’s reporting treatment."}}, {"@type": "Question", "name": "Should sponsorship income be included?", "acceptedAnswer": {"@type": "Answer", "text": "Only if you intentionally want a blended revenue-per-view metric. Keep it separate for ad-only CPM analysis."}}, {"@type": "Question", "name": "Why are monetized playbacks lower than views?", "acceptedAnswer": {"@type": "Answer", "text": "Not every view receives an eligible ad due to geography, inventory, viewer settings, or other platform conditions."}}, {"@type": "Question", "name": "Can I forecast future CPM with this result?", "acceptedAnswer": {"@type": "Answer", "text": "Use it as a historical reference, not a guarantee. Rates can change materially across months and audiences."}}]}</script>
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use total video views for CPM?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Views can include playbacks without ads. Use the number of times ads appeared, even if that exceeds total video views."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much of the CPM do I earn?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CPM alone cannot tell you. Use the RPM calculator with your share of revenue and the corresponding views."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does a dash mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The rate needs an optional count or has no valid divisor. For example, zero spend gives a CPM of zero but no impressions-per-dollar rate."
+      }
+    }
+  ],
+  "inLanguage": "en"
+}</script>
 
   <style>
     :root {
@@ -748,6 +800,7 @@
         font-size: 48px;
       }
     }
+    .result-row > *, .field label { min-width: 0; overflow-wrap: anywhere; }
   </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3030226322885854" crossorigin="anonymous"></script>
 </head>
@@ -809,7 +862,7 @@
       <h1 class="page-title">YouTube CPM Calculator</h1>
       <button class="favorite-button" id="favoriteButton" type="button" aria-label="Add YouTube CPM Calculator to favorites" aria-pressed="false">☆</button>
     </div>
-    <div class="intro"><p>The YouTube CPM Calculator calculates gross revenue per thousand views and, when monetized playback data is available, revenue per thousand monetized playbacks. It also separates CPM from RPM-style reporting so creators and marketers can avoid comparing metrics with different denominators.</p><p>Enter total gross revenue and total views from the same reporting period. If you know monetized playbacks, add them to see the playback-based rate and monetization share. The result is a retrospective rate based on the supplied data; ad demand, geography, seasonality, content category, and viewer eligibility can cause future rates to differ.</p></div>
+    <p class="intro">Enter ad spend and ad impressions from the same report. One video playback can show several ads. Add monetized playbacks to compare the two rates.</p>
     <noscript>
       <p class="noscript-notice">This calculator requires JavaScript to update results. Enable JavaScript in your browser, then reload this page.</p>
     </noscript>
@@ -819,7 +872,12 @@
         <h2 class="panel-title">Calculator inputs</h2>
 
         <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="revenue">Gross revenue</label><div class="input-wrap"><input class="input-control" id="revenue" type="number" value="1850" min="0" max="1000000000000" step="0.01"><span class="suffix">USD</span></div></div><div class="field"><label for="views">Total views</label><div class="input-wrap"><input class="input-control" id="views" type="number" value="500000" min="1" max="1000000000000" step="1"></div></div><div class="field"><label for="monetizedViews">Monetized playbacks</label><div class="input-wrap"><input class="input-control" id="monetizedViews" type="number" value="300000" min="0" max="1000000000000" step="1"></div></div></div>
+        <div class="field-grid">
+          <div class="field"><label for="adSpend">Ad spend</label><div class="input-wrap"><input class="input-control" id="adSpend" type="number" required value="1200" min="0" max="1000000000000" step="0.01" inputmode="decimal" /><span class="suffix">USD</span></div></div>
+          <div class="field"><label for="impressions">Ad impressions</label><div class="input-wrap"><input class="input-control" id="impressions" type="number" required value="300000" min="1" max="1000000000000" step="1" inputmode="numeric" /></div></div>
+          <div class="field"><label for="monetizedViews">Monetized playbacks (optional)</label><div class="input-wrap"><input class="input-control" id="monetizedViews" type="number" value="" min="1" max="1000000000000" step="1" inputmode="numeric" /></div></div>
+          <div class="field"><label for="views">Total video views (optional)</label><div class="input-wrap"><input class="input-control" id="views" type="number" value="" min="1" max="1000000000000" step="1" inputmode="numeric" /></div></div>
+        </div>
 
         <div class="actions">
 <button class="button button-secondary" id="resetButton" type="button">Reset</button>
@@ -837,11 +895,18 @@
           <div class="result-main">
           <div class="result-eyebrow">Result</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">View-based CPM</div>
+          <div class="result-label" id="resultLabel">CPM per 1,000 ad impressions</div>
             
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Revenue per 1,000 total views</span><strong id="viewCpm">—</strong></div><div class="result-row"><span>Revenue per 1,000 monetized playbacks</span><strong id="playbackCpm">—</strong></div><div class="result-row"><span>Monetized playback share</span><strong id="monetizedShare">—</strong></div></div>
+            <div class="result-breakdown">
+              <div class="result-row"><span>Cost per ad impression</span><strong id="costPerImpression">—</strong></div>
+              <div class="result-row"><span>Cost per 10,000 ad impressions</span><strong id="costTenK">—</strong></div>
+              <div class="result-row"><span>Ad impressions per dollar</span><strong id="perUnit">—</strong></div>
+              <div class="result-row"><span>Playback-based CPM</span><strong id="playbackCpm">—</strong></div>
+              <div class="result-row"><span>Spend per 1,000 video views</span><strong id="viewCost">—</strong></div>
+              <div class="result-row"><span>Share of views with ads</span><strong id="monetizedShare">—</strong></div>
+            </div>
           </div>
         </div>
       </div>
@@ -859,7 +924,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <h3>1. Match one reporting period</h3><p>Use revenue, total views, and monetized playbacks from the same dates.</p><h3>2. Enter gross revenue</h3><p>Use the revenue basis you intend to compare consistently.</p><h3>3. Enter total views</h3><p>This produces a view-based revenue rate per thousand.</p><h3>4. Add monetized playbacks</h3><p>Use this optional field for a playback-based CPM and monetization share.</p><h3>5. Label the denominator</h3><p>State whether a reported rate uses total views or monetized playbacks.</p>
+            <p>Use advertiser spend before the platform takes its share. Enter ad impressions, not thumbnail impressions. For the optional fields, use playbacks with at least one ad and total views of the same videos over the same dates. Leave unknown counts blank.</p>
           </div>
         </div>
       </article>
@@ -871,12 +936,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <span class="formula">View-based CPM = Revenue ÷ Total views × 1,000
-Playback CPM = Revenue ÷ Monetized playbacks × 1,000
-Monetized share = Monetized playbacks ÷ Total views × 100</span>
-            <h3>What the result means</h3>
-            <p>The main result shows gross revenue earned per 1,000 total views for the entered period.</p>
-            <p>Advertiser CPM, playback-based CPM, and creator RPM are not interchangeable unless the numerator and denominator match.</p>
+            <span class="formula">CPM = ad spend × 1,000 ÷ ad impressions</span><p>For playback-based CPM, divide by monetized playbacks instead. The share of views with ads equals monetized playbacks divided by all views. Spend per 1,000 total views includes views without ads in the denominator.</p>
           </div>
         </div>
       </article>
@@ -888,7 +948,7 @@ Monetized share = Monetized playbacks ÷ Total views × 100</span>
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <p><strong>Given:</strong> $1,850 revenue, 500,000 total views, and 300,000 monetized playbacks.</p><p><strong>Calculation:</strong> View-based CPM = $1,850 ÷ 500,000 × 1,000 = $3.70. Playback CPM = $6.17.</p><p><strong>Result:</strong> The channel earned $3.70 per 1,000 total views, with 60% of views counted as monetized playbacks.</p>
+            <p>With $1,200 in spend and 300,000 ad impressions, CPM is $4.00. Add 200,000 monetized playbacks and 500,000 total views. Playback-based CPM is $6.00, 40% of views showed ads and spend per 1,000 total views is $2.40.</p>
           </div>
         </div>
       </article>
@@ -900,7 +960,10 @@ Monetized share = Monetized playbacks ÷ Total views × 100</span>
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <div class="faq-item"><h3 class="faq-question">Is this the same as advertiser CPM?</h3><p>Not necessarily. Advertiser CPM can refer to ad spend per thousand ad impressions, while this calculation uses the revenue and view base you enter.</p></div><div class="faq-item"><h3 class="faq-question">What is the difference between CPM and RPM?</h3><p>CPM generally refers to a thousand-unit advertising rate. RPM often uses creator revenue per thousand total views after the platform’s reporting treatment.</p></div><div class="faq-item"><h3 class="faq-question">Should sponsorship income be included?</h3><p>Only if you intentionally want a blended revenue-per-view metric. Keep it separate for ad-only CPM analysis.</p></div><div class="faq-item"><h3 class="faq-question">Why are monetized playbacks lower than views?</h3><p>Not every view receives an eligible ad due to geography, inventory, viewer settings, or other platform conditions.</p></div><div class="faq-item"><h3 class="faq-question">Can I forecast future CPM with this result?</h3><p>Use it as a historical reference, not a guarantee. Rates can change materially across months and audiences.</p></div>
+            <div class="faq-item"><h3 class="faq-question">Why can playback-based CPM be higher?</h3><p>If two ads appear in one playback, they add two ad impressions but only one monetized playback. Dividing the same spend by fewer playbacks gives a higher rate.</p></div>
+<div class="faq-item"><h3 class="faq-question">Can I use total video views for CPM?</h3><p>No. Views can include playbacks without ads. Use the number of times ads appeared, even if that exceeds total video views.</p></div>
+<div class="faq-item"><h3 class="faq-question">How much of the CPM do I earn?</h3><p>CPM alone cannot tell you. Use the RPM calculator with your share of revenue and the corresponding views.</p></div>
+<div class="faq-item"><h3 class="faq-question">What does a dash mean?</h3><p>The rate needs an optional count or has no valid divisor. For example, zero spend gives a CPM of zero but no impressions-per-dollar rate.</p></div><p><a href="https://support.google.com/youtube/answer/9314357?hl=en">YouTube Help · CPM and RPM</a></p>
           </div>
         </div>
       </article>
@@ -912,7 +975,7 @@ Monetized share = Monetized playbacks ÷ Total views × 100</span>
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <div class="related-tools"><a class="related-link" href="/calculator/youtube_earnings_estimator/"><span><strong>YouTube Earnings Estimator</strong><br><small>Estimate revenue from views and monetized playback assumptions.</small></span><span aria-hidden="true">→</span></a><a class="related-link" href="/calculator/youtube_monetization_calculator/"><span><strong>YouTube Monetization Calculator</strong><br><small>Review monetization progress and revenue inputs.</small></span><span aria-hidden="true">→</span></a><a class="related-link" href="/calculator/youtube_earnings_goal_calculator/"><span><strong>YouTube Earnings Goal Calculator</strong><br><small>Estimate views needed to reach a revenue target.</small></span><span aria-hidden="true">→</span></a><a class="related-link" href="/calculator/creator_revenue_estimator/"><span><strong>Creator Revenue Estimator</strong><br><small>Combine multiple creator income streams.</small></span><span aria-hidden="true">→</span></a></div>
+            <div class="related-tools"><a class="related-link" href="/calculator/youtube_rpm_calculator/"><span>YouTube RPM Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/calculator/youtube_earnings_estimator/"><span>YouTube Earnings Estimator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/calculator/youtube_return_on_investment_calculator/"><span>YouTube Return on Investment Calculator</span><span aria-hidden="true">→</span></a><a class="related-link" href="/calculator/tiktok_cpm_calculator/"><span>TikTok CPM Calculator</span><span aria-hidden="true">→</span></a></div>
           </div>
         </div>
       </article>
@@ -967,32 +1030,70 @@ Monetized share = Monetized playbacks ÷ Total views × 100</span>
     const resetButton = document.getElementById("resetButton");
     const errorMessage = document.getElementById("errorMessage");
     const byId = id => document.getElementById(id);
-    const finite = value => Number.isFinite(Number(value));
-    const optionalNumber = (id, fallback = 0) => {
-      const value = byId(id)?.value.trim();
-      return value === "" ? fallback : Number(value);
-    };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("en-US", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("en-US", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => `${Number(value).toFixed(digits)}%`;
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError();const r=Number(byId("revenue").value),v=Number(byId("views").value),m=optionalNumber("monetizedViews",0);if(!finite(r)||r<0)return invalidate("revenue","Revenue cannot be negative.");if(!finite(v)||v<=0)return invalidate("views","Total views must be above zero.");if(!finite(m)||m<0)return invalidate("monetizedViews","Monetized playbacks cannot be negative.");if(m>v)return invalidate("monetizedViews","Monetized playbacks cannot exceed total views.");const c=r/v*1000;setText("mainResult",formatMoney(c));setText("viewCpm",formatMoney(c));setText("playbackCpm",m===0?"—":formatMoney(r/m*1000));setText("monetizedShare",formatPercent(m/v*100,1));}
+    const locale = 'en-US';
+    const currency = 'USD';
+    // Divide integer amounts only once per output. Keep very small positive rates visible.
+    function ratio(numerator, denominator, style = 'currency', digits = 2) {
+      let scale = 10n ** BigInt(digits);
+      while (numerator > 0n && numerator * scale < denominator && digits < 14) {
+        digits++;
+        scale *= 10n;
+      }
+      const rounded = (numerator * scale + denominator / 2n) / denominator;
+      const raw = String(rounded).padStart(digits + 1, '0');
+      return new Intl.NumberFormat(locale, {
+        style, currency, maximumFractionDigits: digits,
+        minimumFractionDigits: style === 'currency' ? 2 : 0
+      }).format(raw.slice(0, -digits) + '.' + raw.slice(-digits));
+    }
+
+    function calculate() {
+      clearError();
+      document.querySelectorAll('#mainResult, .result-breakdown strong').forEach(el => { el.textContent = '—'; });
+      const spend = byId('adSpend');
+      const impressions = byId('impressions');
+      const plays = byId('monetizedViews');
+      const views = byId('views');
+      if (!spend.validity.valid || !/^(?:[0-9]+(?:[.][0-9]{0,2})?|[.][0-9]{1,2})$/.test(spend.value)) {
+        return invalidate('adSpend', 'Enter ad spend from 0 to 1 trillion USD with up to two decimal places.');
+      }
+      for (const field of [impressions, plays, views]) {
+        if (!field.validity.valid || (field.value && !/^[0-9]+(?:[.]0+)?$/.test(field.value))) {
+          return invalidate(field.id, 'Use a whole count from 1 to 1 trillion. Leave unknown optional counts blank.');
+        }
+      }
+      if (plays.valueAsNumber > impressions.valueAsNumber) return invalidate('monetizedViews', 'Monetized playbacks cannot exceed ad impressions.');
+      if (plays.valueAsNumber > views.valueAsNumber) return invalidate('views', 'Total views cannot be lower than monetized playbacks.');
+
+      const cents = BigInt(Math.round(spend.valueAsNumber * 100));
+      const ads = BigInt(impressions.valueAsNumber);
+      setText('mainResult', ratio(cents * 10n, ads));
+      setText('costPerImpression', ratio(cents, ads * 100n, 'currency', 4));
+      setText('costTenK', ratio(cents * 100n, ads));
+      setText('perUnit', cents ? ratio(ads * 100n, cents, 'decimal') : '—');
+      if (plays.value) {
+        const count = BigInt(plays.valueAsNumber);
+        setText('playbackCpm', ratio(cents * 10n, count));
+        if (views.value) {
+          const share = Number(count) / views.valueAsNumber;
+          setText('monetizedShare', share.toLocaleString(locale, { style: 'percent', maximumSignificantDigits: 5 }));
+        }
+      }
+      if (views.value) setText('viewCost', ratio(cents * 10n, BigInt(views.valueAsNumber)));
+    }
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });
       clearError();
       calculate();
     });
-    let autoTimer;
     document.querySelectorAll(".input-control").forEach(input => {
-      input.addEventListener("input", () => {
-        clearTimeout(autoTimer);
-        autoTimer = setTimeout(calculate, 200);
-      });
+      input.addEventListener("input", calculate);
       input.addEventListener("change", calculate);
     });
 

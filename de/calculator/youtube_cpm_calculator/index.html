@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Ermittle den Tausendkontaktpreis einer YouTube-Werbekampagne und die mit einem Euro erzielten Einblendungen." />
+  <meta name="description" content="Berechne den YouTube-TKP aus Werbeausgaben und Anzeigenimpressionen. Vergleiche den CPM mit den Kosten pro 1.000 monetarisierte Wiedergaben." />
   <link rel="canonical" href="https://www.toolboxapp.cc/de/calculator/youtube_cpm_calculator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/youtube_cpm_calculator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/youtube_cpm_calculator/" />
@@ -15,13 +15,93 @@
   <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="YouTube-CPM berechnen" />
-  <meta property="og:description" content="Ermittle den Tausendkontaktpreis einer YouTube-Werbekampagne und die mit einem Euro erzielten Einblendungen." />
+  <meta property="og:description" content="Berechne den YouTube-TKP aus Werbeausgaben und Anzeigenimpressionen. Vergleiche den CPM mit den Kosten pro 1.000 monetarisierte Wiedergaben." />
   <meta property="og:url" content="https://www.toolboxapp.cc/de/calculator/youtube_cpm_calculator/" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="YouTube-CPM berechnen" />
-  <meta name="twitter:description" content="Ermittle den Tausendkontaktpreis einer YouTube-Werbekampagne und die mit einem Euro erzielten Einblendungen." />
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.toolboxapp.cc/de/"},{"@type":"ListItem","position":2,"name":"Vertrieb, Marketing & Zielgruppen","item":"https://www.toolboxapp.cc/de/calculator/categories/sales-marketing-audience/"},{"@type":"ListItem","position":3,"name":"YouTube-CPM berechnen","item":"https://www.toolboxapp.cc/de/calculator/youtube_cpm_calculator/"}]},{"@type":"WebApplication","name":"YouTube-CPM berechnen","description":"Ermittle den Tausendkontaktpreis einer YouTube-Werbekampagne und die mit einem Euro erzielten Einblendungen.","url":"https://www.toolboxapp.cc/de/calculator/youtube_cpm_calculator/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"JavaScript erforderlich","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Wie vergleiche ich mehrere Kampagnen?","acceptedAnswer":{"@type":"Answer","text":"Addiere die Ausgaben und Impressionen jeweils getrennt und berechne den CPM aus den Summen."}},{"@type":"Question","name":"Entspricht CPM dem Preis je Aufruf?","acceptedAnswer":{"@type":"Answer","text":"Er bezieht sich auf tausend Einblendungen."}},{"@type":"Question","name":"Welche Währung gilt?","acceptedAnswer":{"@type":"Answer","text":"Alle Geldbeträge sind in Euro angegeben."}},{"@type":"Question","name":"Was gilt für organische Reichweite?","acceptedAnswer":{"@type":"Answer","text":"Ohne zugeordnete Ausgaben liefert der CPM keinen brauchbaren Preisvergleich."}},{"@type":"Question","name":"Ist ein kleiner CPM immer besser?","acceptedAnswer":{"@type":"Answer","text":"Für eine Bewertung brauchst du auch die erreichten Kampagnenziele."}}]}</script>
+  <meta name="twitter:description" content="Berechne den YouTube-TKP aus Werbeausgaben und Anzeigenimpressionen. Vergleiche den CPM mit den Kosten pro 1.000 monetarisierte Wiedergaben." />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Startseite",
+          "item": "https://www.toolboxapp.cc/de/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Vertrieb, Marketing & Zielgruppen",
+          "item": "https://www.toolboxapp.cc/de/calculator/categories/sales-marketing-audience/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "YouTube-CPM berechnen",
+          "item": "https://www.toolboxapp.cc/de/calculator/youtube_cpm_calculator/"
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "name": "YouTube-CPM berechnen",
+      "description": "Berechne den YouTube-TKP aus Werbeausgaben und Anzeigenimpressionen. Vergleiche den CPM mit den Kosten pro 1.000 monetarisierte Wiedergaben.",
+      "url": "https://www.toolboxapp.cc/de/calculator/youtube_cpm_calculator/",
+      "inLanguage": "de",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web",
+      "browserRequirements": "JavaScript erforderlich",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      }
+    }
+  ]
+}</script>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "de",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Warum kann der wiedergabebasierte CPM höher sein?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Zwei Anzeigen bei einem Videoaufruf ergeben zwei Anzeigenimpressionen, aber nur eine monetarisierte Wiedergabe. Der gleiche Betrag verteilt sich auf weniger Wiedergaben."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kann ich alle Videoaufrufe für den TKP verwenden?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Bei manchen Aufrufen läuft keine Werbung, bei anderen erscheinen mehrere Anzeigen. Zähle jede einzelne Anzeigeneinblendung."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie viel verdiene ich mit diesem CPM?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Der CPM zeigt die Ausgaben der Werbetreibenden. Für deinen Erlös pro 1.000 Aufrufe gibst du deinen Umsatzanteil und die zugehörigen Aufrufe in den RPM-Rechner ein."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Warum steht im Ergebnis ein Strich?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Eine optionale Angabe fehlt oder der Divisor ist null. Bei Ausgaben von null Euro beträgt der CPM null. Die Impressionen je Euro sind dann nicht definiert."
+      }
+    }
+  ]
+}</script>
   <style>
     :root {
       color-scheme: dark;
@@ -731,6 +811,7 @@
     .input-wrap:has(.suffix) input { padding-right: 74px; }
     .accordion-content-inner ul { padding-left: 1.25em; margin: 8px 0 18px; }
     .accordion-content-inner li { margin-bottom: 6px; }
+    .result-row > *, .field label { min-width: 0; overflow-wrap: anywhere; }
   </style>
 </head>
 <body>
@@ -785,14 +866,19 @@
     <div class="breadcrumb"><a href="/de/">Startseite</a> / <a href="/de/calculator/categories/sales-marketing-audience/">Vertrieb, Marketing &amp; Zielgruppen</a> / YouTube-CPM berechnen</div>
     <div class="title-row"><h1 class="page-title">YouTube-CPM berechnen</h1>
       <button class="favorite-button" id="favoriteButton" type="button" aria-label="YouTube-CPM berechnen zu den Favoriten hinzufügen" aria-pressed="false">☆</button></div>
-    <p class="intro">Ermittle den Tausendkontaktpreis einer YouTube-Werbekampagne und die mit einem Euro erzielten Einblendungen.</p>
+    <p class="intro">Gib die Werbeausgaben und die Anzeigenimpressionen aus demselben Bericht ein. Bei einer Wiedergabe können mehrere Anzeigen erscheinen. Mit der Zahl der monetarisierten Wiedergaben kannst du beide Preise vergleichen.</p>
     <noscript><p class="noscript-notice">Aktiviere JavaScript im Browser und lade diese Seite neu, um den Rechner zu verwenden.</p></noscript>
     <section class="calculator" aria-label="YouTube-CPM berechnen">
       <div class="panel input-panel">
         <h2 class="panel-title">Eingaben</h2>
 
 
-        <div class="field-grid"><div class="field"><label for="adSpend">Werbeausgaben</label><div class="input-wrap"><input class="input-control" id="adSpend" type="number" value="1200" min="0" max="1000000000000" step="0.01" inputmode="decimal" /><span class="suffix">€</span></div></div><div class="field"><label for="impressions">Anzeigenimpressionen</label><div class="input-wrap"><input class="input-control" id="impressions" type="number" value="300000" min="1" max="1000000000000" step="1" inputmode="decimal" /></div></div></div>
+        <div class="field-grid">
+          <div class="field"><label for="adSpend">Werbeausgaben</label><div class="input-wrap"><input class="input-control" id="adSpend" type="number" required value="1200" min="0" max="1000000000000" step="0.01" inputmode="decimal" /><span class="suffix">€</span></div></div>
+          <div class="field"><label for="impressions">Anzeigenimpressionen</label><div class="input-wrap"><input class="input-control" id="impressions" type="number" required value="300000" min="1" max="1000000000000" step="1" inputmode="numeric" /></div></div>
+          <div class="field"><label for="monetizedViews">Monetarisierte Wiedergaben (optional)</label><div class="input-wrap"><input class="input-control" id="monetizedViews" type="number" value="" min="1" max="1000000000000" step="1" inputmode="numeric" /></div></div>
+          <div class="field"><label for="views">Videoaufrufe insgesamt (optional)</label><div class="input-wrap"><input class="input-control" id="views" type="number" value="" min="1" max="1000000000000" step="1" inputmode="numeric" /></div></div>
+        </div>
 
         <div class="actions">
 <button class="button button-secondary" id="resetButton" type="button">Zurücksetzen</button>
@@ -810,11 +896,18 @@
           <div class="result-main">
           <div class="result-eyebrow">Ergebnis</div>
           <div class="main-result" id="mainResult">—</div>
-          <div class="result-label" id="resultLabel">Kosten je 1.000 Impressionen</div>
+          <div class="result-label" id="resultLabel">CPM je 1.000 Anzeigenimpressionen</div>
 
           </div>
           <div class="result-details">
-            <div class="result-breakdown"><div class="result-row"><span>Kosten je Einblendung</span><strong id="costPerImpression">—</strong></div><div class="result-row"><span>Kosten je 10.000 Einblendungen</span><strong id="costTenK">—</strong></div><div class="result-row"><span>Impressionen je Euro</span><strong id="impressionsPerEuro">—</strong></div></div>
+            <div class="result-breakdown">
+              <div class="result-row"><span>Kosten je Einblendung</span><strong id="costPerImpression">—</strong></div>
+              <div class="result-row"><span>Kosten je 10.000 Einblendungen</span><strong id="costTenK">—</strong></div>
+              <div class="result-row"><span>Impressionen je Euro</span><strong id="perUnit">—</strong></div>
+              <div class="result-row"><span>Wiedergabebasierter CPM</span><strong id="playbackCpm">—</strong></div>
+              <div class="result-row"><span>Ausgaben je 1.000 Videoaufrufe</span><strong id="viewCost">—</strong></div>
+              <div class="result-row"><span>Anteil der Aufrufe mit Werbung</span><strong id="monetizedShare">—</strong></div>
+            </div>
           </div>
         </div>
       </div>
@@ -827,39 +920,40 @@
       <article class="accordion">
         <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Anleitung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
         <div class="accordion-content"><div class="accordion-content-inner">
-          <p>Übernimm die Ausgaben und die Anzahl der Anzeigeneinblendungen für denselben Zeitraum aus deinem Kampagnenbericht.</p><p>Das Ergebnis aktualisiert sich bei jeder Änderung. Mit „Zurücksetzen“ stellst du die Ausgangswerte wieder her.</p>
-        </div></div>
+            <p>Nutze die Werbeausgaben vor der Umsatzbeteiligung und zähle nur Einblendungen von Anzeigen. Thumbnail-Impressionen zählen nicht. Ergänze bei Bedarf die Wiedergaben mit mindestens einer Anzeige und alle Aufrufe derselben Videos im selben Zeitraum. Lass unbekannte Werte leer.</p>
+          </div>
+        </div>
       </article>
       <article class="accordion">
         <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Formel und Berechnung</span><span class="accordion-icon" aria-hidden="true">+</span></button>
         <div class="accordion-content"><div class="accordion-content-inner">
-          <p><span class="formula">CPM = Werbeausgaben × 1.000 ÷ Anzeigenimpressionen</span></p>
-        </div></div>
+            <span class="formula">CPM = Werbeausgaben × 1.000 ÷ Anzeigenimpressionen</span><p>Für den wiedergabebasierten CPM teilst du die Werbeausgaben mal 1.000 durch die monetarisierten Wiedergaben. Ihr Anteil bezieht sich auf alle Aufrufe. Bei den Ausgaben je 1.000 Videoaufrufe zählen auch Aufrufe ohne Werbung mit.</p>
+          </div>
+        </div>
       </article>
       <article class="accordion">
         <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Rechenbeispiel</span><span class="accordion-icon" aria-hidden="true">+</span></button>
         <div class="accordion-content"><div class="accordion-content-inner">
-          <h3 class="faq-question">Beispielwerte</h3><ul><li>Werbeausgaben <strong>1.200 €</strong></li><li>Anzeigenimpressionen <strong>300.000</strong></li></ul><p>Kosten je 1.000 Impressionen <strong>4,00 €</strong></p><ul><li>Kosten je Einblendung <strong>0,004 €</strong></li><li>Kosten je 10.000 Einblendungen <strong>40,00 €</strong></li><li>Impressionen je Euro <strong>250</strong></li></ul>
-        </div></div>
+            <p>Bei 1.200 € Werbeausgaben und 300.000 Anzeigenimpressionen beträgt der CPM 4,00 €. Ergänze 200.000 monetarisierte Wiedergaben und 500.000 Aufrufe insgesamt. Der wiedergabebasierte CPM liegt bei 6,00 €. Bei 40 % der Aufrufe lief Werbung. Auf 1.000 Videoaufrufe entfallen 2,40 € Werbeausgaben.</p>
+          </div>
+        </div>
       </article>
       <article class="accordion">
         <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Häufige Fragen</span><span class="accordion-icon" aria-hidden="true">+</span></button>
         <div class="accordion-content"><div class="accordion-content-inner">
-          <div class="faq-item"><h3 class="faq-question">Wie vergleiche ich mehrere Kampagnen?</h3><p>Addiere die Ausgaben und Impressionen jeweils getrennt und berechne den CPM aus den Summen.</p></div>
-          <div class="faq-item"><h3 class="faq-question">Entspricht CPM dem Preis je Aufruf?</h3><p>Er bezieht sich auf tausend Einblendungen.</p></div>
-          <div class="faq-item"><h3 class="faq-question">Welche Währung gilt?</h3><p>Alle Geldbeträge sind in Euro angegeben.</p></div>
-          <div class="faq-item"><h3 class="faq-question">Was gilt für organische Reichweite?</h3><p>Ohne zugeordnete Ausgaben liefert der CPM keinen brauchbaren Preisvergleich.</p></div>
-          <div class="faq-item"><h3 class="faq-question">Ist ein kleiner CPM immer besser?</h3><p>Für eine Bewertung brauchst du auch die erreichten Kampagnenziele.</p></div>
-        </div></div>
+            <div class="faq-item"><h3 class="faq-question">Warum kann der wiedergabebasierte CPM höher sein?</h3><p>Zwei Anzeigen bei einem Videoaufruf ergeben zwei Anzeigenimpressionen, aber nur eine monetarisierte Wiedergabe. Der gleiche Betrag verteilt sich auf weniger Wiedergaben.</p></div>
+<div class="faq-item"><h3 class="faq-question">Kann ich alle Videoaufrufe für den TKP verwenden?</h3><p>Nein. Bei manchen Aufrufen läuft keine Werbung, bei anderen erscheinen mehrere Anzeigen. Zähle jede einzelne Anzeigeneinblendung.</p></div>
+<div class="faq-item"><h3 class="faq-question">Wie viel verdiene ich mit diesem CPM?</h3><p>Der CPM zeigt die Ausgaben der Werbetreibenden. Für deinen Erlös pro 1.000 Aufrufe gibst du deinen Umsatzanteil und die zugehörigen Aufrufe in den RPM-Rechner ein.</p></div>
+<div class="faq-item"><h3 class="faq-question">Warum steht im Ergebnis ein Strich?</h3><p>Eine optionale Angabe fehlt oder der Divisor ist null. Bei Ausgaben von null Euro beträgt der CPM null. Die Impressionen je Euro sind dann nicht definiert.</p></div><p><a href="https://support.google.com/youtube/answer/9314357?hl=de">YouTube-Hilfe · CPM und RPM</a></p>
+          </div>
+        </div>
       </article>
       <article class="accordion">
         <button class="accordion-button" type="button" aria-expanded="false"><span class="accordion-title">Ähnliche Rechner</span><span class="accordion-icon" aria-hidden="true">+</span></button>
         <div class="accordion-content"><div class="accordion-content-inner">
-          <div class="related-tools"><a class="related-link" href="/de/calculator/tiktok_cpm_calculator/"><span>TikTok-CPM berechnen</span><span aria-hidden="true">→</span></a>
-          <a class="related-link" href="/de/calculator/youtube_rpm_calculator/"><span>YouTube-RPM berechnen</span><span aria-hidden="true">→</span></a>
-          <a class="related-link" href="/de/calculator/youtube_earnings_estimator/"><span>YouTube-Einnahmen schätzen</span><span aria-hidden="true">→</span></a>
-          <a class="related-link" href="/de/calculator/youtube_return_on_investment_calculator/"><span>YouTube-ROI berechnen</span><span aria-hidden="true">→</span></a></div>
-        </div></div>
+            <div class="related-tools"><a class="related-link" href="/de/calculator/youtube_rpm_calculator/"><span>YouTube-RPM berechnen</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/youtube_earnings_estimator/"><span>YouTube-Einnahmen schätzen</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/youtube_return_on_investment_calculator/"><span>YouTube-Rendite berechnen</span><span aria-hidden="true">→</span></a><a class="related-link" href="/de/calculator/tiktok_cpm_calculator/"><span>TikTok-CPM berechnen</span><span aria-hidden="true">→</span></a></div>
+          </div>
+        </div>
       </article>
     </section>
   </main>
@@ -908,32 +1002,70 @@
     const resetButton = document.getElementById("resetButton");
     const errorMessage = document.getElementById("errorMessage");
     const byId = id => document.getElementById(id);
-    const finite = value => Number.isFinite(Number(value));
-    const optionalNumber = (id, fallback = 0) => {
-      const value = byId(id)?.value.trim();
-      return value === "" ? fallback : Number(value);
-    };
-    const formatNumber = (value, digits = 2) => Number(value).toLocaleString("de-DE", { maximumFractionDigits: digits });
-    const formatMoney = (value, currency = "USD", digits = 2) => new Intl.NumberFormat("de-DE", { style: "currency", currency, maximumFractionDigits: digits }).format(value);
-    const formatPercent = (value, digits = 2) => Number(value).toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits }) + " %";
     const setText = (id, value) => { const node = byId(id); if (node) node.textContent = value; };
     const showError = message => { errorMessage.textContent = message; };
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError();const s=Number(byId("adSpend").value),i=Number(byId("impressions").value);if(!finite(s)||s<0)return invalidate("adSpend","Die Ausgaben dürfen nicht negativ sein.");if(!finite(i)||i<=0)return invalidate("impressions","Die Zahl der Impressionen muss positiv sein.");const cpm=s/i*1000;setText("mainResult",formatMoney(cpm,"EUR",2));setText("costPerImpression",formatMoney(s/i,"EUR",4));setText("costTenK",formatMoney(cpm*10,"EUR",2));setText("impressionsPerEuro",s===0?"Nicht definiert":formatNumber(i/s,0));}
+    const locale = 'de-DE';
+    const currency = 'EUR';
+    // Divide integer amounts only once per output. Keep very small positive rates visible.
+    function ratio(numerator, denominator, style = 'currency', digits = 2) {
+      let scale = 10n ** BigInt(digits);
+      while (numerator > 0n && numerator * scale < denominator && digits < 14) {
+        digits++;
+        scale *= 10n;
+      }
+      const rounded = (numerator * scale + denominator / 2n) / denominator;
+      const raw = String(rounded).padStart(digits + 1, '0');
+      return new Intl.NumberFormat(locale, {
+        style, currency, maximumFractionDigits: digits,
+        minimumFractionDigits: style === 'currency' ? 2 : 0
+      }).format(raw.slice(0, -digits) + '.' + raw.slice(-digits));
+    }
+
+    function calculate() {
+      clearError();
+      document.querySelectorAll('#mainResult, .result-breakdown strong').forEach(el => { el.textContent = '—'; });
+      const spend = byId('adSpend');
+      const impressions = byId('impressions');
+      const plays = byId('monetizedViews');
+      const views = byId('views');
+      if (!spend.validity.valid || !/^(?:[0-9]+(?:[.][0-9]{0,2})?|[.][0-9]{1,2})$/.test(spend.value)) {
+        return invalidate('adSpend', 'Gib einen Betrag zwischen 0 und 1 Billion Euro mit höchstens zwei Nachkommastellen ein.');
+      }
+      for (const field of [impressions, plays, views]) {
+        if (!field.validity.valid || (field.value && !/^[0-9]+(?:[.]0+)?$/.test(field.value))) {
+          return invalidate(field.id, 'Gib eine ganze Zahl von 1 bis 1 Billion ein. Unbekannte optionale Felder können leer bleiben.');
+        }
+      }
+      if (plays.valueAsNumber > impressions.valueAsNumber) return invalidate('monetizedViews', 'Es kann nicht mehr monetarisierte Wiedergaben als Anzeigenimpressionen geben.');
+      if (plays.valueAsNumber > views.valueAsNumber) return invalidate('views', 'Die Gesamtzahl der Aufrufe muss mindestens so hoch sein wie die Zahl der monetarisierten Wiedergaben.');
+
+      const cents = BigInt(Math.round(spend.valueAsNumber * 100));
+      const ads = BigInt(impressions.valueAsNumber);
+      setText('mainResult', ratio(cents * 10n, ads));
+      setText('costPerImpression', ratio(cents, ads * 100n, 'currency', 4));
+      setText('costTenK', ratio(cents * 100n, ads));
+      setText('perUnit', cents ? ratio(ads * 100n, cents, 'decimal') : '—');
+      if (plays.value) {
+        const count = BigInt(plays.valueAsNumber);
+        setText('playbackCpm', ratio(cents * 10n, count));
+        if (views.value) {
+          const share = Number(count) / views.valueAsNumber;
+          setText('monetizedShare', share.toLocaleString(locale, { style: 'percent', maximumSignificantDigits: 5 }));
+        }
+      }
+      if (views.value) setText('viewCost', ratio(cents * 10n, BigInt(views.valueAsNumber)));
+    }
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });
       clearError();
       calculate();
     });
-    let autoTimer;
     document.querySelectorAll(".input-control").forEach(input => {
-      input.addEventListener("input", () => {
-        clearTimeout(autoTimer);
-        autoTimer = setTimeout(calculate, 200);
-      });
+      input.addEventListener("input", calculate);
       input.addEventListener("change", calculate);
     });
 
