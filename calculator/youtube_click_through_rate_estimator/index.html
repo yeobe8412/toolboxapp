@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="The YouTube Click Through Rate Estimator calculates the share of counted impressions that became views. It provides a simple way to evaluate how effectivel" />
+  <meta name="description" content="Calculate YouTube CTR using thumbnail impressions and views from those impressions. Find the minimum views needed for a target CTR at the same reach." />
   <link rel="canonical" href="https://www.toolboxapp.cc/calculator/youtube_click_through_rate_estimator/" />
   <link rel="alternate" hreflang="en" href="https://www.toolboxapp.cc/calculator/youtube_click_through_rate_estimator/" />
   <link rel="alternate" hreflang="es" href="https://www.toolboxapp.cc/es/calculator/youtube_click_through_rate_estimator/" />
   <link rel="alternate" hreflang="x-default" href="https://www.toolboxapp.cc/calculator/youtube_click_through_rate_estimator/" />
-  <title>YouTube Click Through Rate Estimator</title>
+  <title>YouTube CTR Calculator – Thumbnail Click-Through Rate</title>
   <meta property="og:site_name" content="toolbox" />
-  <meta property="og:title" content="YouTube Click Through Rate Estimator" />
-  <meta property="og:description" content="The YouTube Click Through Rate Estimator calculates the share of counted impressions that became views. It provides a simple way to evaluate how effectivel" />
+  <meta property="og:title" content="YouTube CTR Calculator – Thumbnail Click-Through Rate" />
+  <meta property="og:description" content="Calculate YouTube CTR using thumbnail impressions and views from those impressions. Find the minimum views needed for a target CTR at the same reach." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.toolboxapp.cc/calculator/youtube_click_through_rate_estimator/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="YouTube Click Through Rate Estimator" />
-  <meta name="twitter:description" content="The YouTube Click Through Rate Estimator calculates the share of counted impressions that became views. It provides a simple way to evaluate how effectivel" />
+  <meta name="twitter:title" content="YouTube CTR Calculator – Thumbnail Click-Through Rate" />
+  <meta name="twitter:description" content="Calculate YouTube CTR using thumbnail impressions and views from those impressions. Find the minimum views needed for a target CTR at the same reach." />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -26,14 +26,14 @@
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.toolboxapp.cc/" },
           { "@type": "ListItem", "position": 2, "name": "Sales, Marketing &amp; Audience", "item": "https://www.toolboxapp.cc/categories/sales-marketing-audience/" },
-          { "@type": "ListItem", "position": 3, "name": "YouTube Click Through Rate Estimator", "item": "https://www.toolboxapp.cc/calculator/youtube_click_through_rate_estimator/" }
+          { "@type": "ListItem", "position": 3, "name": "YouTube CTR Calculator – Thumbnail Click-Through Rate", "item": "https://www.toolboxapp.cc/calculator/youtube_click_through_rate_estimator/" }
         ]
       },
       {
         "@type": "WebApplication",
-        "name": "YouTube Click Through Rate Estimator",
+        "name": "YouTube CTR Calculator – Thumbnail Click-Through Rate",
         "url": "https://www.toolboxapp.cc/calculator/youtube_click_through_rate_estimator/",
-        "description": "The YouTube Click Through Rate Estimator calculates the share of counted impressions that became views. It provides a simple way to evaluate how effectivel",
+        "description": "Calculate YouTube CTR using thumbnail impressions and views from those impressions. Find the minimum views needed for a target CTR at the same reach.",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "browserRequirements": "Requires JavaScript"
@@ -801,26 +801,24 @@
 
   <main class="page">
     <div class="breadcrumb">
-      <a href="/">Home</a> / <a href="/categories/sales-marketing-audience/">Sales, Marketing &amp; Audience</a> / YouTube Click Through Rate Estimator
+      <a href="/">Home</a> / <a href="/categories/sales-marketing-audience/">Sales, Marketing &amp; Audience</a> / YouTube CTR Calculator – Thumbnail Click-Through Rate
     </div>
 
     <div class="title-row">
-      <h1 class="page-title">YouTube Click Through Rate Estimator</h1>
-      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Add YouTube Click Through Rate Estimator to favorites" aria-pressed="false">☆</button>
+      <h1 class="page-title">YouTube CTR Calculator – Thumbnail Click-Through Rate</h1>
+      <button class="favorite-button" id="favoriteButton" type="button" aria-label="Add YouTube CTR Calculator – Thumbnail Click-Through Rate to favorites" aria-pressed="false">☆</button>
     </div>
-    <p class="intro">
-      The YouTube Click Through Rate Estimator calculates the share of counted impressions that became views. It provides a simple way to evaluate how effectively a title and thumbnail convert an impression opportunity into a click.<br><br>CTR should be read with context because impression sources and audience familiarity can change the result. Use it to compare packaging tests, monitor a video over time, or estimate how many additional views might result from a higher click-through rate.
-    </p>
+    <p class="intro">Use the thumbnail impressions and views from impressions for the same video and date range in YouTube Studio. Total views can include traffic from external links. Set a target CTR to see how many views those same impressions would need to generate.</p>
     <noscript>
       <p class="noscript-notice">This calculator requires JavaScript to update results. Enable JavaScript in your browser, then reload this page.</p>
     </noscript>
 
-    <section class="calculator" aria-label="YouTube Click Through Rate Estimator">
+    <section class="calculator" aria-label="YouTube CTR Calculator – Thumbnail Click-Through Rate">
       <div class="panel input-panel">
         <h2 class="panel-title">Calculator inputs</h2>
 
         <!-- Every number input in INPUTS_HTML must have a unique id, label, default value, min, max and step. Optional blank values must be treated as 0 or not applied, never as an error. -->
-        <div class="field-grid"><div class="field"><label for="impressions">Thumbnail impressions</label><div class="input-wrap"><input class="input-control" id="impressions" type="number" value="100000" min="0" max="100000000000" step="1" inputmode="decimal" /><span class="suffix">impressions</span></div></div><div class="field"><label for="views">Views from impressions</label><div class="input-wrap"><input class="input-control" id="views" type="number" value="6000" min="0" max="100000000000" step="1" inputmode="decimal" /><span class="suffix">views</span></div></div><div class="field"><label for="targetCtr">Target CTR</label><div class="input-wrap"><input class="input-control" id="targetCtr" type="number" value="7" min="0" max="100" step="0.1" inputmode="decimal" /><span class="suffix">%</span></div></div></div>
+        <div class="field-grid"><div class="field"><label for="impressions">Thumbnail impressions</label><div class="input-wrap"><input class="input-control" id="impressions" type="number" value="100000" min="1" max="100000000000" step="1" inputmode="numeric" /><span class="suffix">impressions</span></div></div><div class="field"><label for="views">Views from impressions</label><div class="input-wrap"><input class="input-control" id="views" type="number" value="6000" min="0" max="100000000000" step="1" inputmode="numeric" /><span class="suffix">views</span></div></div><div class="field"><label for="targetCtr">Target CTR</label><div class="input-wrap"><input class="input-control" id="targetCtr" type="number" value="7" min="0" max="100" step="0.01" inputmode="decimal" /><span class="suffix">%</span></div></div></div>
 
         <div class="actions">
 <button class="button button-secondary" id="resetButton" type="button">Reset</button>
@@ -872,7 +870,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <span class="formula">CTR = (Views from impressions ÷ Impressions) × 100<br>Target views = Impressions × Target CTR</span><p>The target CTR is converted from a percentage to a decimal. This model assumes impression volume remains unchanged and does not predict how YouTube distribution may respond.</p>
+            <span class="formula">CTR = (Views from impressions ÷ Impressions) × 100<br>Minimum views = round up (Impressions × Target CTR (%) ÷ 100)</span><p>For 101 impressions at 7%, the target is 7.07 views. You need 8 whole views, so 7 views leave a gap of 1. This model assumes impression volume remains unchanged and does not predict how YouTube distribution may respond.</p>
             <h3>What the result means</h3>
             <p>The main result is the percentage of counted impressions that produced a view.</p>
             <p>Only compare CTR figures that use consistent impression definitions and time periods.</p>
@@ -928,7 +926,7 @@
     const favoriteButton = document.getElementById("favoriteButton");
     const FAVORITES_KEY = "toolboxapp-favorites-v1";
     const currentTool = {
-      name: "YouTube Click Through Rate Estimator",
+      name: "YouTube CTR Calculator – Thumbnail Click-Through Rate",
       url: window.location.pathname
     };
 
@@ -946,7 +944,7 @@
       favoriteButton.classList.toggle("active", isFavorite);
       favoriteButton.textContent = isFavorite ? "★" : "☆";
       favoriteButton.setAttribute("aria-pressed", String(isFavorite));
-      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Remove" : "Add"} YouTube Click Through Rate Estimator ${isFavorite ? "from" : "to"} favorites`);
+      favoriteButton.setAttribute("aria-label", `${isFavorite ? "Remove" : "Add"} YouTube CTR Calculator – Thumbnail Click-Through Rate ${isFavorite ? "from" : "to"} favorites`);
     }
 
     favoriteButton.addEventListener("click", () => {
@@ -979,7 +977,33 @@
     const clearError = () => { errorMessage.textContent = ""; document.querySelectorAll('[aria-invalid="true"]').forEach(node => node.setAttribute("aria-invalid", "false")); };
     const invalidate = (id, message) => { const node = byId(id); if (node) node.setAttribute("aria-invalid", "true"); showError(message); return false; };
 
-    function calculate(){clearError();const imp=optionalNumber('impressions'),views=optionalNumber('views'),target=optionalNumber('targetCtr');if(imp<0||views<0)return showError('Impressions and views cannot be negative.');if(target<0||target>100)return invalidate('targetCtr','Target CTR must be between 0% and 100%.');if(imp===0&&views>0)return invalidate('impressions','Impressions must be greater than zero when views are entered.');if(views>imp&&imp>0)return invalidate('views','Views from impressions cannot exceed impressions.');const ctr=imp?views/imp*100:0,targetViews=imp*target/100;setText('mainResult',formatPercent(ctr));setText('currentViews',formatNumber(views,0));setText('targetViews',formatNumber(targetViews,0));setText('additionalViews',formatNumber(Math.max(0,targetViews-views),0));}
+    function calculate() {
+      clearError();
+      const impressions = byId('impressions').valueAsNumber;
+      const views = byId('views').valueAsNumber;
+      const target = byId('targetCtr');
+      const fail = (id, message) => {
+        ["mainResult", "currentViews", "targetViews", "additionalViews"].forEach(key => setText(key, '—'));
+        return invalidate(id, message);
+      };
+      if (!Number.isSafeInteger(impressions) || impressions < 1 || impressions > Number(byId('impressions').max))
+        return fail('impressions', 'Enter a whole number of impressions from 1 to 100 billion.');
+      if (!Number.isSafeInteger(views) || views < 0 || views > impressions)
+        return fail('views', 'Enter a whole number of views from zero up to the impression count.');
+      if (!Number.isFinite(target.valueAsNumber) || !target.validity.valid)
+        return fail('targetCtr', 'Enter a target from 0 to 100% with up to two decimal places.');
+
+      // Integer basis points keep exact targets from rounding up an extra view.
+      const goal = Math.round(target.valueAsNumber * 100);
+      const required = Math.ceil(impressions * goal / 10000);
+      const missing = Math.max(0, required - views);
+      const hundredths = Math.floor((20000 * views + impressions) / (2 * impressions));
+      const rate = (hundredths / 100).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      setText('mainResult', rate + '%');
+      setText('targetViews', formatNumber(required, 0));
+      setText('additionalViews', formatNumber(missing, 0));
+      setText('currentViews', formatNumber(views, 0));
+    }
 
     resetButton.addEventListener("click", () => {
       document.querySelectorAll(".input-control").forEach(input => { input.value = input.defaultValue; });
